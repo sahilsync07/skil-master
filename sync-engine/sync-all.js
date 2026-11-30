@@ -5,6 +5,7 @@ const agingService = require('./aging-service');
 const folderUpdater = require('./folder-updater');
 const { generateAllOpenDebtorPdfs } = require('./generate-pdf-statement');
 const { generateLedgerData } = require('./generate-ledger-data');
+const { generateStatement45Files } = require('./statement45-service');
 const { execSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
@@ -129,9 +130,12 @@ async function syncAll(options = {}) {
     console.log(`   ✓ Updated: ${path.relative(ROOT, dir)}`);
   });
 
-  // 7b. Regenerate Nested Party Ledger Master (ledger-data.json) from live Tally snapshots
+  // 7b. Regenerate Nested Party Ledger Master (ledger-data.json) & 45-Day Statement (statement-45d.json) from live Tally snapshots
   const ledgerMaster = generateLedgerData({ vouchers, ledgers, writeFiles: true });
-  console.log(`   ✓ Updated ledger-data.json (${ledgerMaster.summary.totalLedgers} ledgers, ${ledgerMaster.summary.totalSalesBillsActive} active sales bills)\n`);
+  console.log(`   ✓ Updated ledger-data.json (${ledgerMaster.summary.totalLedgers} ledgers, ${ledgerMaster.summary.totalSalesBillsActive} active sales bills)`);
+
+  const stmt45 = generateStatement45Files({ ledgers, vouchers, asOfDate: todayIso, targetDirs: TARGET_DATA_DIRS });
+  console.log(`   ✓ Updated statement-45d.json (${stmt45.debtors.periodLabel}, ${stmt45.debtors.rows.length} debtors / ${stmt45.creditors.rows.length} creditors)\n`);
 
   // 8. Generate PDF Statements for all open debtors
   let generatedPdfs = [];

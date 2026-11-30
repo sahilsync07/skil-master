@@ -2462,5 +2462,53 @@
     "date": "20261128",
     "partyName": "JYOTHI FOOT WEAR",
     "amount": 92312
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000014d",
+    "voucherNumber": "110",
+    "voucherType": "Purchase",
+    "date": "20261130",
+    "partyName": "Ajanta Shoes India Pvt. Ltd.",
+    "amount": 129498
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000014e",
+    "voucherNumber": "111",
+    "voucherType": "Purchase",
+    "date": "20261130",
+    "partyName": "Ajanta Shoes India Pvt. Ltd.",
+    "amount": 51366
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000014f",
+    "voucherNumber": "112",
+    "voucherType": "Purchase",
+    "date": "20261130",
+    "partyName": "Ajanta Shoes India Pvt. Ltd.",
+    "amount": 22117
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000150",
+    "voucherNumber": "SKIL-111",
+    "voucherType": "Sales",
+    "date": "20261130",
+    "partyName": "M/S.SHREE FOOTWEAR",
+    "amount": 129908
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000151",
+    "voucherNumber": "SKIL-112",
+    "voucherType": "Sales",
+    "date": "20261130",
+    "partyName": "M/S.SHREE FOOTWEAR",
+    "amount": 52335
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000152",
+    "voucherNumber": "SKIL-113",
+    "voucherType": "Sales",
+    "date": "20261130",
+    "partyName": "M/S.SHREE FOOTWEAR",
+    "amount": 22118
   }
 ]

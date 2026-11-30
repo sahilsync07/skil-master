@@ -917,6 +917,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ AT 386/9 06/10 MRP295/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000370",
+    "name": "AJ AT 386/9 06/10 MRP295/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1089,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000370",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1089",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ AT 386/9 06/10 MRP295/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ AT 386/9 06/10 MRP295/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ AT 395/41 TAN 06/10 MRP359/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000183",
     "name": "AJ AT 395/41 TAN 06/10 MRP359/-",
@@ -5558,6 +5609,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ CG 37 BEIGE 07/10 MRP319/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000379",
+    "name": "AJ CG 37 BEIGE 07/10 MRP319/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1098,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000379",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1098",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CG 37 BEIGE 07/10 MRP319/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CG 37 BEIGE 07/10 MRP319/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ CG 37 BROWN 06/09 MRP319/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000226",
     "name": "AJ CG 37 BROWN 06/09 MRP319/-",
@@ -6833,15 +6935,15 @@
       "@_RESERVEDNAME": ""
     }
   },
-  "AJ CG 40 OLIVE 07/10 MRP290/-": {
+  "AJ CG 40 OLIVE 07/10 MRP319/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000101",
-    "name": "AJ CG 40 OLIVE 07/10 MRP290/-",
+    "name": "AJ CG 40 OLIVE 07/10 MRP319/-",
     "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
     "baseUnit": "Pairs",
     "additionalUnit": "Box",
     "openingBalance": "",
     "openingValue": 0,
-    "alterId": 377,
+    "alterId": 1101,
     "raw": {
       "GUID": {
         "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000101",
@@ -6860,7 +6962,7 @@
         "@_TYPE": "String"
       },
       "ALTERID": {
-        "#text": "377",
+        "#text": "1101",
         "@_TYPE": "Number"
       },
       "OPENINGBALANCE": {
@@ -6872,7 +6974,7 @@
       },
       "LANGUAGENAME.LIST": {
         "NAME.LIST": {
-          "NAME": "AJ CG 40 OLIVE 07/10 MRP290/-",
+          "NAME": "AJ CG 40 OLIVE 07/10 MRP319/-",
           "@_TYPE": "String"
         },
         "LANGUAGEID": {
@@ -6880,7 +6982,7 @@
           "@_TYPE": "Number"
         }
       },
-      "@_NAME": "AJ CG 40 OLIVE 07/10 MRP290/-",
+      "@_NAME": "AJ CG 40 OLIVE 07/10 MRP319/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -16217,6 +16319,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ LOOK 08 F.GRN 06/10 MRP179/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037a",
+    "name": "AJ LOOK 08 F.GRN 06/10 MRP179/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1102,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037a",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1102",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ LOOK 08 F.GRN 06/10 MRP179/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ LOOK 08 F.GRN 06/10 MRP179/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ LOOK 09 BRONZE 06/09 MRP189/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000019f",
     "name": "AJ LOOK 09 BRONZE 06/09 MRP189/-",
@@ -16775,6 +16928,108 @@
         }
       },
       "@_NAME": "AJ MEDI FIT (BR) 06/09 MRP188/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ MEDI FIT BRN 08 MRP188/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000371",
+    "name": "AJ MEDI FIT BRN 08 MRP188/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1090,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000371",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1090",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ MEDI FIT BRN 08 MRP188/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ MEDI FIT BRN 08 MRP188/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ MEDI FIT BRN 09 MRP188/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000372",
+    "name": "AJ MEDI FIT BRN 09 MRP188/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1091,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000372",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1091",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ MEDI FIT BRN 09 MRP188/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ MEDI FIT BRN 09 MRP188/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -21266,6 +21521,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ PUG 8517/9 06/10 MRP329/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037b",
+    "name": "AJ PUG 8517/9 06/10 MRP329/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1103,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037b",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1103",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ PUG 8517/9 06/10 MRP329/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ PUG 8517/9 06/10 MRP329/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ PUG 8518 07/10 MRP296/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000014d",
     "name": "AJ PUG 8518 07/10 MRP296/-",
@@ -21926,6 +22232,57 @@
         }
       },
       "@_NAME": "AJ PUL 9280/80 04/07 MRP289/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ PUL 9280/83 04/07 MRP289/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000373",
+    "name": "AJ PUL 9280/83 04/07 MRP289/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1092,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000373",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1092",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ PUL 9280/83 04/07 MRP289/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ PUL 9280/83 04/07 MRP289/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -23255,6 +23612,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ PULC 1026/72 PEACOCK 11/13 MRP229/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037c",
+    "name": "AJ PULC 1026/72 PEACOCK 11/13 MRP229/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1104,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037c",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1104",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ PULC 1026/72 PEACOCK 11/13 MRP229/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ PULC 1026/72 PEACOCK 11/13 MRP229/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ PULC 1032/72 11/13 MRP269/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000232",
     "name": "AJ PULC 1032/72 11/13 MRP269/-",
@@ -23357,6 +23765,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ PULC 1037/7 01/03 MRP285/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000378",
+    "name": "AJ PULC 1037/7 01/03 MRP285/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1097,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000378",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1097",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ PULC 1037/7 01/03 MRP285/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ PULC 1037/7 01/03 MRP285/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ PULC 1037/7 08/10 MRP245/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000233",
     "name": "AJ PULC 1037/7 08/10 MRP245/-",
@@ -23405,6 +23864,210 @@
         }
       },
       "@_NAME": "AJ PULC 1037/7 08/10 MRP245/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ PULC 1037/7 11/13 MRP259/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037d",
+    "name": "AJ PULC 1037/7 11/13 MRP259/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1107,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037d",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1107",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ PULC 1037/7 11/13 MRP259/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ PULC 1037/7 11/13 MRP259/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ PULC 1037/83 01/03 MRP285/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000377",
+    "name": "AJ PULC 1037/83 01/03 MRP285/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1096,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000377",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1096",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ PULC 1037/83 01/03 MRP285/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ PULC 1037/83 01/03 MRP285/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ PULC 1037/83 08/10 MRP245/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000375",
+    "name": "AJ PULC 1037/83 08/10 MRP245/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1094,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000375",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1094",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ PULC 1037/83 08/10 MRP245/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ PULC 1037/83 08/10 MRP245/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ PULC 1037/83 11/13 MRP259/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000376",
+    "name": "AJ PULC 1037/83 11/13 MRP259/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1095,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000376",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1095",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ PULC 1037/83 11/13 MRP259/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ PULC 1037/83 11/13 MRP259/-",
       "@_RESERVEDNAME": ""
     }
   },
