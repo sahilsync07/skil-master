@@ -568,7 +568,9 @@ async function supabaseFetchSnapshot(snapshotKey) {
       }
     }
   } catch (e) {
-    // Silent fallback to GitHub / local
+    // Cache offline/DNS failure for this session so subsequent smartFetch calls don't stall
+    window._supabaseUnavailable = true;
+    state.supabaseStatus = { ready: false, message: 'Supabase unreachable — using GitHub / local cache' };
   }
   return null;
 }
@@ -576,8 +578,8 @@ async function supabaseFetchSnapshot(snapshotKey) {
 // Smart Fetch Helper:
 // Tier 1: Local PC Server (if reachable on Wi-Fi/localhost, with 1200ms quick timeout)
 // Tier 2: Live Supabase Cloud Snapshot (if schema active & newer)
-// Tier 3: GitHub Pages ./data/ or Raw GitHub Cloud Storage
-// Tier 4: Bundled Storage (offline fallback)
+// Tier 3/4: On Capacitor Android App -> Live Raw GitHub first (when online), fallback to bundled ./data/
+//           On GitHub Pages / Web -> Same-origin ./data/ first, fallback to Raw GitHub
 async function smartFetch(apiEndpoint, fallbackFile) {
   const snapshotKey = (fallbackFile || '').replace('.json', '').replace(/-/g, '_');
 
@@ -607,13 +609,35 @@ async function smartFetch(apiEndpoint, fallbackFile) {
     }
   }
 
-  // Tier 3: Static same-origin ./data/ (GitHub Pages or Capacitor bundled asset)
+  const isGitHubPages = window.location.hostname.includes('github.io');
+  const isCapacitorNative = Boolean(
+    window.Capacitor?.isNativePlatform?.() ||
+    window.location.protocol === 'capacitor:' ||
+    window.location.protocol === 'file:' ||
+    (window.location.hostname === 'localhost' && window.location.port !== '9050')
+  );
+
+  // For installed Android APK (Capacitor): fetch Live Raw GitHub BEFORE stale bundled ./data/
+  if (isCapacitorNative && fallbackFile && navigator.onLine) {
+    try {
+      const githubUrl = `${GITHUB_RAW_BASE}/data/${fallbackFile}?v=${Date.now()}`;
+      const res = await fetch(githubUrl, { cache: 'no-cache' });
+      if (res.ok) {
+        state.dataSource = 'github';
+        return await res.json();
+      }
+    } catch (err) {
+      console.warn(`GitHub fetch error for ${fallbackFile}:`, err);
+    }
+  }
+
+  // Tier 3: Static same-origin ./data/ (GitHub Pages live files, or Capacitor offline bundle fallback)
   if (fallbackFile) {
     try {
-      const cacheBuster = window.location.hostname.includes('github.io') ? `?v=${Date.now()}` : '';
-      const res = await fetch(`./data/${fallbackFile}${cacheBuster}`);
+      const cacheBuster = isGitHubPages ? `?v=${Date.now()}` : '';
+      const res = await fetch(`./data/${fallbackFile}${cacheBuster}`, isGitHubPages ? { cache: 'no-cache' } : undefined);
       if (res.ok) {
-        state.dataSource = window.location.hostname.includes('github.io') ? 'github-pages' : 'local';
+        state.dataSource = isGitHubPages ? 'github-pages' : 'local';
         return await res.json();
       }
     } catch (e) {
@@ -621,8 +645,8 @@ async function smartFetch(apiEndpoint, fallbackFile) {
     }
   }
 
-  // Tier 4: Live Raw GitHub Cloud Storage
-  if (fallbackFile && navigator.onLine) {
+  // Tier 4: Live Raw GitHub Cloud Storage fallback (for non-Capacitor contexts)
+  if (!isCapacitorNative && fallbackFile && navigator.onLine) {
     try {
       const githubUrl = `${GITHUB_RAW_BASE}/data/${fallbackFile}?v=${Date.now()}`;
       const res = await fetch(githubUrl, { cache: 'no-cache' });
@@ -704,12 +728,12 @@ function updateTopBarInfo() {
     companyLabel.title = 'SKIL LIFESTYLE LLP • Tally Connected';
   }
 
-  const ts = state.status?.stats?.lastSyncTimestamp;
+  const ts = state.status?.stats?.lastSyncTimestamp || state.status?.lastSyncTimestamp;
   const lastSyncedText = document.getElementById('lastSyncedText');
   const subtleSync = document.getElementById('subtleSyncTimestamp');
   const tallyStatusSubtle = document.getElementById('tallyStatusSubtle');
 
-  let timeStr = '11-Nov 11:50';
+  let timeStr = '—';
   if (ts) {
     const dt = new Date(ts);
     const hours = String(dt.getHours()).padStart(2, '0');

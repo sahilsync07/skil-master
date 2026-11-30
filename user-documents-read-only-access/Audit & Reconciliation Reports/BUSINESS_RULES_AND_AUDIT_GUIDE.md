@@ -99,9 +99,13 @@ $$\text{Net Landed Discount} = 1 - 0.62496 = 37.504\% \approx \mathbf{37.50\%}$$
   - Overstating Sundry Creditors (vendor liability).
   - Failing to claim entitled scheme discounts, rate differences, and cash discounts.
 
-### 4.4 Bank Statement Reconciliation
+### 4.4 Bank Statement Reconciliation & Multi-Payment Voucher Rule
 - **Rule 4.4.1**: Every debit to a supplier in the bank statement must have a corresponding **Payment Voucher** in Tally.
 - **Rule 4.4.2**: Every credit from a customer in the bank statement must have a corresponding **Receipt Voucher** in Tally.
+- **Rule 4.4.3 (Multi-Payment / Multi-Line Vouchers)**: A single Receipt or Payment voucher in Tally Prime can contain **multiple payment/receipt lines** for the same party (for example, four ₹25,000 NEFT lines recorded under one Receipt voucher totaling ₹1,00,000). Audit scripts and agents must **sum all `ledgerEntries`** for the party/bank on each voucher—never inspect only the first line.
+- **Rule 4.4.4 (Mandatory 2-Step Ledger Verification)**: Always cross-verify bank statement totals against:
+  1. The **summed `ledgerEntries`** across all Receipt/Payment vouchers in Tally, **AND**
+  2. The **party's live Tally Ledger `ClosingBalance`** (`Opening + Debits - Credits`) to confirm total settled amounts match Tally's books.
 
 ### 4.5 Stock Item & Article Master Naming Architecture (Anti-Typo Rules)
 - **Rule 4.5.1 (Mandatory Brand Prefix)**:

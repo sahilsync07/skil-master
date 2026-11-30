@@ -54,6 +54,7 @@ async function syncAll(options = {}) {
 
   // 2. Fetch Vouchers
   console.log('2️⃣ Fetching all accounting & inventory vouchers...');
+  db.resetCursors({ clearData: true });
   const vchXml = await tc.getVouchers(companyName, 0);
   const vouchers = normalizer.normalizeVouchers(vchXml);
   db.upsertVouchers(vouchers);
@@ -80,17 +81,24 @@ async function syncAll(options = {}) {
   console.log(`   • Debtors Total:   ₹${Number(agingData.debtors.summary.totalOutstanding).toLocaleString('en-IN')}`);
   console.log(`   • Creditors Total: ₹${Number(agingData.creditors.summary.totalOutstanding).toLocaleString('en-IN')}\n`);
 
-  // 6. Build Client Payloads
+  // 6. Build Client Payloads & Update Sync State
+  const syncIso = new Date().toISOString();
+  db.saveState({
+    activeCompany: companyName,
+    lastSyncTimestamp: syncIso,
+    totalSyncRuns: (db.getState().totalSyncRuns || 0) + 1
+  });
+
   const vouchersPayload = {
     total: vouchers.length,
-    lastUpdated: new Date().toISOString(),
+    lastUpdated: syncIso,
     items: vouchers
   };
 
   const statusPayload = {
     tallyOnline: true,
     activeCompany: companyName,
-    lastSyncTimestamp: new Date().toISOString(),
+    lastSyncTimestamp: syncIso,
     counts: {
       vouchers: vouchers.length,
       ledgers: ledgers.length,
@@ -99,6 +107,15 @@ async function syncAll(options = {}) {
     outstandings: {
       debtorsTotal: agingData.debtors.summary.totalOutstanding,
       creditorsTotal: agingData.creditors.summary.totalOutstanding
+    },
+    stats: {
+      activeCompany: companyName,
+      lastSyncTimestamp: syncIso,
+      counts: {
+        vouchers: vouchers.length,
+        ledgers: ledgers.length,
+        stockItems: stockItems.length
+      }
     }
   };
 

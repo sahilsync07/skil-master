@@ -8,11 +8,11 @@
     "gstin": "",
     "stateName": "Andhra Pradesh"
   },
-  "lastMasterAlterId": 1036,
-  "lastStockAlterId": 1072,
-  "lastVoucherAlterId": 499,
-  "lastSyncTimestamp": "2026-11-16T14:12:45.990Z",
-  "totalSyncRuns": 41,
+  "lastMasterAlterId": 1082,
+  "lastStockAlterId": 1088,
+  "lastVoucherAlterId": 542,
+  "lastSyncTimestamp": "2026-11-30T02:04:21.976Z",
+  "totalSyncRuns": 42,
   "autoSyncEnabled": false,
   "autoSyncIntervalSec": 30
 }

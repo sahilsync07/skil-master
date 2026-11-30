@@ -59,4 +59,12 @@
   Please process the transfer and share the screenshot so we can issue your CD credit note. Thank you! 🙏
   ```
 
+## 5. Multi-Payment Vouchers & 2-Step Ledger Verification Rule
+- **Multi-Line Receipt & Payment Vouchers**: A single `Receipt` or `Payment` voucher in Tally Prime may contain **multiple ledger line entries** for the same party or bank (e.g., `K G N FOOTWARE` having four `₹25,000` lines inside one Receipt voucher totaling `₹1,00,000`).
+- **Always Sum All Matching Ledger Entries**: Never take only the first matching `ledgerEntries` line (`.find()`) or rely on a single-line voucher header amount when auditing receipts/payments. Always aggregate **all** `ledgerEntries` lines on the voucher for that party/bank.
+- **Mandatory 2-Step Verification**: Every bank/receipt/payment reconciliation audit MUST perform two-step verification:
+  1. **Voucher Line Aggregation**: Sum all `ledgerEntries` lines across every Receipt/Payment voucher for the party and match against every deposit/withdrawal in the Union Bank statement.
+  2. **Ledger Closing Balance Cross-Check**: Verify the party's live Tally `Ledger` closing balance (`Opening + Total Debits - Total Credits`) directly against Tally and the bank/supplier statement to ensure zero unrecorded splits or partial-read discrepancies.
+
+
 

@@ -2,14 +2,25 @@ const fs = require('fs');
 const path = require('path');
 const ExcelJS = require('./node_modules/exceljs');
 const db = require('./database');
+const folderUpdater = require('./folder-updater');
+const { generateLedgerData } = require('./generate-ledger-data');
 
 async function generatePlainExcel() {
   const vouchers = Object.values(db.vouchers);
   const sales = vouchers.filter(v => v.voucherType === 'Sales');
   const purchases = vouchers.filter(v => v.voucherType === 'Purchase');
 
-  const pdfDir = path.resolve(__dirname, '../user-documents-read-only-access/Purchases - last updated on 16-11-2026 at 18-44 hrs');
-  const pdfFiles = fs.readdirSync(pdfDir).filter(f => f.endsWith('.pdf'));
+  const ledgerMaster = generateLedgerData({ writeFiles: false });
+  const billLookup = new Map();
+  for (const p of (ledgerMaster.parties || [])) {
+    if (p.category !== 'debtor') continue;
+    for (const b of (p.bills || [])) {
+      billLookup.set(b.voucherNumber, b);
+    }
+  }
+
+  const pdfDir = folderUpdater.getPurchasesDir();
+  const pdfFiles = fs.readdirSync(pdfDir).filter(f => f.toLowerCase().endsWith('.pdf'));
 
   const cleanRef = r => String(r || '').trim().toLowerCase().replace(/[^a-z0-9]/g, '');
 
@@ -47,7 +58,8 @@ async function generatePlainExcel() {
     'Famous VZM': 'Vizianagaram',
     'SLGC RJM': 'Rajahmundry',
     'Alaka Nayagarh': 'Nayagarh',
-    'Sri Laxmi Narasimha Nellore': 'Nellore'
+    'Sri Laxmi Narasimha Nellore': 'Nellore',
+    'SVF Sompeta': 'Sompeta'
   };
 
   function parsePairs(qtyStr) {
@@ -297,7 +309,17 @@ async function generatePlainExcel() {
       if (m) boxes += parseFloat(m[1]);
     });
 
-    const pStat = billPaymentMap[sVnum] || { status: 'PENDING', note: '' };
+    const bInfo = billLookup.get(sVnum);
+    const pStat = bInfo
+      ? {
+          status: bInfo.status,
+          note: bInfo.status === 'CANCELLED'
+            ? 'Cancelled via CN-008; Re-billed to Sharvani as SKIL-078'
+            : (bInfo.cdStatus === 'GIVEN'
+              ? `CD ₹${bInfo.cdAmount} (${bInfo.cdCreditNoteNo})`
+              : (bInfo.unpaidAmount > 0.5 ? `Due: ₹${Math.round(bInfo.unpaidAmount).toLocaleString('en-IN')}` : 'Settled'))
+        }
+      : (billPaymentMap[sVnum] || { status: 'PENDING', note: '' });
 
     const row = ws.getRow(curRowIdx);
     row.height = 21;
@@ -387,7 +409,7 @@ async function generatePlainExcel() {
   totalRow.getCell(1).value = '';
   totalRow.getCell(2).value = '';
   totalRow.getCell(3).value = '';
-  totalRow.getCell(4).value = 'TOTAL (86 INVOICES):';
+  totalRow.getCell(4).value = `TOTAL (${sales.length} INVOICES):`;
   totalRow.getCell(4).font = fontTotal;
   totalRow.getCell(4).alignment = alignRight;
 
@@ -428,9 +450,12 @@ async function generatePlainExcel() {
   }
 
   // Footer notes
+  const cancelledGross = sales.filter(s => s.voucherNumber === 'SKIL-071').reduce((acc, s) => acc + Math.abs(s.amount || 0), 0);
+  const totalGross = sales.reduce((acc, s) => acc + Math.abs(s.amount || 0), 0);
+  const netGross = totalGross - cancelledGross;
   curRowIdx += 2;
   ws.mergeCells(`A${curRowIdx}:P${curRowIdx}`);
-  ws.getCell(`A${curRowIdx}`).value = '* Audit Reconciliation Note: Gross billed revenue total of ₹53,54,998.00 includes SKIL-071 (₹59,971.00) which was cancelled via Credit Note #8 (CN-008) upon customer delivery refusal and re-billed under SKIL-078. Net effective billed sales = ₹52,95,027.00 across 85 fulfilled stints.';
+  ws.getCell(`A${curRowIdx}`).value = `* Audit Reconciliation Note: Gross billed revenue total of ₹${totalGross.toLocaleString('en-IN', { minimumFractionDigits: 2 })} includes SKIL-071 (₹${cancelledGross.toLocaleString('en-IN', { minimumFractionDigits: 2 })}) cancelled via CN-008 and re-billed as SKIL-078. Net effective billed sales = ₹${netGross.toLocaleString('en-IN', { minimumFractionDigits: 2 })} across ${sales.length - 1} active bills.`;
   ws.getCell(`A${curRowIdx}`).font = fontMeta;
   ws.getCell(`A${curRowIdx}`).alignment = alignLeft;
 
@@ -454,26 +479,15 @@ async function generatePlainExcel() {
     { width: 42 }   // 16: Remarks
   ];
 
-  // Delete old files first before rewriting
-  const outPathRoot = path.resolve(__dirname, '../SKIL_Invoices_Register_Reverse_Order.xlsx');
-  if (fs.existsSync(outPathRoot)) {
-    fs.unlinkSync(outPathRoot);
-    console.log('Deleted old file at:', outPathRoot);
-  }
-
   const outPathAudit = path.resolve(__dirname, '../user-documents-read-only-access/Audit & Reconciliation Reports/SKIL_Invoices_Register_Reverse_Order.xlsx');
   if (fs.existsSync(outPathAudit)) {
     fs.unlinkSync(outPathAudit);
     console.log('Deleted old copy at:', outPathAudit);
   }
 
-  // Save rewritten workbook to workspace root
-  await wb.xlsx.writeFile(outPathRoot);
-  console.log('Plain Excel file successfully rewritten at:', outPathRoot);
-
-  // Save copy to Audit & Reconciliation Reports
+  // Save to Audit & Reconciliation Reports (keep workspace root clean)
   await wb.xlsx.writeFile(outPathAudit);
-  console.log('Copy successfully rewritten at:', outPathAudit);
+  console.log('Excel register successfully rewritten at:', outPathAudit);
 }
 
 generatePlainExcel().catch(err => {

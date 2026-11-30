@@ -38,7 +38,9 @@ const CN_INVOICE_MAP = {
   '9': ['SKIL-041'],
   '10': ['SKIL-057', 'SKIL-070', 'SKIL-073', 'SKIL-074', 'SKIL-075', 'SKIL-076'],
   '11': ['SKIL-059', 'SKIL-060', 'SKIL-061'],
-  '12': ['SKIL-048', 'SKIL-050', 'SKIL-052']
+  '12': ['SKIL-048', 'SKIL-050', 'SKIL-052'],
+  '13': ['SKIL-058'],
+  '14': ['SKIL-024', 'SKIL-025', 'SKIL-026', 'SKIL-030']
 };
 
 const KNOWN_CITIES = [
@@ -435,7 +437,8 @@ function generateLedgerData(options = {}) {
     if (l && l.name) ledgerMap.set(l.name.trim(), l);
   }
   for (const dl of LIVE_DELTA_LEDGERS) {
-    if (!ledgerMap.has(dl.name)) ledgerMap.set(dl.name, dl);
+    const hasSameGstin = dl.gstin && [...ledgerMap.values()].some(l => l.gstin === dl.gstin);
+    if (!ledgerMap.has(dl.name) && !hasSameGstin) ledgerMap.set(dl.name, dl);
   }
 
   // Merge delta vouchers safely without duplication

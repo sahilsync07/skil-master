@@ -211,11 +211,20 @@ function normalizeVouchers(xmlString) {
     const narration = extractText(v.NARRATION);
     const guid = extractText(v.GUID);
 
-    // Extract total net voucher amount (exact bill amount inclusive of Round-Off)
+    // Extract total net voucher amount (sum all ledger entries for partyName to handle multi-line split receipts/payments)
     let amount = 0;
-    const partyLedger = ledgerEntries.find(le => le.isPartyLedger || (partyName && le.ledgerName.toLowerCase() === partyName.toLowerCase()));
-    if (partyLedger && !isNaN(partyLedger.amount) && partyLedger.amount !== 0) {
-      amount = Math.abs(partyLedger.amount);
+    let partyLedgerEntries = partyName
+      ? ledgerEntries.filter(le => le.ledgerName.toLowerCase() === partyName.toLowerCase())
+      : [];
+    if (partyLedgerEntries.length === 0) {
+      const firstParty = ledgerEntries.find(le => le.isPartyLedger);
+      if (firstParty) {
+        partyLedgerEntries = ledgerEntries.filter(le => le.ledgerName.toLowerCase() === firstParty.ledgerName.toLowerCase());
+      }
+    }
+    const partySum = partyLedgerEntries.reduce((sum, le) => sum + Math.abs(Number(le.amount) || 0), 0);
+    if (partyLedgerEntries.length > 0 && !isNaN(partySum) && partySum !== 0) {
+      amount = partySum;
     } else {
       const headerAmt = Math.abs(parseFloat(extractText(v.AMOUNT) || '0'));
       if (headerAmt && !isNaN(headerAmt)) {

@@ -4,7 +4,7 @@
     "name": "Ajanta Shoes India Pvt. Ltd.",
     "parent": "Sundry Creditors",
     "openingBalance": 0,
-    "closingBalance": 2494715.77,
+    "closingBalance": 2293836.39,
     "gstin": "19AAECB6793N1ZV",
     "state": "West Bengal",
     "email": "",
@@ -35,7 +35,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "2494715.77",
+        "#text": "2293836.39",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -304,10 +304,10 @@
   },
   {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000021f",
-    "name": "Cash Discount",
+    "name": "Cash Discount Allowed",
     "parent": "Indirect Expenses",
     "openingBalance": 0,
-    "closingBalance": -110748.06,
+    "closingBalance": -115016.06,
     "gstin": "",
     "state": "Not Applicable",
     "email": "",
@@ -315,7 +315,7 @@
     "phone": "",
     "pincode": "",
     "address": "",
-    "alterId": 714,
+    "alterId": 1082,
     "raw": {
       "GUID": {
         "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000021f",
@@ -330,11 +330,11 @@
         "@_TYPE": "String"
       },
       "ALTERID": {
-        "#text": "714",
+        "#text": "1082",
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-110748.06",
+        "#text": "-115016.06",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -343,7 +343,7 @@
       },
       "LANGUAGENAME.LIST": {
         "NAME.LIST": {
-          "NAME": "Cash Discount",
+          "NAME": "Cash Discount Allowed",
           "@_TYPE": "String"
         },
         "LANGUAGEID": {
@@ -355,7 +355,7 @@
       "LEDMAILINGDETAILS.LIST": {
         "APPLICABLEFROM": "20260401",
         "PINCODE": "",
-        "MAILINGNAME": "Cash Discount",
+        "MAILINGNAME": "Cash Discount Allowed",
         "STATE": "",
         "CITY": "",
         "COUNTRY": ""
@@ -366,7 +366,7 @@
         "COUNTRYISDCODE": "+91",
         "ISDEFAULTWHATSAPPNUM": "Yes"
       },
-      "@_NAME": "Cash Discount",
+      "@_NAME": "Cash Discount Allowed",
       "@_RESERVEDNAME": ""
     }
   },
@@ -375,7 +375,7 @@
     "name": "Cash Discount Received",
     "parent": "Direct Incomes",
     "openingBalance": 0,
-    "closingBalance": 85629.31,
+    "closingBalance": 130325.86,
     "gstin": "",
     "state": "Andhra Pradesh",
     "email": "",
@@ -402,7 +402,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "85629.31",
+        "#text": "130325.86",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -756,7 +756,7 @@
     "name": "FAMOUS FOOT WEAR",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": -171776,
+    "closingBalance": -106747,
     "gstin": "37BKVPC0433M1ZV",
     "state": "Andhra Pradesh",
     "email": "",
@@ -787,7 +787,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-171776.00",
+        "#text": "-106747.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -847,7 +847,7 @@
     "name": "GST Purchase",
     "parent": "Purchase Accounts",
     "openingBalance": 0,
-    "closingBalance": -6012919.24,
+    "closingBalance": -6282462.04,
     "gstin": "",
     "state": "",
     "email": "",
@@ -870,7 +870,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-6012919.24",
+        "#text": "-6282462.04",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -904,7 +904,7 @@
     "name": "GST Sales",
     "parent": "Sales Accounts",
     "openingBalance": 0,
-    "closingBalance": 6013451.28,
+    "closingBalance": 6335187.3,
     "gstin": "",
     "state": "",
     "email": "",
@@ -927,7 +927,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "6013451.28",
+        "#text": "6335187.30",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -961,7 +961,7 @@
     "name": "Incentive Received",
     "parent": "Direct Incomes",
     "openingBalance": 0,
-    "closingBalance": 206333.34,
+    "closingBalance": 241540.96,
     "gstin": "",
     "state": "Andhra Pradesh",
     "email": "",
@@ -988,7 +988,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "206333.34",
+        "#text": "241540.96",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -1079,7 +1079,7 @@
     "name": "Input IGST",
     "parent": "Current Assets",
     "openingBalance": 0,
-    "closingBalance": -285815.39,
+    "closingBalance": -295297.34,
     "gstin": "",
     "state": "",
     "email": "",
@@ -1102,7 +1102,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-285815.39",
+        "#text": "-295297.34",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -1196,7 +1196,7 @@
     "name": "JYOTHI FOOT WEAR",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": -336191,
+    "closingBalance": -381633,
     "gstin": "37AUQPP0952Q1ZO",
     "state": "Andhra Pradesh",
     "email": "",
@@ -1231,7 +1231,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-336191.00",
+        "#text": "-381633.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -1545,7 +1545,7 @@
     "name": "M/S. RAJAN TRADERS",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": -60382,
+    "closingBalance": -30382,
     "gstin": "21DEPPJ6401A1Z3",
     "state": "Odisha",
     "email": "",
@@ -1576,7 +1576,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-60382.00",
+        "#text": "-30382.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -1663,7 +1663,7 @@
     "name": "M/S.SHREE FOOTWEAR",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": -595564,
+    "closingBalance": -627604,
     "gstin": "37AEBPP0086L1Z9",
     "state": "Andhra Pradesh",
     "email": "",
@@ -1698,7 +1698,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-595564.00",
+        "#text": "-627604.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2172,7 +2172,7 @@
     "name": "Output CGST",
     "parent": "Duties & Taxes",
     "openingBalance": 0,
-    "closingBalance": 85126.39,
+    "closingBalance": 90274.84,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2195,7 +2195,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "85126.39",
+        "#text": "90274.84",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2289,7 +2289,7 @@
     "name": "Output SGST",
     "parent": "Duties & Taxes",
     "openingBalance": 0,
-    "closingBalance": 94367.39,
+    "closingBalance": 102410.84,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2312,7 +2312,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "94367.39",
+        "#text": "102410.84",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2417,7 +2417,7 @@
     "name": "Profit & Loss A/c",
     "parent": "Primary",
     "openingBalance": 0,
-    "closingBalance": 84150.86,
+    "closingBalance": 159953.29,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2440,7 +2440,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "84150.86",
+        "#text": "159953.29",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2530,7 +2530,7 @@
     "name": "Round Off -(+/-)",
     "parent": "Indirect Expenses",
     "openingBalance": 0,
-    "closingBalance": -5.74,
+    "closingBalance": -6.7,
     "gstin": "",
     "state": "Andhra Pradesh",
     "email": "",
@@ -2557,7 +2557,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-5.74",
+        "#text": "-6.70",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -3293,10 +3293,10 @@
   },
   {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000348",
-    "name": "SRI VENKATESWARA FO0TWEAR AND GENERAL",
+    "name": "SRI VENKATESWARA FOOTWEAR AND GENERAL",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": -91314,
+    "closingBalance": -104784,
     "gstin": "37AKGPT1415N1ZS",
     "state": "Andhra Pradesh",
     "email": "",
@@ -3304,7 +3304,7 @@
     "phone": "",
     "pincode": "532284",
     "address": "14-112/A and B, NEAR SAIRAM TEMPLE, SAIRAM MANDIR STREET, SOMPETA, Srikakulam, Andhra Pradesh - 532284, Contact: 9441053510, Email: svfgs2018@gmail.com",
-    "alterId": 1036,
+    "alterId": 1075,
     "raw": {
       "GUID": {
         "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000348",
@@ -3327,11 +3327,11 @@
         "@_TYPE": "String"
       },
       "ALTERID": {
-        "#text": "1036",
+        "#text": "1075",
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-91314.00",
+        "#text": "-104784.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -3340,7 +3340,7 @@
       },
       "LANGUAGENAME.LIST": {
         "NAME.LIST": {
-          "NAME": "SRI VENKATESWARA FO0TWEAR AND GENERAL",
+          "NAME": "SRI VENKATESWARA FOOTWEAR AND GENERAL",
           "@_TYPE": "String"
         },
         "LANGUAGEID": {
@@ -3375,7 +3375,7 @@
         },
         "APPLICABLEFROM": "20260401",
         "PINCODE": "532284",
-        "MAILINGNAME": "SRI VENKATESWARA FO0TWEAR AND GENERAL",
+        "MAILINGNAME": "SRI VENKATESWARA FOOTWEAR AND GENERAL",
         "STATE": "Andhra Pradesh",
         "CITY": "",
         "COUNTRY": "India"
@@ -3386,7 +3386,7 @@
         "COUNTRYISDCODE": "+91",
         "ISDEFAULTWHATSAPPNUM": "Yes"
       },
-      "@_NAME": "SRI VENKATESWARA FO0TWEAR AND GENERAL",
+      "@_NAME": "SRI VENKATESWARA FOOTWEAR AND GENERAL",
       "@_RESERVEDNAME": ""
     }
   },
@@ -3463,7 +3463,7 @@
     "name": "Union Bank Current A/c",
     "parent": "Bank Accounts",
     "openingBalance": 0,
-    "closingBalance": -192592.3,
+    "closingBalance": -127328.3,
     "gstin": "",
     "state": "Andhra Pradesh",
     "email": "",
@@ -3490,7 +3490,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-192592.30",
+        "#text": "-127328.30",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
