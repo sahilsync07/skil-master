@@ -168,9 +168,10 @@ async function syncAll(options = {}) {
         console.log('   ℹ️ Working directory clean, no new changes to commit.');
       }
 
-      console.log('   🚀 Pushing to remote "skillifestyle" branch "main"...');
+      console.log('   🚀 Pushing to remotes "skillifestyle" and "origin" branch "main"...');
       execSync('git push skillifestyle main', { cwd: ROOT, stdio: 'inherit' });
-      console.log('   ✅ Successfully pushed to GitHub! Google Play Store app is now updated with live data.\n');
+      execSync('git push origin main', { cwd: ROOT, stdio: 'inherit' });
+      console.log('   ✅ Successfully pushed to both GitHub remotes! Web & Android app are now updated with live data.\n');
     } catch (gitErr) {
       console.error('   ❌ Git push error:', gitErr.message);
     }
