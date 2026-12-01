@@ -32,7 +32,7 @@ class AgingService {
     let totalBucket46To60 = 0;
     let totalBucketOver60 = 0;
     let totalBucket30To60 = 0;
-    let totalBucket60To90 = 0;
+    let totalBucket61To90 = 0;
     let totalBucketOver90 = 0;
     let totalAdvance = 0;
 
@@ -186,25 +186,38 @@ class AgingService {
         partyType === 'debtor' ? (v.voucherType === 'Receipt' || v.voucherType === 'Credit Note') : (v.voucherType === 'Payment' || v.voucherType === 'Debit Note')
       ).sort((a, b) => (a.date || '').localeCompare(b.date || ''));
 
-      // Check narration matches first (e.g. "SKIL-004 to SKIL-006")
+      // Check narration matches first (e.g. "SKIL-004 to SKIL-006"), capping allocation so a single credit is never double-counted across sessions
       const unallocatedCredits = [];
       creditVchs.forEach(cr => {
         const crAmount = getCrAmount(cr);
+        let crRemaining = crAmount;
         let matched = false;
         const nar = cr.narration || '';
-        sessions.forEach(sess => {
-          const match = sess.bills.some(b => nar.includes(b.voucherNumber) || (b.voucherNumber.startsWith('SKIL-') && nar.includes(b.voucherNumber.replace('SKIL-', ''))));
+        for (const sess of sessions) {
+          if (crRemaining <= 0) break;
+          const match = sess.bills.some(b => {
+            if (nar.includes(b.voucherNumber)) return true;
+            if (b.voucherNumber.startsWith('SKIL-')) {
+              const shortNo = b.voucherNumber.replace('SKIL-', '');
+              return new RegExp(`(?:^|\\D)${shortNo}(?:\\D|$)`).test(nar);
+            }
+            return false;
+          });
           if (match) {
-            sess.creditsApplied += crAmount;
+            const sessPending = Math.max(0, sess.grossAmount - sess.creditsApplied);
+            const alloc = sessPending > 0 ? Math.min(crRemaining, sessPending) : crRemaining;
+            sess.creditsApplied += alloc;
+            crRemaining -= alloc;
             if (cr.voucherType === 'Receipt' || cr.voucherType === 'Payment') {
-              sess.payments.push({ no: cr.voucherNumber, date: cr.date, amount: crAmount, nar });
+              sess.payments.push({ no: cr.voucherNumber, date: cr.date, amount: alloc, nar });
             } else {
-              sess.creditNotes.push({ no: cr.voucherNumber, date: cr.date, amount: crAmount, nar });
+              sess.creditNotes.push({ no: cr.voucherNumber, date: cr.date, amount: alloc, nar });
             }
             matched = true;
           }
-        });
+        }
         if (!matched) unallocatedCredits.push({ cr, crAmount });
+        else if (crRemaining > 0.01) unallocatedCredits.push({ cr, crAmount: crRemaining });
       });
 
       // For unallocated credits, allocate chronologically to active sessions
@@ -259,28 +272,29 @@ class AgingService {
       let under30 = 0;
       let d31to45 = 0;
       let d46to60 = 0;
+      let d61to90 = 0;
       let over60 = 0;
 
       let d30to60 = 0;
-      let d60to90 = 0;
       let over90 = 0;
       let isAdvance = false;
 
       if (netDue > 0) {
-        // Bucket the open unpaid portion of each bill
+        // Bucket the open unpaid portion of each bill cleanly across 30, 45, 60, 90, and 90+ days
         openBills.forEach(bill => {
           const amt = bill.unpaidAmount;
-          // 4-category analysis (user standard: 30 days, 45 days, 60 days, >60 days)
           if (bill.daysElapsed <= 30) under30 += amt;
           else if (bill.daysElapsed <= 45) d31to45 += amt;
           else if (bill.daysElapsed <= 60) d46to60 += amt;
-          else over60 += amt;
+          else if (bill.daysElapsed <= 90) {
+            d61to90 += amt;
+            over60 += amt;
+          } else {
+            over90 += amt;
+            over60 += amt;
+          }
 
-          // Legacy 30/60/90 compatibility
-          if (bill.daysElapsed < 30) {}
-          else if (bill.daysElapsed < 60) d30to60 += amt;
-          else if (bill.daysElapsed < 90) d60to90 += amt;
-          else over90 += amt;
+          if (bill.daysElapsed > 30 && bill.daysElapsed <= 60) d30to60 += amt;
         });
 
         totalOutstanding += netDue;
@@ -290,7 +304,7 @@ class AgingService {
         totalBucketOver60 += over60;
 
         totalBucket30To60 += d30to60;
-        totalBucket60To90 += d60to90;
+        totalBucket61To90 += d61to90;
         totalBucketOver90 += over90;
       } else if (netDue < 0) {
         isAdvance = true;
@@ -309,14 +323,15 @@ class AgingService {
         netDue: Math.round(netDue * 100) / 100,
         isAdvance,
         advanceAmount: isAdvance ? Math.abs(Math.round(netDue * 100) / 100) : 0,
-        // Standard 4 buckets (0-30d, 31-45d, 46-60d, >60d)
+        // Standard 5 buckets (0-30d, 31-45d, 46-60d, 61-90d, 90+d)
         under30: Math.round(under30 * 100) / 100,
         d31to45: Math.round(d31to45 * 100) / 100,
         d46to60: Math.round(d46to60 * 100) / 100,
+        d61to90: Math.round(d61to90 * 100) / 100,
         over60: Math.round(over60 * 100) / 100,
-        // Legacy buckets
+        // Legacy / compatibility aliases
         d30to60: Math.round(d30to60 * 100) / 100,
-        d60to90: Math.round(d60to90 * 100) / 100,
+        d60to90: Math.round(d61to90 * 100) / 100,
         over90: Math.round(over90 * 100) / 100,
         oldestBillDays: oldestBill ? oldestBill.daysElapsed : 0,
         oldestBillDate: oldestBill ? oldestBill.formattedDate : '—',
@@ -355,9 +370,10 @@ class AgingService {
         under30: Math.round(totalBucketUnder30 * 100) / 100,
         d31to45: Math.round(totalBucket31To45 * 100) / 100,
         d46to60: Math.round(totalBucket46To60 * 100) / 100,
+        d61to90: Math.round(totalBucket61To90 * 100) / 100,
         over60: Math.round(totalBucketOver60 * 100) / 100,
         d30to60: Math.round(totalBucket30To60 * 100) / 100,
-        d60to90: Math.round(totalBucket60To90 * 100) / 100,
+        d60to90: Math.round(totalBucket61To90 * 100) / 100,
         over90: Math.round(totalBucketOver90 * 100) / 100,
         partiesCount: parties.length,
         openPartiesCount: items.filter(i => i.netDue > 0).length,
@@ -368,10 +384,11 @@ class AgingService {
   }
 
   getBucket(days) {
-    if (days <= 30) return '<30';
+    if (days <= 30) return '0-30';
     if (days <= 45) return '31-45';
     if (days <= 60) return '46-60';
-    return '>60';
+    if (days <= 90) return '61-90';
+    return '90+';
   }
 
   parseTallyDate(dStr) {
