@@ -6,6 +6,7 @@ const folderUpdater = require('./folder-updater');
 const { generateAllOpenDebtorPdfs } = require('./generate-pdf-statement');
 const { generateLedgerData } = require('./generate-ledger-data');
 const { generateStatement45Files } = require('./statement45-service');
+const { pushAllToSupabase } = require('./supabase-sync');
 const { execSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
@@ -156,6 +157,24 @@ async function syncAll(options = {}) {
     console.log('   ✅ Directory timestamps aligned.\n');
   } catch (fErr) {
     console.warn('   ⚠️ Folder updater notice:', fErr.message, '\n');
+  }
+
+  // 9b. Push Live Snapshots, Ledgers & Vouchers to Supabase Cloud
+  let supabaseReport = null;
+  if (options.skipSupabase !== true) {
+    console.log('☁️  Pushing live snapshots & registers to Supabase Cloud...');
+    try {
+      supabaseReport = await pushAllToSupabase(path.join(ROOT, 'web', 'data'));
+      const syncedSnaps = Object.values(supabaseReport.snapshots || {}).filter(v => v === 'synced').length;
+      const totalSnaps = Object.keys(supabaseReport.snapshots || {}).length;
+      console.log(`   ✅ Supabase: ${syncedSnaps}/${totalSnaps} snapshots | parties: ${supabaseReport.parties || 'none'} | vouchers: ${supabaseReport.vouchers || 'none'}`);
+      if (supabaseReport.errors && supabaseReport.errors.length > 0) {
+        console.warn('   ⚠️ Supabase warnings:', supabaseReport.errors.join('; '));
+      }
+      console.log('');
+    } catch (supaErr) {
+      console.warn('   ⚠️ Supabase push warning:', supaErr.message, '\n');
+    }
   }
 
   // 10. Push to Git remote (skillifestyle/master) to deliver to Google Play Store Android app

@@ -368,13 +368,13 @@ async function supabaseFetchSnapshot(snapshotKey) {
   if (!navigator.onLine || window._supabaseUnavailable) return null;
   try {
     const controller = new AbortController();
-    const tid = setTimeout(() => controller.abort(), 1500);
+    const tid = setTimeout(() => controller.abort(), 5000);
     const res = await fetch(`${SUPABASE_URL}/rest/v1/skil_snapshots?key=eq.${encodeURIComponent(snapshotKey)}&select=payload,updated_at`, {
       headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` },
       signal: controller.signal
     });
     clearTimeout(tid);
-    if (res.status === 404) {
+    if (res.status === 404 || res.status === 401 || res.status === 403) {
       window._supabaseUnavailable = true;
       return null;
     }
@@ -383,7 +383,7 @@ async function supabaseFetchSnapshot(snapshotKey) {
       if (rows && rows.length > 0 && rows[0].payload) return rows[0].payload;
     }
   } catch {
-    window._supabaseUnavailable = true;
+    // Transient timeout/network error on one snapshot should fall back without blacklisting Supabase for all calls
   }
   return null;
 }

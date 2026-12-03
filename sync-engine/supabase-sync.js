@@ -37,7 +37,7 @@ async function fetchSnapshot(key) {
   return { ok: true, status: res.status, data: arr?.[0]?.payload || null, updatedAt: arr?.[0]?.updated_at || null };
 }
 
-async function pushAllToSupabase(dataDir = path.join(__dirname, '..', 'data')) {
+async function pushAllToSupabase(dataDir = path.join(__dirname, '..', 'web', 'data')) {
   const report = {
     url: SUPABASE_URL,
     timestamp: new Date().toISOString(),
@@ -54,12 +54,26 @@ async function pushAllToSupabase(dataDir = path.join(__dirname, '..', 'data')) {
     try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; }
   };
 
+  const rawLedgers = readJson('ledgers.json');
+  const rawVouchers = readJson('vouchers.json');
+
+  // Strip bulky raw Tally XML blobs from cloud snapshots so web/Android fetch in <500ms
+  const cleanLedgers = Array.isArray(rawLedgers)
+    ? rawLedgers.map(({ raw, ...rest }) => rest)
+    : rawLedgers;
+  const cleanVouchers = rawVouchers
+    ? (Array.isArray(rawVouchers)
+        ? rawVouchers.map(({ raw, ...rest }) => rest)
+        : { ...rawVouchers, items: (rawVouchers.items || []).map(({ raw, ...rest }) => rest) })
+    : null;
+
   const snapshotMap = {
     'status': readJson('status.json'),
     'overview': readJson('overview.json'),
     'aging': readJson('aging.json'),
-    'ledgers': readJson('ledgers.json'),
-    'vouchers': readJson('vouchers.json'),
+    'ledgers': cleanLedgers,
+    'vouchers': cleanVouchers,
+    'ledger_data': readJson('ledger-data.json'),
     'master_grid': readJson('master-grid.json'),
     'inventory': readJson('inventory.json'),
     'schemes': readJson('schemes.json'),
@@ -93,29 +107,32 @@ async function pushAllToSupabase(dataDir = path.join(__dirname, '..', 'data')) {
 
   // Push normalized parties & vouchers if schema is active
   if (report.tablesReady) {
-    const ledgers = snapshotMap.ledgers;
+    const ledgers = rawLedgers;
     if (Array.isArray(ledgers) && ledgers.length > 0) {
-      const partyRows = ledgers.map(l => ({
-        name: l.name,
-        parent: l.parent || '',
-        category: l.category || '',
-        state: l.state || '',
-        city: l.city || '',
-        gstin: l.gstin || '',
-        mobile: l.mobile || '',
-        address: l.address || '',
-        opening_balance: Number(l.openingBalance) || 0,
-        closing_balance: Number(l.closingBalance) || 0,
-        current_outstanding: Number(l.currentOutstanding) || 0,
-        balance_type: l.balanceType || 'Dr',
-        updated_at: new Date().toISOString()
-      }));
+      const partyRows = ledgers.map(l => {
+        const closing = Number(l.closingBalance) || 0;
+        return {
+          name: l.name,
+          parent: l.parent || '',
+          category: l.category || l.parent || '',
+          state: l.state || '',
+          city: l.city || '',
+          gstin: l.gstin || '',
+          mobile: l.mobile || l.phone || '',
+          address: l.address || '',
+          opening_balance: Number(l.openingBalance) || 0,
+          closing_balance: closing,
+          current_outstanding: Number(l.currentOutstanding) || Math.abs(closing),
+          balance_type: l.balanceType || (closing < 0 ? 'Dr' : 'Cr'),
+          updated_at: new Date().toISOString()
+        };
+      });
       const pRes = await upsertTable('skil_parties', partyRows, 'name');
       report.parties = pRes.ok ? `synced (${partyRows.length})` : `HTTP ${pRes.status}`;
       if (!pRes.ok) report.errors.push(`skil_parties: ${pRes.status} ${pRes.body.slice(0, 140)}`);
     }
 
-    const vouchersObj = snapshotMap.vouchers;
+    const vouchersObj = rawVouchers;
     const vList = Array.isArray(vouchersObj)
       ? vouchersObj
       : (vouchersObj?.items || Object.values(vouchersObj || {}));

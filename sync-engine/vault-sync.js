@@ -158,32 +158,34 @@ class VaultSync {
   }
 
   /**
-   * Post encrypted vault payload to Supabase
+   * Post encrypted vault metadata to Supabase skil_snapshots (avoids invalid /auth/v1/user calls)
    */
   async uploadToSupabase(encryptedVault) {
-    console.log('[Supabase] Syncing encrypted vault to Supabase...');
+    console.log('[Supabase] Syncing encrypted vault metadata to Supabase...');
     return new Promise((resolve) => {
-      // Post to Supabase storage or auth/profile metadata
-      const payload = JSON.stringify({
-        filename: 'skil_vault_encrypted.json',
-        algorithm: encryptedVault.algorithm,
-        timestamp: encryptedVault.timestamp,
-        iterations: encryptedVault.iterations,
-        salt: encryptedVault.salt,
-        iv: encryptedVault.iv,
-        tag: encryptedVault.tag,
-        data: encryptedVault.data
-      });
+      const payload = JSON.stringify([{
+        key: 'vault_meta',
+        payload: {
+          filename: 'skil_vault_encrypted.json',
+          format: encryptedVault.format,
+          algorithm: encryptedVault.algorithm,
+          timestamp: encryptedVault.timestamp,
+          iterations: encryptedVault.iterations,
+          dataLength: encryptedVault.dataLength
+        },
+        record_count: 1,
+        updated_at: new Date().toISOString()
+      }]);
 
-      // We attempt to store snapshot into Supabase user metadata or bucket
       const req = https.request({
         hostname: 'psykhsowmqtdffqcsbxf.supabase.co',
-        path: '/auth/v1/user',
-        method: 'PUT',
+        path: '/rest/v1/skil_snapshots?on_conflict=key',
+        method: 'POST',
         headers: {
           'apikey': SUPABASE_KEY,
           'Authorization': `Bearer ${SUPABASE_KEY}`,
           'Content-Type': 'application/json',
+          'Prefer': 'resolution=merge-duplicates,return=minimal',
           'Content-Length': Buffer.byteLength(payload)
         }
       }, (res) => {
