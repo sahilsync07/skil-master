@@ -1,0 +1,954 @@
+=== 1. REAL NON-ZERO STOCK CLOSING BALANCES ===
+  • AJ CEG 1003 B.BLUE 06/09 MRP135/- | Closing: 48 Pairs =  1 Box | Value: ₹-3858.24
+  • AJ CEG 1003 B.BLUE 06/10 MRP135/- | Closing: 48 Pairs =  1 Box | Value: ₹-3858.24
+  • AJ CEG 1009 YELLOW 06/10 MRP135/- | Closing: 48 Pairs =  1 Box | Value: ₹-3858.24
+  • AJ LOOK 11 B.GREEN 06/10 MRP179/- | Closing: 48 Pairs =  1 Box | Value: ₹-5114.88
+  • AJ NANO 07 P.BLUE 09/01 MRP129/- | Closing: 60 Pairs =  1 Box | Value: ₹-4139.4
+  • AJ PUG 8511/1 05/09 MRP299/- | Closing: 30 Pairs =  1 Box | Value: ₹-5339.7
+  • AJ PUG 8511/4 07/10 MRP299/- | Closing: 30 Pairs =  1 Box | Value: ₹-5339.7
+  • AJ PUG 8518/73 05/09 MRP296/- | Closing: 30 Pairs =  1 Box | Value: ₹-5286
+  • AJ PUG 8527/9 06/10 MRP275/- | Closing: 30 Pairs =  1 Box | Value: ₹-5160.9
+  • AJ PUG 8529/1 06/10 MRP275/- | Closing: 30 Pairs =  1 Box | Value: ₹-4910.4
+  • AJ PUG 8545/73 06/10 MRP289/- | Closing: 30 Pairs =  1 Box | Value: ₹-5160.3
+
+=== 2. PUR #101 (1900429264) & SALES SKIL-102 DETAIL ===
+Pur #101:
+Sales SKIL-102:
+PDF 101 raw:
+IRN : cbdf80451142366f73ca0498aa80078e472273b227a76da9820abf46324a3b44
+Acknowledgement No. : 182624530130470
+Inv. No. : 1900429264
+Inv. Date : 23.11.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+DELIGHT FOOT WEAR
+2-11-2, NEAR POLYSTER HOUSE, VULLU,VEEDHI,
+VIZIANAGARAM,,VIZIANAGARAM-535001(India)
+GSTIN: 37AVCPK2090B1ZZ
+Phone: 9440548998 /
+[code:93086
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300373462 (L1)
+Order Date :23.11.2026
+Dealer Code:93081
+PO No. : NOV'26
+PO Date : 23.11.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL59212560
+1AJ CUSHION 024 BL + BZ SZ-02X05
+(60)/B1
+HSN/SAC: 640220
+60 2 120 137.00 81.57 9,788.40
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL59234560
+1AJ CUSHION 024 BL + BZ SZ-04X05
+(60)/B1
+HSN/SAC: 640220
+60 2 120 137.00 81.57 9,788.40
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL593061048
+1AJ CUSHION 024 BL + BZ SZ-6X10
+(48)/B1
+HSN/SAC: 640220
+48 6 288 146.00 86.92 25,032.96
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL59336948
+1AJ CUSHION 024 BL + BZ SZ-6X9
+(48)/B1
+HSN/SAC: 640220
+48 3 144 146.00 86.92 12,516.48
+-------------------------------------------------------------------------------------------------------------------------------------
+To
+tal
+:
+13 672 57,126.24
+Add:IN:Integrated GST-OP(5.00%) Based On 57126.24 2,856.31
+Add:Sales RO(+) 0.45
+------------------
+Grand Total: Rupees FIFTY NINE THOUSAND NINE HUNDRED
+EIGHTY THREE Only
+59,983.00
+-------------------------------------------------------------------------------------------------------------------------------------
+Page: 1
+Continued....
+
+-- 1 of 2 --
+
+IRN : cbdf80451142366f73ca0498aa80078e472273b227a76da9820abf46324a3b44
+Acknowledgement No. : 182624530130470
+Inv. No. : 1900429264
+Inv. Date : 23.11.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+DELIGHT FOOT WEAR
+2-11-2, NEAR POLYSTER HOUSE, VULLU,VEEDHI,
+VIZIANAGARAM,,VIZIANAGARAM-535001(India)
+GSTIN: 37AVCPK2090B1ZZ
+Phone: 9440548998 /
+[code:93086
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300373462 (L1)
+Order Date :23.11.2026
+Dealer Code:93081
+PO No. : NOV'26
+PO Date : 23.11.2026
+e-Waybill No.:
+e-Waybill Date:
+Private Marker:
+Vehicle No.:
+Destination:
+Billing Remarks:
+-------------------------------------------------------------------------------------------------------------------------------------
+E. & O.E.
+For AJANTA SHOES (INDIA) PVT. LTD.
+Receiver Signature with rubber stamp Aurthorised Signatory
+(Goods once sold can not be returned)
+ALL DISPUTES ARE SUBJECT TO KOLKATA JURISDICTION ONLY
+Interest @18% shall be charged if the bill is not paid within the due date Page: 2
+
+-- 2 of 2 --
+
+
+
+=== 3. CUBIX PURCHASES & SALES DETAIL ===
+
+--- Cubix Pur #58 (2026-27/2155, 20261021, ₹65029) <-> Sales SKIL-058 (FAMOUS FOOT WEAR, ₹65029) ---
+Purchase Lines:
+  CB 50291 BLACK 05/09 MRP359/- | 36 Pairs =  1 Box | rate=208.00/Pairs | disc=0% | amt=-7488
+  CB 69001 BROWN 05/09 MRP399/- | 30 Pairs =  1 Box | rate=231.00/Pairs | disc=0% | amt=-6930
+  CB 50433 CHIKKU 05/09 MRP349/- | 36 Pairs =  1 Box | rate=202.00/Pairs | disc=0% | amt=-7272
+  CB 69001 BEIGE 05/09 MRP399/- | 30 Pairs =  1 Box | rate=231.00/Pairs | disc=0% | amt=-6930
+  CB 74008 BLACK 05/09 MRP379/- | 30 Pairs =  1 Box | rate=220.00/Pairs | disc=0% | amt=-6600
+  CB 74003 BEIGE 05/09 MRP359/- | 30 Pairs =  1 Box | rate=208.00/Pairs | disc=0% | amt=-6240
+  CB 74008 BEIGE 05/09 MRP379/- | 30 Pairs =  1 Box | rate=220.00/Pairs | disc=0% | amt=-6600
+  CB 74008 PINK 05/09 MRP379/- | 30 Pairs =  1 Box | rate=220.00/Pairs | disc=0% | amt=-6600
+  CB 50433 FOSSIL 05/09 MRP349/- | 36 Pairs =  1 Box | rate=202.00/Pairs | disc=0% | amt=-7272
+Sales Lines:
+  CB 50291 BLACK 05/09 MRP359/- | 36 Pairs =  1 Box | rate=208.00/Pairs | disc=0% | amt=7488
+  CB 69001 BROWN 05/09 MRP399/- | 30 Pairs =  1 Box | rate=231.00/Pairs | disc=0% | amt=6930
+  CB 50433 CHIKKU 05/09 MRP349/- | 36 Pairs =  1 Box | rate=202.00/Pairs | disc=0% | amt=7272
+  CB 69001 BEIGE 05/09 MRP399/- | 30 Pairs =  1 Box | rate=231.00/Pairs | disc=0% | amt=6930
+  CB 74008 BLACK 05/09 MRP379/- | 30 Pairs =  1 Box | rate=220.00/Pairs | disc=0% | amt=6600
+  CB 74003 BEIGE 05/09 MRP359/- | 30 Pairs =  1 Box | rate=208.00/Pairs | disc=0% | amt=6240
+  CB 74008 BEIGE 05/09 MRP379/- | 30 Pairs =  1 Box | rate=220.00/Pairs | disc=0% | amt=6600
+  CB 74008 PINK 05/09 MRP379/- | 30 Pairs =  1 Box | rate=220.00/Pairs | disc=0% | amt=6600
+  CB 50433 FOSSIL 05/09 MRP349/- | 36 Pairs =  1 Box | rate=202.00/Pairs | disc=0% | amt=7272
+
+--- Cubix Pur #77 (2026-27/2383, 20261109, ₹105720) <-> Sales SKIL-077 (M/S.SHREE FOOTWEAR, ₹105720) ---
+Purchase Lines:
+  CB 60601 GREY 01/04 MRP279/- | 40 Pairs =  1 Box | rate=154.00/Pairs | disc=0% | amt=-6160
+  CB 60610 LAV 05/09 MRP349/- | 80 Pairs =  2 Box | rate=193.00/Pairs | disc=0% | amt=-15440
+  CB 60604 COFFEE 05/09 MRP329/- | 80 Pairs =  2 Box | rate=182.00/Pairs | disc=0% | amt=-14560
+  CB 74532 BLACK 05/09 MRP349/- | 80 Pairs =  2 Box | rate=193.00/Pairs | disc=0% | amt=-15440
+  CB 76546 PINK 05/09 MRP349/- | 60 Pairs =  2 Box | rate=193.00/Pairs | disc=0% | amt=-11580
+  CB 74559 BEIGE 05/09 MRP349/- | 30 Pairs =  1 Box | rate=193.00/Pairs | disc=0% | amt=-5790
+  CB 74002 BLACK 05/09 MRP359/- | 30 Pairs =  1 Box | rate=198.00/Pairs | disc=0% | amt=-5940
+  CB 21576 BLACK 05/09 MRP329/- | 72 Pairs =  2 Box | rate=182.00/Pairs | disc=0% | amt=-13104
+  CB 21521 BLACK 05/09 MRP318/- | 72 Pairs =  2 Box | rate=176.00/Pairs | disc=0% | amt=-12672
+Sales Lines:
+  CB 60601 GREY 01/04 MRP279/- | 40 Pairs =  1 Box | rate=154.00/Pairs | disc=0% | amt=6160
+  CB 60610 LAV 05/09 MRP349/- | 80 Pairs =  2 Box | rate=193.00/Pairs | disc=0% | amt=15440
+  CB 60604 COFFEE 05/09 MRP329/- | 80 Pairs =  2 Box | rate=182.00/Pairs | disc=0% | amt=14560
+  CB 74532 BLACK 05/09 MRP349/- | 80 Pairs =  2 Box | rate=193.00/Pairs | disc=0% | amt=15440
+  CB 76546 PINK 05/09 MRP349/- | 60 Pairs =  2 Box | rate=193.00/Pairs | disc=0% | amt=11580
+  CB 74559 BEIGE 05/09 MRP349/- | 30 Pairs =  1 Box | rate=193.00/Pairs | disc=0% | amt=5790
+  CB 74002 BLACK 05/09 MRP359/- | 30 Pairs =  1 Box | rate=198.00/Pairs | disc=0% | amt=5940
+  CB 21576 BLACK 05/09 MRP329/- | 72 Pairs =  2 Box | rate=182.00/Pairs | disc=0% | amt=13104
+  CB 21521 BLACK 05/09 MRP318/- | 72 Pairs =  2 Box | rate=176.00/Pairs | disc=0% | amt=12672
+
+--- Cubix Pur #86 (2026-27/2420, 20261118, ₹69422) <-> Sales SKIL-087 (M/S.SHREE FOOTWEAR, ₹69422) ---
+Purchase Lines:
+  CB 60601 GREY 01/04 MRP279/- | 40 Pairs =  1 Box | rate=154.00/Pairs | disc=0% | amt=-6160
+  CB 21577 WINE 05/09 MRP319/- | 72 Pairs =  2 Box | rate=176.00/Pairs | disc=0% | amt=-12672
+  CB 74002 BROWN 05/09 MRP359/- | 30 Pairs =  1 Box | rate=198.00/Pairs | disc=0% | amt=-5940
+  CB 60627 GREEN 05/09 MRP329/- | 80 Pairs =  2 Box | rate=182.00/Pairs | disc=0% | amt=-14560
+  CB 60630 COPPER 05/09 MRP309/- | 80 Pairs =  2 Box | rate=171.00/Pairs | disc=0% | amt=-13680
+  CB 21593 BROWN 05/09 MRP329/- | 72 Pairs =  2 Box | rate=182.00/Pairs | disc=0% | amt=-13104
+Sales Lines:
+  CB 60601 GREY 01/04 MRP279/- | 40 Pairs =  1 Box | rate=154.00/Pairs | disc=0% | amt=6160
+  CB 21577 WINE 05/09 MRP319/- | 72 Pairs =  2 Box | rate=176.00/Pairs | disc=0% | amt=12672
+  CB 74002 BROWN 05/09 MRP359/- | 30 Pairs =  1 Box | rate=198.00/Pairs | disc=0% | amt=5940
+  CB 60627 GREEN 05/09 MRP329/- | 80 Pairs =  2 Box | rate=182.00/Pairs | disc=0% | amt=14560
+  CB 60630 COPPER 05/09 MRP309/- | 80 Pairs =  2 Box | rate=171.00/Pairs | disc=0% | amt=13680
+  CB 21593 BROWN 05/09 MRP329/- | 72 Pairs =  2 Box | rate=182.00/Pairs | disc=0% | amt=13104
+
+--- Cubix Pur #90 (2026-27/2459, 20261119, ₹77156) <-> Sales SKIL-091 (FAMOUS FOOT WEAR, ₹106747) ---
+Purchase Lines:
+  CB 21535 LAV 05/09 MRP339/- | 36 Pairs =  1 Box | rate=142.00/Pairs | disc=0% | amt=-5112
+  CB 21535 PINK 05/09 MRP339/- | 36 Pairs =  1 Box | rate=142.00/Pairs | disc=0% | amt=-5112
+  CB 29507 GREEN 04/09 MRP389/- | 30 Pairs =  1 Box | rate=163.00/Pairs | disc=0% | amt=-4890
+  CB 29507 BLACK 04/09 MRP389/- | 30 Pairs =  1 Box | rate=163.00/Pairs | disc=0% | amt=-4890
+  CB 24521 BISCUIT 04/08 MRP429/- | 24 Pairs =  1 Box | rate=180.00/Pairs | disc=0% | amt=-4320
+  CB 24523 GREEN 05/09 MRP459/- | 24 Pairs =  1 Box | rate=193.00/Pairs | disc=0% | amt=-4632
+  CB 69001 BROWN 05/09 MRP399/- | 30 Pairs =  1 Box | rate=168.00/Pairs | disc=0% | amt=-5040
+  CB 69001 BEIGE 05/09 MRP399/- | 30 Pairs =  1 Box | rate=168.00/Pairs | disc=0% | amt=-5040
+  CB 74008 PINK 05/09 MRP379/- | 30 Pairs =  1 Box | rate=159.00/Pairs | disc=0% | amt=-4770
+  CB 74008 BLACK 05/09 MRP379/- | 30 Pairs =  1 Box | rate=159.00/Pairs | disc=0% | amt=-4770
+  CB 21586 SILVER 05/09 MRP339/- | 36 Pairs =  1 Box | rate=142.00/Pairs | disc=0% | amt=-5112
+  CB 21586 GOLD 05/09 MRP339/- | 36 Pairs =  1 Box | rate=142.00/Pairs | disc=0% | amt=-5112
+  CB 21590 GOLD 05/09 MRP329/- | 36 Pairs =  1 Box | rate=138.00/Pairs | disc=0% | amt=-4968
+  CB 29507 MAROON 04/09 MRP389/- | 30 Pairs =  1 Box | rate=163.00/Pairs | disc=0% | amt=-4890
+  CB 21577 WINE 05/09 MRP319/- | 36 Pairs =  1 Box | rate=134.00/Pairs | disc=0% | amt=-4824
+Sales Lines:
+  CB 21535 LAV 05/09 MRP339/- | 36 Pairs =  1 Box | rate=197.00/Pairs | disc=0% | amt=7092
+  CB 21535 PINK 05/09 MRP339/- | 36 Pairs =  1 Box | rate=197.00/Pairs | disc=0% | amt=7092
+  CB 29507 GREEN 04/09 MRP389/- | 30 Pairs =  1 Box | rate=226.00/Pairs | disc=0% | amt=6780
+  CB 29507 BLACK 04/09 MRP389/- | 30 Pairs =  1 Box | rate=226.00/Pairs | disc=0% | amt=6780
+  CB 24521 BISCUIT 04/08 MRP429/- | 24 Pairs =  1 Box | rate=249.00/Pairs | disc=0% | amt=5976
+  CB 24523 GREEN 05/09 MRP459/- | 24 Pairs =  1 Box | rate=266.00/Pairs | disc=0% | amt=6384
+  CB 69001 BROWN 05/09 MRP399/- | 30 Pairs =  1 Box | rate=231.00/Pairs | disc=0% | amt=6930
+  CB 69001 BEIGE 05/09 MRP399/- | 30 Pairs =  1 Box | rate=231.00/Pairs | disc=0% | amt=6930
+  CB 74008 PINK 05/09 MRP379/- | 30 Pairs =  1 Box | rate=220.00/Pairs | disc=0% | amt=6600
+  CB 74008 BLACK 05/09 MRP379/- | 30 Pairs =  1 Box | rate=220.00/Pairs | disc=0% | amt=6600
+  CB 21586 SILVER 05/09 MRP339/- | 36 Pairs =  1 Box | rate=197.00/Pairs | disc=0% | amt=7092
+  CB 21586 GOLD 05/09 MRP339/- | 36 Pairs =  1 Box | rate=197.00/Pairs | disc=0% | amt=7092
+  CB 21590 GOLD 05/09 MRP329/- | 36 Pairs =  1 Box | rate=191.00/Pairs | disc=0% | amt=6876
+  CB 29507 MAROON 04/09 MRP389/- | 30 Pairs =  1 Box | rate=226.00/Pairs | disc=0% | amt=6780
+  CB 21577 WINE 05/09 MRP319/- | 36 Pairs =  1 Box | rate=185.00/Pairs | disc=0% | amt=6660
+
+--- PDF 077 (Cubix 2026-27/2383) ---
+TAX INVOICE
+IRN : abf9201975cebd4c84d125bed9eb54370d254922fc-
+95e5b8a22ec515a8206ca6
+Ack No. : 152627834906252
+Ack Date : 9-Nov-26
+e-Invoice
+CUBIX FOOTCARE - (2026-27)
+PLOT NO.11, MINI INDUSTRIAL ESTATE
+CHERUVANNUR,NALLALAM
+KOZHIKODE-673027
+PH:9388475777
+MSME : UDYAM-KL-08-0004354
+GSTIN/UIN: 32AANFC7817J1Z8
+State Name : Kerala, Code : 32
+E-Mail : cubixfootcare@gmail.com
+Consignee (Ship to)
+SHREE FOOTWEAR
+SY NO 287/7 , 287/8 , PEDDAPADU ROAD
+PATRUNIVALASA PANCHAYAT
+SRIKAKULAM , ANDRAPRADESH
+532001
+GSTIN/UIN : 37AEBPP0086L1Z9
+State Name : Andhra Pradesh, Code : 37
+Buyer (Bill to)
+SKIL LIFESTYLE LLP
+SHOP NO-7A , D NO 28-10-4 , FLOOR NO-3
+VASAVI PLAZA , THEATRE ROAD , JAGADAMBA JN
+NEAR JAGADAMBA JUNCTION
+VISAKHAPATNAM
+530020
+GSTIN/UIN : 37AFZFS2777J1ZV
+State Name : Andhra Pradesh, Code : 37
+Invoice No. e-Way Bill No.
+2026-27/2383 562103368284
+Delivery Note
+Reference No. & Date.
+2026-27/2383 dt. 9-Nov-26
+Buyer’s Order No.
+Dispatch Doc No.
+Dispatched through
+Dated
+9-Nov-26
+Mode/Terms of Payment
+Other References
+Dated
+Delivery Note Date
+Destination
+Terms of Delivery
+Sl Description of Goods Amount	Disc. Amt	per	Rate	Quantity	Alt. Quantity	MRP/	HSN/SAC
+No. Marginal
+1 Cubix C-60601 Grey
+1*4 (40) (N )
+6,160.00	pair	154.00	40 pair	1 case	279.00/pair	640299
+2 CUBIX C-60610 M.
+LAVENDER 5*9 (40)
+(N)
+15,440.00	pair	193.00	80 pair	2 case	349.00/pair	640299
+3 CUBIX C-60604
+COFFEE 5*9 (40)N
+14,560.00	pair	182.00	80 pair	2 case	329.00/pair	640299
+4 CUBIX L-74532
+BLACK 5*9 (40) (N)
+15,440.00	pair	193.00	80 pair	2 case	349.00/pair	640299
+5 Cubix L-76546 Pink
+5*9 (30) (N)
+11,580.00	pair	193.00	60 pair	2 case	349.00/pair	640299
+6 CUBIX L-74559
+BEIGE 5*9 (30) (N)
+5,790.00	pair	193.00	30 pair	1 case	349.00/pair	640299
+7 CUBIX L-74002
+BLACK 5*9 (30) (N)
+5,940.00	pair	198.00	30 pair	1 case	359.00/pair	640299
+8 CUBIX E-21576
+BLACK 5*9 (36)(N)
+13,104.00	pair	182.00	72 pair	2 case	329.00/pair	640299
+continued to page number 2
+This is a Computer Generated Invoice
+
+-- 1 of 4 --
+
+TAX INVOICE(Page 2)
+CUBIX FOOTCARE - (2026-27)
+PLOT NO.11, MINI INDUSTRIAL ESTATE
+CHERUVANNUR,NALLALAM
+KOZHIKODE-673027
+PH:9388475777
+MSME : UDYAM-KL-08-0004354
+GSTIN/UIN: 32AANFC7817J1Z8
+State Name : Kerala, Code : 32
+E-Mail : cubixfootcare@gmail.com
+Consignee (Ship to)
+SHREE FOOTWEAR
+SY NO 287/7 , 287/8 , PEDDAPADU ROAD
+PATRUNIVALASA PANCHAYAT
+SRIKAKULAM , ANDRAPRADESH
+532001
+GSTIN/UIN : 37AEBPP0086L1Z9
+State Name : Andhra Pradesh, Code : 37
+Buyer (Bill to)
+SKIL LIFESTYLE LLP
+SHOP NO-7A , D NO 28-10-4 , FLOOR NO-3
+VASAVI PLAZA , THEATRE ROAD , JAGADAMBA JN
+NEAR JAGADAMBA JUNCTION
+VISAKHAPATNAM
+530020
+GSTIN/UIN : 37AFZFS2777J1ZV
+State Name : Andhra Pradesh, Code : 37
+Invoice No. e-Way Bill No.
+2026-27/2383 562103368284
+Delivery Note
+Reference No. & Date.
+2026-27/2383 dt. 9-Nov-26
+Buyer’s Order No.
+Dispatch Doc No.
+Dispatched through
+Dated
+9-Nov-26
+Mode/Terms of Payment
+Other References
+Dated
+Delivery Note Date
+Destination
+Terms of Delivery
+Sl Description of Goods Amount	Disc. Amt	per	Rate	Quantity	Alt. Quantity	MRP/	HSN/SAC
+No. Marginal
+9 Cubix E-21521
+Black 5*9 (36)(N)
+12,672.00	pair	176.00	72 pair	2 case	318.00/pair	640299
+1,00,686.00
+OUTPUT IGST @ 5% 5,034.30
+Less : Round Off (-)0.30
+Total ī1,05,720.00	544 pair	15 case
+Amount Chargeable (in words) E. & O.E
+INR One Lakh Five Thousand Seven Hundred Twenty Only
+HSN/SAC Total	IGST	Taxable
+Tax Amount	Amount	Rate	Value
+640299 5,034.30	5,034.30	5%	1,00,686.00
+Total 5,034.30	5,034.30	1,00,686.00
+Tax Amount (in words) : INR Five Thousand Thirty Four and Thirty paise Only
+Declaration
+We declare that this invoice shows the actual price of the goods described and that all particulars are true and correct.
+Customer’s Seal and Signature for CUBIX FOOTCARE - (2026-27)
+Authorised Signatory
+This is a Computer Generated Invoice
+
+-- 2 of 4 --
+
+e-Way Bill
+Doc No. : Tax Invoice - 2026-27/2383
+Date : 9-Nov-26
+IRN : abf9201975cebd4c84d125bed9eb54370d254922fc95e5b8a22ec515a8206ca6
+Ack No. : 152627834906252
+Ack Date : 9-Nov-26
+e-Way Bill
+1. e-Way Bill Details
+e-Way Bill No. : 562103368284 Mode : 9-Nov-26 12:53 PM	Generated Date :
+Generated By : 32AANFC7817J1Z8 Approx Distance : 1511 KM Valid Upto :
+Supply Type : Outward-Supply Transaction Type : Bill To - Ship To
+2. Address Details
+From
+CUBIX FOOTCARE - (2026-27)
+GSTIN : 32AANFC7817J1Z8
+Kerala
+Dispatch From
+PLOT NO.11, MINI INDUSTRIAL ESTATE, CHERUVANNUR,
+NALLALAM, KOZHIKODE-673027, PH:9388475777, MSME :
+UDYAM-KL-08-0004354 KOZHIKODE Kerala 673027
+To
+SKIL LIFESTYLE LLP
+GSTIN : 37AFZFS2777J1ZV
+Andhra Pradesh
+Ship To
+SY NO 287/7 , 287/8 , PEDDAPADU ROAD,
+PATRUNIVALASA PANCHAYAT, SRIKAKULAM ,
+ANDRAPRADESH, 532001 SRIKAKULAM Andhra Pradesh
+3. Goods Details
+HSN Product Name & Desc Tax Rate	Taxable Amt	Quantity
+Code (I)
+640299 Cubix C-60601 Grey 1*4 (40) (N ) & Cubix C-60601 Grey 1*4 (40) (
+N )
+5	6,160.00	PRS	40
+640299 CUBIX C-60610 M.LAVENDER 5*9 (40)(N) & CUBIX C-60610 M.
+LAVENDER 5*9 (40)(N)
+5	15,440.00	PRS	80
+640299 CUBIX C-60604 COFFEE 5*9 (40)N & CUBIX C-60604 COFFEE 5
+*9 (40)N
+5	14,560.00	PRS	80
+640299 CUBIX L-74532 BLACK 5*9 (40) (N) & CUBIX L-74532 BLACK 5*9 (
+40) (N)
+5	15,440.00	PRS	80
+640299 Cubix L-76546 Pink 5*9 (30) (N) & Cubix L-76546 Pink 5*9 (30) (N) 5	11,580.00	PRS	60
+640299 CUBIX L-74559 BEIGE 5*9 (30) (N) & CUBIX L-74559 BEIGE 5*9 (
+30) (N)
+5	5,790.00	PRS	30
+640299 CUBIX L-74002 BLACK 5*9 (30) (N) & CUBIX L-74002 BLACK 5*9 (
+30) (N)
+5	5,940.00	PRS	30
+640299 CUBIX E-21576 BLACK 5*9 (36)(N) & CUBIX E-21576 BLACK 5*9 (
+36)(N)
+5	13,104.00	PRS	72
+continued to page number 2
+
+-- 3 of 4 --
+
+Page 2
+e-Way Bill
+Doc No. : Tax Invoice - 2026-27/2383
+Date : 9-Nov-26
+IRN : abf9201975cebd4c84d125bed9eb54370d254922fc95e5b8a22ec515a8206ca6
+Ack No. : 152627834906252
+Ack Date : 9-Nov-26
+e-Way Bill
+1. e-Way Bill Details
+e-Way Bill No. : 562103368284 Mode : 9-Nov-26 12:53 PM	Generated Date :
+Generated By : 32AANFC7817J1Z8 Approx Distance : 1511 KM Valid Upto :
+Supply Type : Outward-Supply Transaction Type : Bill To - Ship To
+3. Goods Details
+HSN Product Name & Desc Tax Rate	Taxable Amt	Quantity
+Code (I)
+640299 Cubix E-21521 Black 5*9 (36)(N) & Cubix E-21521 Black 5*9 (36)(
+N)
+5	12,672.00	PRS	72
+Tot.Taxable Amt : 1,00,686.00 Other Amt : (-)0.30 1,05,720.00	Total Inv Amt :
+IGST Amt : 5,034.30
+4. Transportation Details
+Transporter ID : 88AAECS4363H1ZA Doc No. :
+Name : SAFEEXPRESS Date :
+5. Vehicle Details
+Vehicle No. : From : KOZHIKODE CEWB No. :
+
+-- 4 of 4 --
+
+
+
+--- PDF 090 (Cubix 2026-27/2459) ---
+TAX INVOICE
+IRN : 6862bacca56e2e542282c8ce47880b56c22c431008-
+6eb0172fd0b09f1caa2cb6
+Ack No. : 152627944434900
+Ack Date : 19-Nov-26
+e-Invoice
+CUBIX FOOTCARE - (2026-27)
+PLOT NO.11, MINI INDUSTRIAL ESTATE
+CHERUVANNUR,NALLALAM
+KOZHIKODE-673027
+PH:9388475777
+MSME : UDYAM-KL-08-0004354
+GSTIN/UIN: 32AANFC7817J1Z8
+State Name : Kerala, Code : 32
+E-Mail : cubixfootcare@gmail.com
+Consignee (Ship to)
+FAMOUSE FOOTWEAR
+16-2-1
+KORADA STREET
+CLOCK TOWER , VIZIANAGARAM
+GSTIN/UIN : 37BKVPC0433M1ZV
+State Name : Andhra Pradesh, Code : 37
+Buyer (Bill to)
+SKIL LIFESTYLE LLP
+SHOP NO-7A , D NO 28-10-4 , FLOOR NO-3
+VASAVI PLAZA , THEATRE ROAD , JAGADAMBA JN
+NEAR JAGADAMBA JUNCTION
+VISAKHAPATNAM
+530020
+GSTIN/UIN : 37AFZFS2777J1ZV
+State Name : Andhra Pradesh, Code : 37
+Invoice No. e-Way Bill No.
+2026-27/2459 542108556169
+Delivery Note
+Reference No. & Date.
+2026-27/2459 dt. 19-Nov-26
+Buyer’s Order No.
+Dispatch Doc No.
+Dispatched through
+Dated
+19-Nov-26
+Mode/Terms of Payment
+Other References
+Dated
+Delivery Note Date
+Destination
+Terms of Delivery
+Sl Description of Goods Amount	Disc. Amt	per	Rate	Quantity	Alt. Quantity	MRP/	HSN/SAC
+No. Marginal
+1 CUBIX E-21535
+LAVENDER 5*9 (36)
+(N )
+5,112.00	pair	142.00	36 pair	1 case	339.00/pair	640299
+2 CUBIX E-21535
+PINK 5*9 (36)(N)
+5,112.00	pair	142.00	36 pair	1 case	339.00/pair	640299
+3 CUBIX E-29507
+GREEN 4*9 (30)(N)
+4,890.00	pair	163.00	30 pair	1 case	389.00/pair	640299
+4 CUBIX E -29507
+BLACK 4*9 (30) (N)
+4,890.00	pair	163.00	30 pair	1 case	389.00/pair	640299
+5 CUBIX E-24521
+BISCUIT 4*8 (24) (
+N)
+4,320.00	pair	180.00	24 pair	1 case	429.00/pair	640299
+6 CUBIX E-24523
+GREEN 5*9 (24)(N)
+4,632.00	pair	193.00	24 pair	1 case	459.00/pair	640299
+7 Cubix C-69001
+Brown 5*9 (30) (N)
+5,040.00	pair	168.00	30 pair	1 case	399.00/pair	640299
+8 CUBIX C-69001
+BEIGE 5*9 (30)(N)
+5,040.00	pair	168.00	30 pair	1 case	399.00/pair	640299
+9 CUBIX L-74008
+PINK 5*9 (30) (N)
+4,770.00	pair	159.00	30 pair	1 case	379.00/pair	640299
+continued to page number 2
+This is a Computer Generated Invoice
+
+-- 1 of 5 --
+
+TAX INVOICE(Page 2)
+CUBIX FOOTCARE - (2026-27)
+PLOT NO.11, MINI INDUSTRIAL ESTATE
+CHERUVANNUR,NALLALAM
+KOZHIKODE-673027
+PH:9388475777
+MSME : UDYAM-KL-08-0004354
+GSTIN/UIN: 32AANFC7817J1Z8
+State Name : Kerala, Code : 32
+E-Mail : cubixfootcare@gmail.com
+Consignee (Ship to)
+FAMOUSE FOOTWEAR
+16-2-1
+KORADA STREET
+CLOCK TOWER , VIZIANAGARAM
+GSTIN/UIN : 37BKVPC0433M1ZV
+State Name : Andhra Pradesh, Code : 37
+Buyer (Bill to)
+SKIL LIFESTYLE LLP
+SHOP NO-7A , D NO 28-10-4 , FLOOR NO-3
+VASAVI PLAZA , THEATRE ROAD , JAGADAMBA JN
+NEAR JAGADAMBA JUNCTION
+VISAKHAPATNAM
+530020
+GSTIN/UIN : 37AFZFS2777J1ZV
+State Name : Andhra Pradesh, Code : 37
+Invoice No. e-Way Bill No.
+2026-27/2459 542108556169
+Delivery Note
+Reference No. & Date.
+2026-27/2459 dt. 19-Nov-26
+Buyer’s Order No.
+Dispatch Doc No.
+Dispatched through
+Dated
+19-Nov-26
+Mode/Terms of Payment
+Other References
+Dated
+Delivery Note Date
+Destination
+Terms of Delivery
+Sl Description of Goods Amount	Disc. Amt	per	Rate	Quantity	Alt. Quantity	MRP/	HSN/SAC
+No. Marginal
+10 CUBIX L-74008
+BLACK 5*9 (30) (N)
+4,770.00	pair	159.00	30 pair	1 case	379.00/pair	640299
+11 CUBIX E-21586
+SILVER 5*9 (36)(N)
+5,112.00	pair	142.00	36 pair	1 case	339.00/pair	640299
+12 CUBIX E-21586
+GOLD 5*9 (36) (N)
+5,112.00	pair	142.00	36 pair	1 case	339.00/pair	640299
+13 CUBIX E-21590
+GOLD 5*9 (36) (N)
+4,968.00	pair	138.00	36 pair	1 case	329.00/pair	640299
+14 CUBIX E- 29507
+MEROON 4*9 ( 30 )(
+N)
+4,890.00	pair	163.00	30 pair	1 case	389.00/pair	640299
+15 CUBIX E-21577
+WINE 5*9 (36) (N)
+4,824.00	pair	134.00	36 pair	1 case	319.00/pair	640299
+73,482.00
+OUTPUT IGST @ 5% 3,674.10
+continued to page number 3
+This is a Computer Generated Invoice
+
+-- 2 of 5 --
+
+TAX INVOICE(Page 3)
+CUBIX FOOTCARE - (2026-27)
+PLOT NO.11, MINI INDUSTRIAL ESTATE
+CHERUVANNUR,NALLALAM
+KOZHIKODE-673027
+PH:9388475777
+MSME : UDYAM-KL-08-0004354
+GSTIN/UIN: 32AANFC7817J1Z8
+State Name : Kerala, Code : 32
+E-Mail : cubixfootcare@gmail.com
+Consignee (Ship to)
+FAMOUSE FOOTWEAR
+16-2-1
+KORADA STREET
+CLOCK TOWER , VIZIANAGARAM
+GSTIN/UIN : 37BKVPC0433M1ZV
+State Name : Andhra Pradesh, Code : 37
+Buyer (Bill to)
+SKIL LIFESTYLE LLP
+SHOP NO-7A , D NO 28-10-4 , FLOOR NO-3
+VASAVI PLAZA , THEATRE ROAD , JAGADAMBA JN
+NEAR JAGADAMBA JUNCTION
+VISAKHAPATNAM
+530020
+GSTIN/UIN : 37AFZFS2777J1ZV
+State Name : Andhra Pradesh, Code : 37
+Invoice No. e-Way Bill No.
+2026-27/2459 542108556169
+Delivery Note
+Reference No. & Date.
+2026-27/2459 dt. 19-Nov-26
+Buyer’s Order No.
+Dispatch Doc No.
+Dispatched through
+Dated
+19-Nov-26
+Mode/Terms of Payment
+Other References
+Dated
+Delivery Note Date
+Destination
+Terms of Delivery
+Sl Description of Goods Amount	Disc. Amt	per	Rate	Quantity	Alt. Quantity	MRP/	HSN/SAC
+No. Marginal
+Less : Round Off (-)0.10
+Total ī77,156.00	474 pair	15 case
+Amount Chargeable (in words) E. & O.E
+INR Seventy Seven Thousand One Hundred Fifty Six Only
+HSN/SAC Total	IGST	Taxable
+Tax Amount	Amount	Rate	Value
+640299 3,674.10	3,674.10	5%	73,482.00
+Total 3,674.10	3,674.10	73,482.00
+Tax Amount (in words) : INR Three Thousand Six Hundred Seventy Four and Ten paise Only
+Declaration
+We declare that this invoice shows the actual price of the goods described and that all particulars are true and correct.
+Customer’s Seal and Signature for CUBIX FOOTCARE - (2026-27)
+Authorised Signatory
+This is a Computer Generated Invoice
+
+-- 3 of 5 --
+
+e-Way Bill
+Doc No. : Tax Invoice - 2026-27/2459
+Date : 19-Nov-26
+IRN : 6862bacca56e2e542282c8ce47880b56c22c4310086eb0172fd0b09f1caa2cb6
+Ack No. : 152627944434900
+Ack Date : 19-Nov-26
+e-Way Bill
+1. e-Way Bill Details
+e-Way Bill No. : 542108556169 Mode : 19-Nov-26 3:02 PM	Generated Date :
+Generated By : 32AANFC7817J1Z8 Approx Distance : 1464 KM Valid Upto :
+Supply Type : Outward-Supply Transaction Type : Bill To - Ship To
+2. Address Details
+From
+CUBIX FOOTCARE - (2026-27)
+GSTIN : 32AANFC7817J1Z8
+Kerala
+Dispatch From
+PLOT NO.11, MINI INDUSTRIAL ESTATE, CHERUVANNUR,
+NALLALAM, KOZHIKODE-673027, PH:9388475777, MSME :
+UDYAM-KL-08-0004354 KOZHIKODE Kerala 673027
+To
+SKIL LIFESTYLE LLP
+GSTIN : 37AFZFS2777J1ZV
+Andhra Pradesh
+Ship To
+16-2-1, KORADA STREET, CLOCK TOWER ,
+VIZIANAGARAM VIZIANAGARAM Andhra Pradesh 535002
+3. Goods Details
+HSN Product Name & Desc Tax Rate	Taxable Amt	Quantity
+Code (I)
+640299 CUBIX E-21535 LAVENDER 5*9 (36)(N ) & CUBIX E-21535
+LAVENDER 5*9 (36)(N )
+5	5,112.00	PRS	36
+640299 CUBIX E-21535 PINK 5*9 (36)(N) & CUBIX E-21535 PINK 5*9 (36)(
+N)
+5	5,112.00	PRS	36
+640299 CUBIX E-29507 GREEN 4*9 (30)(N) & CUBIX E-29507 GREEN 4*9
+(30)(N)
+5	4,890.00	PRS	30
+640299 CUBIX E -29507 BLACK 4*9 (30) (N) & CUBIX E -29507 BLACK 4
+*9 (30) (N)
+5	4,890.00	PRS	30
+640299 CUBIX E-24521 BISCUIT 4*8 (24) (N) & CUBIX E-24521 BISCUIT
+4*8 (24) (N)
+5	4,320.00	PRS	24
+640299 CUBIX E-24523 GREEN 5*9 (24)(N) & CUBIX E-24523 GREEN 5*9
+(24)(N)
+5	4,632.00	PRS	24
+640299 Cubix C-69001 Brown 5*9 (30) (N) & Cubix C-69001 Brown 5*9 (30)
+(N)
+5	5,040.00	PRS	30
+640299 CUBIX C-69001 BEIGE 5*9 (30)(N) & CUBIX C-69001 BEIGE 5*9 (
+30)(N)
+5	5,040.00	PRS	30
+640299 CUBIX L-74008 PINK 5*9 (30) (N) & CUBIX L-74008 PINK 5*9 (30)
+(N)
+5	4,770.00	PRS	30
+640299 CUBIX L-74008 BLACK 5*9 (30) (N) & CUBIX L-74008 BLACK 5*9 (
+30) (N)
+5	4,770.00	PRS	30
+640299 CUBIX E-21586 SILVER 5*9 (36)(N) & CUBIX E-21586 SILVER 5*9
+(36)(N)
+5	5,112.00	PRS	36
+continued to page number 2
+
+-- 4 of 5 --
+
+Page 2
+e-Way Bill
+Doc No. : Tax Invoice - 2026-27/2459
+Date : 19-Nov-26
+IRN : 6862bacca56e2e542282c8ce47880b56c22c4310086eb0172fd0b09f1caa2cb6
+Ack No. : 152627944434900
+Ack Date : 19-Nov-26
+e-Way Bill
+1. e-Way Bill Details
+e-Way Bill No. : 542108556169 Mode : 19-Nov-26 3:02 PM	Generated Date :
+Generated By : 32AANFC7817J1Z8 Approx Distance : 1464 KM Valid Upto :
+Supply Type : Outward-Supply Transaction Type : Bill To - Ship To
+3. Goods Details
+HSN Product Name & Desc Tax Rate	Taxable Amt	Quantity
+Code (I)
+640299 CUBIX E-21586 GOLD 5*9 (36) (N) & CUBIX E-21586 GOLD 5*9 (
+36) (N)
+5	5,112.00	PRS	36
+640299 CUBIX E-21590 GOLD 5*9 (36) (N) & CUBIX E-21590 GOLD 5*9 (
+36) (N)
+5	4,968.00	PRS	36
+640299 CUBIX E- 29507 MEROON 4*9 ( 30 )(N) & CUBIX E- 29507
+MEROON 4*9 ( 30 )(N)
+5	4,890.00	PRS	30
+640299 CUBIX E-21577 WINE 5*9 (36) (N) & CUBIX E-21577 WINE 5*9 (
+36) (N)
+5	4,824.00	PRS	36
+Tot.Taxable Amt : 73,482.00 Other Amt : (-)0.10 77,156.00	Total Inv Amt :
+IGST Amt : 3,674.10
+4. Transportation Details
+Transporter ID : 88AAECS4363H1ZA Doc No. :
+Name : SAFE EXPRESS Date :
+5. Vehicle Details
+Vehicle No. : From : KOZHIKODE CEWB No. :
+
+-- 5 of 5 --
+
+
+
+=== 4. RECENT PURCHASES (#77-#106) & MATCHING SALES AUDIT ===
+
+Pur #77 | 20261109 | Ref: 2026-27/2383 | Supplier: Cubix Footcare | Gross: ₹105720 | Taxbl: ₹100686 | 15 ctn / 544 prs | Nar: "SF CUBIX 15 CTN"
+  PDF: 077 - 2026-27-2383 - SF SKLM - 09-11-26.pdf | PDF Ship-To: SHREE FOOTWEAR
+  Sales SKIL-077 | 20261109 | Party: M/S.SHREE FOOTWEAR | Gross: ₹105720 (vs Pur: +0) | Taxbl: ₹100686 | 15 ctn / 544 prs | GST: [Output CGST:2517.15, Output SGST:2517.15] | Nar: "SF CUBIX 15 CTN"
+
+Pur #78 | 20261112 | Ref: 1900426119 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹118027 | Taxbl: ₹112406.52 | 24 ctn / 1356 prs | Nar: "JYOTHI 24 CTNS"
+  PDF: 078 - 1900426119 - Jyothi Anakapalli - 12-11-26.pdf | PDF Ship-To: JYOTHI FOOT WEAR
+  Sales SKIL-079 | 20261112 | Party: JYOTHI FOOT WEAR | Gross: ₹118001 (vs Pur: -26) | Taxbl: ₹112381.5 | 24 ctn / 1356 prs | GST: [Output CGST:2809.54, Output SGST:2809.54] | Nar: "JYOTHI 24 CTNS"
+
+Pur #79 | 20261112 | Ref: 1900426120 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹54086 | Taxbl: ₹51510 | 12 ctn / 600 prs | Nar: "SF 12CTNS"
+  PDF: 079 - 1900426120 - SF SKLM - 12-11-26.pdf | PDF Ship-To: M/S.SHREE FOOTWEAR
+  Sales SKIL-080 | 20261112 | Party: M/S.SHREE FOOTWEAR | Gross: ₹54076 (vs Pur: -10) | Taxbl: ₹51501 | 12 ctn / 600 prs | GST: [Output CGST:1287.53, Output SGST:1287.53] | Nar: "SF 12CTNS"
+
+Pur #80 | 20261112 | Ref: 1900426153 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹41990 | Taxbl: ₹39990.24 | 9 ctn / 468 prs | Nar: "SLNA 9CTNS"
+  PDF: 080 - 1900426153 - Sri Laxmi Narasimha Nellore - 12-11-26.pdf | PDF Ship-To: SRI LAXMI NARASIMHA AGENCIES
+  Sales SKIL-081 | 20261112 | Party: SRI LAXMI NARASIMHA AGENCIES | Gross: ₹41858 (vs Pur: -132) | Taxbl: ₹39864.36 | 9 ctn / 468 prs | GST: [Output CGST:996.62, Output SGST:996.62] | Nar: "SLNA 9CTNS"
+
+Pur #81 | 20261113 | Ref: 1900426275 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹9226 | Taxbl: ₹8786.4 | 2 ctn / 60 prs | Nar: "SLNA 2 CTNS"
+  PDF: 081 - 1900426275 - Sri Laxmi Narasimha Nellore - 13-11-26.pdf | PDF Ship-To: SRI LAXMI NARASIMHA AGENCIES
+  Sales SKIL-082 | 20261113 | Party: SRI LAXMI NARASIMHA AGENCIES | Gross: ₹9225 (vs Pur: -1) | Taxbl: ₹8785.88 | 2 ctn / 60 prs | GST: [Output CGST:219.64, Output SGST:219.64] | Nar: "SLNA 2 CTNS"
+
+Pur #82 | 20261113 | Ref: 1900426475 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹34456 | Taxbl: ₹32815.32 | 7 ctn / 396 prs | Nar: "SHARVANI 7CTNS"
+  PDF: 082 - 1900426475 - Sharvani VZAG - 13-11-26.pdf | PDF Ship-To: SRI SHARVANI TRADERS
+  Sales SKIL-083 | 20261113 | Party: SRI SHARVANI TRADERS | Gross: ₹34448 (vs Pur: -8) | Taxbl: ₹32808 | 7 ctn / 396 prs | GST: [Output CGST:820.21, Output SGST:820.21] | Nar: "SHARVANI 7CTNS"
+
+Pur #83 | 20261116 | Ref: 1900427149 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹82223 | Taxbl: ₹78307.2 | 16 ctn / 960 prs | Nar: "SHARVANI 16 CTNS"
+  PDF: 083 - 1900427149 - Sharvani VZAG - 16-11-26.pdf | PDF Ship-To: SRI SHARVANI TRADERS
+  Sales SKIL-084 | 20261116 | Party: SRI SHARVANI TRADERS | Gross: ₹82202 (vs Pur: -21) | Taxbl: ₹78288 | 16 ctn / 960 prs | GST: [Output CGST:1957.2, Output SGST:1957.2] | Nar: "SHARVANI 16 CTNS"
+
+Pur #84 | 20261116 | Ref: 1900427151 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹54086 | Taxbl: ₹51510 | 12 ctn / 600 prs | Nar: "SLNA 12CTNS"
+  PDF: 084 - 1900427151 - Sri Laxmi Narasimha Nellore - 16-11-26.pdf | PDF Ship-To: SRI LAXMI NARASIMHA AGENCIES
+  Sales SKIL-085 | 20261116 | Party: SRI LAXMI NARASIMHA AGENCIES | Gross: ₹54076 (vs Pur: -10) | Taxbl: ₹51501 | 12 ctn / 600 prs | GST: [Output CGST:1287.53, Output SGST:1287.53] | Nar: "SLNA 12CTNS"
+
+Pur #85 | 20261116 | Ref: 1900427150 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹50463 | Taxbl: ₹48059.88 | 11 ctn / 564 prs | Nar: "JYOTHI 11CTNS"
+  PDF: 085 - 1900427150 - Jyothi Anakapalli - 16-11-26.pdf | PDF Ship-To: JYOTHI FOOT WEAR
+  Sales SKIL-086 | 20261116 | Party: JYOTHI FOOT WEAR | Gross: ₹50454 (vs Pur: -9) | Taxbl: ₹48051 | 11 ctn / 564 prs | GST: [Output CGST:1201.28, Output SGST:1201.28] | Nar: "JYOTHI 11CTNS"
+
+Pur #86 | 20261118 | Ref: 2026-27/2420 | Supplier: Cubix Footcare | Gross: ₹69422 | Taxbl: ₹66116 | 10 ctn / 374 prs | Nar: "SF CUBIX 10CTN"
+  PDF: MISSING PHYSICAL PDF IN PURCHASES FOLDER
+  Sales SKIL-087 | 20261118 | Party: M/S.SHREE FOOTWEAR | Gross: ₹69422 (vs Pur: +0) | Taxbl: ₹66116 | 10 ctn / 374 prs | GST: [Output CGST:1652.9, Output SGST:1652.9] | Nar: "SF CUBIX 10CTN"
+
+Pur #87 | 20261119 | Ref: 1900428077 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹20122 | Taxbl: ₹19164 | 4 ctn / 240 prs | Nar: "KGN 4CTNs"
+  PDF: 087 - 1900428077 - KGN PVM - 19-11-26.pdf | PDF Ship-To: K G N FOOTWARE
+  Sales SKIL-088 | 20261119 | Party: K G N FOOTWARE | Gross: ₹19951 (vs Pur: -171) | Taxbl: ₹19000.5 | 4 ctn / 240 prs | GST: [Output CGST:475.02, Output SGST:475.02] | Nar: "KGN 4CTNs"
+
+Pur #88 | 20261119 | Ref: 1900428078 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹30183 | Taxbl: ₹28746 | 6 ctn / 360 prs | Nar: "shree 6ctns"
+  PDF: 088 - 1900428078 - SF SKLM - 19-11-26.pdf | PDF Ship-To: M/S.SHREE FOOTWEAR
+  Sales SKIL-089 | 20261119 | Party: M/S.SHREE FOOTWEAR | Gross: ₹29926 (vs Pur: -257) | Taxbl: ₹28500.74 | 6 ctn / 360 prs | GST: [Output CGST:712.52, Output SGST:712.52] | Nar: "shree 6ctns"
+
+Pur #89 | 20261119 | Ref: 1900428079 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹99236 | Taxbl: ₹94510.56 | 21 ctn / 876 prs | Nar: "SBE 21CTNS"
+  PDF: 089 - 1900428079 - SBE RGDA - 19-11-26.pdf | PDF Ship-To: M/S SRI BRUNDABAN ENTERPRISES
+  Sales SKIL-090 | 20261119 | Party: M/s Sri Brundabana Enterprises, Rayagada | Gross: ₹100365 (vs Pur: +1129) | Taxbl: ₹95585.83 | 21 ctn / 876 prs | GST: [Output IGST:4779.33] | Nar: "SBE 21CTNS"
+
+Pur #90 | 20261119 | Ref: 2026-27/2459 | Supplier: Cubix Footcare | Gross: ₹77156 | Taxbl: ₹73482 | 15 ctn / 474 prs | Nar: "FAMOUS 15CTNS"
+  PDF: 090 - 2026-27-2459 - Famous VZM - 19-11-26.pdf | PDF Ship-To: FAMOUSE FOOTWEAR
+  Sales SKIL-091 | 20261119 | Party: FAMOUS FOOT WEAR | Gross: ₹106747 (vs Pur: +29591) | Taxbl: ₹101664 | 15 ctn / 474 prs | GST: [Output CGST:2541.6, Output SGST:2541.6] | Nar: "FAMOUS 15CTNS"
+
+Pur #91 | 20261119 | Ref: 1900428134 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹33095 | Taxbl: ₹31518.6 | 5 ctn / 150 prs | Nar: ""
+  PDF: 091 - 1900428134 - SBE RGDA - 19-11-26.pdf | PDF Ship-To: M/S SRI BRUNDABAN ENTERPRISES
+  Sales SKIL-092 | 20261119 | Party: M/s Sri Brundabana Enterprises, Rayagada | Gross: ₹33093 (vs Pur: -2) | Taxbl: ₹31517.62 | 5 ctn / 150 prs | GST: [Output IGST:1575.87] | Nar: "SBE 5CTN"
+
+Pur #92 | 20261119 | Ref: 1900428206 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹17974 | Taxbl: ₹17118.24 | 4 ctn / 186 prs | Nar: "DELIGHT 4CTN"
+  PDF: 092 - 1900428206 - Delight VZM - 19-11-26.pdf | PDF Ship-To: DELIGHT FOOT WEAR
+  Sales SKIL-093 | 20261119 | Party: DELIGHT FOOT WEAR | Gross: ₹17929 (vs Pur: -45) | Taxbl: ₹17075.39 | 4 ctn / 186 prs | GST: [Output CGST:426.89, Output SGST:426.89] | Nar: "DELIGHT 4CTN"
+
+Pur #93 | 20261119 | Ref: 1900428135 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹2138 | Taxbl: ₹2035.8 | 1 ctn / 12 prs | Nar: "DELIGHT 1CB"
+  PDF: 093 - 1900428135 - Delight VZM - 19-11-26.pdf | PDF Ship-To: DELIGHT FOOT WEAR
+  Sales SKIL-094 | 20261119 | Party: DELIGHT FOOT WEAR | Gross: ₹2138 (vs Pur: +0) | Taxbl: ₹2035.72 | 1 ctn / 12 prs | GST: [Output CGST:50.89, Output SGST:50.89] | Nar: "DELIGHT 1CB"
+
+Pur #94 | 20261119 | Ref: 1900428080 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹72573 | Taxbl: ₹69116.76 | 15 ctn / 732 prs | Nar: "DELIGHT 15CTNS"
+  PDF: 094 - 1900428080 - Delight VZM - 19-11-26.pdf | PDF Ship-To: DELIGHT FOOT WEAR
+  Sales SKIL-095 | 20261119 | Party: DELIGHT FOOT WEAR | Gross: ₹72518 (vs Pur: -55) | Taxbl: ₹69064.42 | 15 ctn / 732 prs | GST: [Output CGST:1726.61, Output SGST:1726.61] | Nar: "DELIGHT 15CTNS"
+
+Pur #95 | 20261119 | Ref: 1900428205 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹188127 | Taxbl: ₹179168.7 | 26 ctn / 810 prs | Nar: "SBE 26CTNS"
+  PDF: 095 - 1900428205 - SBE RGDA - 19-11-26.pdf | PDF Ship-To: M/S SRI BRUNDABAN ENTERPRISES
+  Sales SKIL-096 | 20261119 | Party: M/s Sri Brundabana Enterprises, Rayagada | Gross: ₹197849 (vs Pur: +9722) | Taxbl: ₹188427.66 | 26 ctn / 810 prs | GST: [Output IGST:9421.39] | Nar: "SBE 26CTNS"
+
+Pur #96 | 20261123 | Ref: 1900428997 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹9542 | Taxbl: ₹9087.36 | 2 ctn / 96 prs | Nar: "SVFAG 2CTN"
+  PDF: 096 - 1900428997 - SVF Sompeta - 23-11-26.pdf | PDF Ship-To: SRI VENKATESWARA FOOTWEAR
+  Sales SKIL-097 | 20261123 | Party: SRI VENKATESWARA FO0TWEAR AND GENERAL | Gross: ₹9540 (vs Pur: -2) | Taxbl: ₹9085.8 | 2 ctn / 96 prs | GST: [Output CGST:227.15, Output SGST:227.15] | Nar: "SVFAG 2CTN"
+
+Pur #97 | 20261123 | Ref: 1900429137 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹50601 | Taxbl: ₹48191.16 | 10 ctn / 390 prs | Nar: "SVFAG 10CTNS"
+  PDF: 097 - 1900429137 - SVF Sompeta - 23-11-26.pdf | PDF Ship-To: SRI VENKATESWARA FOOTWEAR
+  Sales SKIL-098 | 20261123 | Party: SRI VENKATESWARA FO0TWEAR AND GENERAL | Gross: ₹49598 (vs Pur: -1003) | Taxbl: ₹47236.43 | 10 ctn / 390 prs | GST: [Output CGST:1180.91, Output SGST:1180.91] | Nar: "SVFAG 10CTNS"
+
+Pur #98 | 20261123 | Ref: 1900429136 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹97016 | Taxbl: ₹92396.1 | 19 ctn / 666 prs | Nar: "SF 19CTNS"
+  PDF: 098 - 1900429136 - SF SKLM - 23-11-26.pdf | PDF Ship-To: M/S.SHREE FOOTWEAR
+  Sales SKIL-099 | 20261123 | Party: M/S.SHREE FOOTWEAR | Gross: ₹97008 (vs Pur: -8) | Taxbl: ₹92388.54 | 19 ctn / 666 prs | GST: [Output CGST:2309.73, Output SGST:2309.73] | Nar: "SF 19CTNS"
+
+Pur #99 | 20261123 | Ref: 1900429263 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹32182 | Taxbl: ₹30649.2 | 7 ctn / 360 prs | Nar: "SVFAG 7CTNS"
+  PDF: 099 - 1900429263 - SVF Sompeta - 23-11-26.pdf | PDF Ship-To: SRI VENKATESWARA FOOTWEAR
+  Sales SKIL-100 | 20261123 | Party: SRI VENKATESWARA FO0TWEAR AND GENERAL | Gross: ₹32176 (vs Pur: -6) | Taxbl: ₹30643.5 | 7 ctn / 360 prs | GST: [Output CGST:766.09, Output SGST:766.09] | Nar: "SVFAG 7CTNS"
+
+Pur #100 | 20261123 | Ref: 1900429266 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹120891 | Taxbl: ₹115134.6 | 25 ctn / 1380 prs | Nar: "JYOTHI 25CTNS"
+  PDF: 100 - 1900429266 - Jyothi Anakapalli - 23-11-26.pdf | PDF Ship-To: JYOTHI FOOT WEAR
+  Sales SKIL-101 | 20261123 | Party: JYOTHI FOOT WEAR | Gross: ₹120866 (vs Pur: -25) | Taxbl: ₹115110 | 25 ctn / 1380 prs | GST: [Output CGST:2877.76, Output SGST:2877.76] | Nar: "JYOTHI 25CTNS"
+
+Pur #101 | 20261123 | Ref: 1900429264 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹59983 | Taxbl: ₹57126.24 | 14 ctn / 672 prs | Nar: "DELIGHT 13CTNS"
+  PDF: 101 - 1900429264 - Delight VZM - 23-11-26.pdf | PDF Ship-To: DELIGHT FOOT WEAR
+  Sales SKIL-102 | 20261123 | Party: DELIGHT FOOT WEAR | Gross: ₹59971 (vs Pur: -12) | Taxbl: ₹57115.5 | 13 ctn / 672 prs | GST: [Output CGST:1427.89, Output SGST:1427.89] | Nar: "DELIGHT 13CTNS"
+
+Pur #102 | 20261125 | Ref: 1900429720 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹21870 | Taxbl: ₹20829 | 5 ctn / 252 prs | Nar: "SF 5CTNS"
+  PDF: MISSING PHYSICAL PDF IN PURCHASES FOLDER
+  Sales: ❌ NO SALES VOUCHER YET
+
+Pur #103 | 20261125 | Ref: 1900429750 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹32757 | Taxbl: ₹31197 | 6 ctn / 180 prs | Nar: "SF 6 CTNS"
+  PDF: MISSING PHYSICAL PDF IN PURCHASES FOLDER
+  Sales: ❌ NO SALES VOUCHER YET
+
+Pur #104 | 20261126 | Ref: 1900430187 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹46082 | Taxbl: ₹43887.72 | 10 ctn / 516 prs | Nar: "SF 10 CTNS"
+  PDF: Invoice for -SKIL LIFESTYLE (94).PDF | PDF Ship-To: M/S.SHREE FOOTWEAR
+  Sales SKIL-103 | 20261126 | Party: M/S.SHREE FOOTWEAR | Gross: ₹46073 (vs Pur: -9) | Taxbl: ₹43879.5 | 10 ctn / 516 prs | GST: [Output SGST:1096.99, Output CGST:1096.99] | Nar: "SF 10 CTNS"
+
+Pur #105 | 20261126 | Ref: 1900430267 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹20256 | Taxbl: ₹19291.2 | 5 ctn / 240 prs | Nar: "SF 5 CTNS"
+  PDF: Invoice for -SKIL LIFESTYLE (95).PDF | PDF Ship-To: M/S.SHREE FOOTWEAR
+  Sales SKIL-104 | 20261126 | Party: M/S.SHREE FOOTWEAR | Gross: ₹20250 (vs Pur: -6) | Taxbl: ₹19285.5 | 5 ctn / 240 prs | GST: [Output SGST:482.14, Output CGST:482.14] | Nar: "SF 5 CTNS"
+
+Pur #106 | 20261126 | Ref: 1900430385 | Supplier: Ajanta Shoes India Pvt. Ltd. | Gross: ₹72367 | Taxbl: ₹68920.68 | 16 ctn / 804 prs | Nar: "SF 16 CTNS"
+  PDF: Invoice for -SKIL LIFESTYLE (93).PDF | PDF Ship-To: M/S.SHREE FOOTWEAR
+  Sales SKIL-105 | 20261126 | Party: M/S.SHREE FOOTWEAR | Gross: ₹72354 (vs Pur: -13) | Taxbl: ₹68908.5 | 16 ctn / 804 prs | GST: [Output CGST:1722.72, Output SGST:1722.72] | Nar: "SF 16 CTNS"
+
+=== 5. LINE-LEVEL SIZE & ARTICLE TYPO CHECK AGAINST PDFs (#78-#106) ===
+⚠️ SIZE TYPO in Pur #80 (1900426153): PDF="48 1 48 139.00 82.75 3,972.00 H2E634761048 1BETA 10 RED-SZ 06X10 (48)/J1" (SZ 06/10) vs Tally="AJ BETA 10 B.GREEN 07/10 MRP139/-" (07/10)
+⚠️ SIZE TYPO in Pur #89 (1900428079): PDF="24 1 24 349.00 201.72 4,841.28 H2UL58744760 1CPL 1001 .S.GREEN SZ-4X7 (60)/J1" (SZ 04/07) vs Tally="AJ CPL 1001 S.GRN 05/08 MRP133/-" (05/08)
+⚠️ SIZE TYPO in Pur #89 (1900428079): PDF="60 1 60 133.00 79.85 4,791.00 H2E124004760 1CPL 87 DP.S.BLUE SZ-4X7 (60)/J1" (SZ 04/07) vs Tally="AJ CPL 1001 S.GRN 05/08 MRP133/-" (05/08)
+⚠️ SIZE TYPO in Pur #89 (1900428079): PDF="H2E616411160 1DODO 19 RED SZ-11X1 (60)/J1" (SZ 11/01) vs Tally="AJ DODO 19 DP.CYAN 12/01 MRP129/-" (12/01)
+⚠️ SIZE TYPO in Pur #91 (1900428134): PDF="30 1 30 299.00 177.99 5,339.70 11T580571030 PUG 8511/4 SZ-7X10-(30PR)" (SZ 07/10) vs Tally="AJ PUG 8511/1 06/09 MRP299/-" (06/09)
+⚠️ SIZE TYPO in Pur #94 (1900428080): PDF="H2Z36676371048 1FITNESS PLUS 101 F.GREEN-SZ-7X10(48)/J1" (SZ 07/10) vs Tally="AJ FITNESS PLUS 101 BLACK 06/10 MRP159/-" (06/10)
+⚠️ SIZE TYPO in Pur #94 (1900428080): PDF="H275507X1048 1FITNESS PLUS 106 BLACK-SZ-7X10(48)/J" (SZ 07/10) vs Tally="AJ FITNESS PLUS 101 BLACK 06/10 MRP159/-" (06/10)
+⚠️ SIZE TYPO in Pur #94 (1900428080): PDF="H2Z365671048 1FITNESS PLUS DP.SKY- SZ-7X10 (48)/J1" (SZ 07/10) vs Tally="AJ FITNESS PLUS 101 BLACK 06/10 MRP159/-" (06/10)
+⚠️ SIZE TYPO in Pur #94 (1900428080): PDF="H2Z365971048 1FITNESS PLUS 101 L.BROWN-SZ-7X10(48)/J1" (SZ 07/10) vs Tally="AJ FITNESS PLUS 101 BLACK 06/10 MRP159/-" (06/10)
+⚠️ SIZE TYPO in Pur #95 (1900428205): PDF="114003104830 CS 599/92 SZ-5X9-(30 PR)" (SZ 05/09) vs Tally="AJ CS 5047/80 WINE 05/08 MRP349/-" (05/08)
+⚠️ SIZE TYPO in Pur #95 (1900428205): PDF="60 1 60 134.00 79.78 4,786.80 H2CPL1361048 FITNESS B.GREEN SZ -6X10(48)/J1" (SZ 06/10) vs Tally="AJ FITNESS 101 TURKISH 06/09 MRP144/-" (06/09)
+⚠️ SIZE TYPO in Pur #95 (1900428205): PDF="48 1 48 144.00 85.73 4,115.04 11SK218361048 FITNESS L.BROWN SZ -6X10(48)/J1" (SZ 06/10) vs Tally="AJ FITNESS 101 TURKISH 06/09 MRP144/-" (06/09)
+⚠️ CARTON MISMATCH in Pur #101 (1900429264): PDF=2 ctn vs Tally=3 ctn on "AJ CUSHION 024 BLB 02/05 MRP137/-"
+⚠️ SIZE TYPO in Pur #101 (1900429264): PDF="H2UL59234560 1AJ CUSHION 024 BL + BZ SZ-04X05 (60)/B1" (SZ 04/05) vs Tally="AJ CUSHION 024 BLB 02/05 MRP137/-" (02/05)
+⚠️ CARTON MISMATCH in Pur #101 (1900429264): PDF=2 ctn vs Tally=3 ctn on "AJ CUSHION 024 BLB 02/05 MRP137/-"
+
+=== 6. CREDIT NOTES (CN #1..#12) 5% TAXABLE MATH CHECK ===
+CN #1 (20260919, K G N FOOTWARE): Given ₹5421 | Taxable Sum ₹108413.25 (Gross ₹113834) | 5% of Taxable = ₹5420.66 | Diff = ₹0.34
+CN #2 (20260922, M/S.SHREE FOOTWEAR): Given ₹26539 | Taxable Sum ₹530779.33 (Gross ₹557318) | 5% of Taxable = ₹26538.97 | Diff = ₹0.03
+CN #3 (20260930, DELIGHT FOOT WEAR): Given ₹7436 | Taxable Sum ₹148727.81 (Gross ₹156164) | 5% of Taxable = ₹7436.39 | Diff = ₹-0.39
+CN #4 (20260930, M/s Sri Brundabana Enterprises, Rayagada): Given ₹20480 | Taxable Sum ₹409608.89 (Gross ₹430090) | 5% of Taxable = ₹20480.44 | Diff = ₹-0.44
+CN #5 (20261001, M/s Sri Brundabana Enterprises, Rayagada): Given ₹4984 | Taxable Sum ₹99682.08 (Gross ₹104666) | 5% of Taxable = ₹4984.1 | Diff = ₹-0.1
+CN #6 (20261001, M/S.SHREE FOOTWEAR): Given ₹6498 | Taxable Sum ₹129961.23 (Gross ₹136459) | 5% of Taxable = ₹6498.06 | Diff = ₹-0.06
+CN #7 (20261023, MAHAVIR SHOE HOUSE): Given ₹19475 | Taxable Sum ₹389517 (Gross ₹408993) | 5% of Taxable = ₹19475.85 | Diff = ₹-0.85
+CN #8 (20261031): DELIGHT FOOT WEAR ₹59971 [Cancellation/Other: DELIGHT CANCELLED 13 CTNs]
+CN #9 (20261113, JYOTHI FOOT WEAR): Given ₹3726 | Taxable Sum ₹74523 (Gross ₹78249) | 5% of Taxable = ₹3726.15 | Diff = ₹-0.15
+CN #10 (20261117, M/S.SHREE FOOTWEAR): Given ₹6434 | Taxable Sum ₹128672.07 (Gross ₹135106) | 5% of Taxable = ₹6433.6 | Diff = ₹0.4
+CN #11 (20261117, M/s Sri Brundabana Enterprises, Rayagada): Given ₹4974 | Taxable Sum ₹99478.78 (Gross ₹104453) | 5% of Taxable = ₹4973.94 | Diff = ₹0.06
+CN #12 (20261117, M/S SRI BRUNDABAN ENTERPRISES, MALKANGIRI): Given ₹4781 | Taxable Sum ₹95621.23 (Gross ₹100402) | 5% of Taxable = ₹4781.06 | Diff = ₹-0.06
+
+=== 7. AJANTA LEDGER 93081 (01.10.2026 to 25.11.2026) vs TALLY ===
+❌ AJANTA INVOICE IN LEDGER NOT IN TALLY: 1900423285 dt 30.10.2026 | ₹89850
+❌ AJANTA INVOICE IN LEDGER NOT IN TALLY: 1900423285 dt 30.10.2026 | ₹89850
+⚠️ AJANTA CN AMOUNT MISMATCH: 160007483 | Ajanta=₹3.78 vs Tally DN #12=₹59134
+❌ AJANTA PAYMENT (DZ) NOT IN TALLY: 140015138 dt 23.11.2026 | ₹200000 | RTG/SKIL LIFESTY RTG/SKIL LIFESTYLE /UBINR2202611230117265 4/UNION B 200,000.00 1001 1,976,432.27
+❌ AJANTA CREDIT NOTE (DG) NOT IN TALLY: 160007955 dt 23.11.2026 | ₹36968 | HW+FTW SLAB DISC NON BEN HW + FTW SLAB DISCOUNT_OCT-26 36,968.00 1001 2,152,520.27
+❌ AJANTA INVOICE IN LEDGER NOT IN TALLY: 1900429796 dt 25.11.2026 | ₹38513

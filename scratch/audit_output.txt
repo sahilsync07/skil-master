@@ -1,0 +1,911 @@
+========================================================================
+1. MASTER DATA TYPOS & NAMING RULE AUDIT (LEDGERS & STOCK ITEMS)
+========================================================================
+
+--- 1A. Ledger Name Checks ---
+⚠️ DEBTOR MISSING GSTIN: "SALIM KHAN KGN, RAJAM" (State: Andhra Pradesh)
+⚠️ LEDGER TYPO (Zero '0' instead of 'O'): "SRI VENKATESWARA FO0TWEAR AND GENERAL" (Parent: Sundry Debtors)
+
+--- 1B. Stock Item Naming Rules (Rule 4.5) ---
+Total Stock Items: 595 | Rule 4.5 Violations: 0
+
+========================================================================
+2. GST LEDGER, ARITHMETIC & ENTRY MISTAKE AUDIT (ALL 288 VOUCHERS)
+========================================================================
+Purchases: 106 | Sales: 105 | Debit Notes: 12 | Credit Notes: 12
+
+--- 2A. Purchase Voucher Audit (GST, Math, Item Sums, Ref) ---
+
+--- 2B. Sales Voucher Audit (GST, State Tax Type, Math, Item Sums, Narration) ---
+
+========================================================================
+3. PURCHASE vs SALES 1-TO-1 MATCHING & UNBILLED / MISMATCHED ITEMS
+========================================================================
+⚠️ DUPLICATE SALES FOR SAME REF 1900423838: SKIL-071, SKIL-078
+ℹ️ VCH NUMBER SHIFT: Pur #78 (1900426119) <-> Sales SKIL-079 (20261112, JYOTHI FOOT WEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #79 (1900426120) <-> Sales SKIL-080 (20261112, M/S.SHREE FOOTWEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #80 (1900426153) <-> Sales SKIL-081 (20261112, SRI LAXMI NARASIMHA AGENCIES)
+ℹ️ VCH NUMBER SHIFT: Pur #81 (1900426275) <-> Sales SKIL-082 (20261113, SRI LAXMI NARASIMHA AGENCIES)
+ℹ️ VCH NUMBER SHIFT: Pur #82 (1900426475) <-> Sales SKIL-083 (20261113, SRI SHARVANI TRADERS)
+ℹ️ VCH NUMBER SHIFT: Pur #83 (1900427149) <-> Sales SKIL-084 (20261116, SRI SHARVANI TRADERS)
+ℹ️ VCH NUMBER SHIFT: Pur #84 (1900427151) <-> Sales SKIL-085 (20261116, SRI LAXMI NARASIMHA AGENCIES)
+ℹ️ VCH NUMBER SHIFT: Pur #85 (1900427150) <-> Sales SKIL-086 (20261116, JYOTHI FOOT WEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #86 (2026-27/2420) <-> Sales SKIL-087 (20261118, M/S.SHREE FOOTWEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #87 (1900428077) <-> Sales SKIL-088 (20261119, K G N FOOTWARE)
+ℹ️ VCH NUMBER SHIFT: Pur #88 (1900428078) <-> Sales SKIL-089 (20261119, M/S.SHREE FOOTWEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #89 (1900428079) <-> Sales SKIL-090 (20261119, M/s Sri Brundabana Enterprises, Rayagada)
+ℹ️ VCH NUMBER SHIFT: Pur #90 (2026-27/2459) <-> Sales SKIL-091 (20261119, FAMOUS FOOT WEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #91 (1900428134) <-> Sales SKIL-092 (20261119, M/s Sri Brundabana Enterprises, Rayagada)
+ℹ️ VCH NUMBER SHIFT: Pur #92 (1900428206) <-> Sales SKIL-093 (20261119, DELIGHT FOOT WEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #93 (1900428135) <-> Sales SKIL-094 (20261119, DELIGHT FOOT WEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #94 (1900428080) <-> Sales SKIL-095 (20261119, DELIGHT FOOT WEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #95 (1900428205) <-> Sales SKIL-096 (20261119, M/s Sri Brundabana Enterprises, Rayagada)
+ℹ️ VCH NUMBER SHIFT: Pur #96 (1900428997) <-> Sales SKIL-097 (20261123, SRI VENKATESWARA FO0TWEAR AND GENERAL)
+ℹ️ VCH NUMBER SHIFT: Pur #97 (1900429137) <-> Sales SKIL-098 (20261123, SRI VENKATESWARA FO0TWEAR AND GENERAL)
+ℹ️ VCH NUMBER SHIFT: Pur #98 (1900429136) <-> Sales SKIL-099 (20261123, M/S.SHREE FOOTWEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #99 (1900429263) <-> Sales SKIL-100 (20261123, SRI VENKATESWARA FO0TWEAR AND GENERAL)
+ℹ️ VCH NUMBER SHIFT: Pur #100 (1900429266) <-> Sales SKIL-101 (20261123, JYOTHI FOOT WEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #101 (1900429264) <-> Sales SKIL-102 (20261123, DELIGHT FOOT WEAR)
+⚠️ PURCHASE WITHOUT SALES: Pur #102 (20261125, Ref: 1900429720, Ajanta Shoes India Pvt. Ltd., ₹21870)
+⚠️ PURCHASE WITHOUT SALES: Pur #103 (20261125, Ref: 1900429750, Ajanta Shoes India Pvt. Ltd., ₹32757)
+ℹ️ VCH NUMBER SHIFT: Pur #104 (1900430187) <-> Sales SKIL-103 (20261126, M/S.SHREE FOOTWEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #105 (1900430267) <-> Sales SKIL-104 (20261126, M/S.SHREE FOOTWEAR)
+ℹ️ VCH NUMBER SHIFT: Pur #106 (1900430385) <-> Sales SKIL-105 (20261126, M/S.SHREE FOOTWEAR)
+
+--- Live Tally Non-Zero Stock Closing Balances: 594 ---
+  • "AJ 313/23 FUSIA 04/08 MRP499/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ANOMA 02 CYAN 05/07 MRP155/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ANOMA 17 F.GREEN 05/07 MRP155/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 303/1 06/10 MRP211/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 303/1 10 MRP211/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 317/0 BL+GR 06/09 MRP397/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 343/8 06/10 MRP195/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 357/73 06/10 MRP236/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 357/9 06/10 MRP236/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 358/73 OLIVE 06/10 MRP397/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 378/8 GREY 06/10 MRP267/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 378/9 06/10 MRP259/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 379/73 OLV 06/10 MRP229/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 379/8 GREY 06/09 MRP229/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 379/8 GREY 06/10 MRP229/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 379/9 06/10 MRP229/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 386/1 06/10 MRP304/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 386/8 06/10 MRP295/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 395/41 TAN 06/10 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 395/4 BRN 06/10 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 397/73 06/10 MRP289/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 397/9 06/10 MRP289/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ AT 8460/1 BLK 06/10 MRP305/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ATL 379/86 03/08 MRP226/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ATL 576/9 04/07 MRP242/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ATL 578/86 04/07 MRP298/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ATL 585/86 04/07 MRP195/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ATL 587/80 04/07 MRP246/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ATL 587/86 04/07 MRP246/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ATL 591/86 04/07 MRP239/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ATL 591/86 05/08 MRP239/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 03 B.BLUE 06/09 MRP143/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 03 DP.S.GREEN 06/10 MRP139/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 04 B.GREEN 06/09 MRP143/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 06 B.GREEN 02/05 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 06 B.GREEN 06/10 MRP143/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 06 GREY 06/10 MRP143/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 06 RED 06/10 MRP143/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 07 B.BLUE 07/10 MRP143/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 07 GREY 06/10 MRP143/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 07 RED 06/09 MRP143/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 07 T.BLUE 06/09 MRP143/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 09 RED 06/09 MRP143/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 09 RED 07/10 MRP143/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 10 B.GREEN 07/10 MRP139/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 10 RED 02/05 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 10 RED 06/10 MRP139/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 10 RED 06/10 MRP143/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ BETA 12 BLUE 02/05 MRP132/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CARINA/2 03/06 MRP128/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CARINA/2 03/07 MRP128/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CARINA/2 04/07 MRP128/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CARINA/2 05/08 MRP128/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1001 B.BLUE 06/10 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1001 RED 06/10 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1002 BLUE 06/10 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1002 RED 06/10 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1003 B.BLUE 06/09 MRP135/-" | Closing: 48 Pairs =  1 Box | Value: ₹-3858.24 | In:  | Out: 
+  • "AJ CEG 1003 B.BLUE 06/10 MRP135/-" | Closing: 48 Pairs =  1 Box | Value: ₹-3858.24 | In:  | Out: 
+  • "AJ CEG 1003 GREEN 06/10 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1004 B.BLUE 06/10 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1004 RED 06/10 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1005 RED 06/10 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1006 B.GREEN 06/10 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1007 SKY 06/09 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1007 SKY 07/10 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1008 RED 06/10 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 1009 YELLOW 06/10 MRP135/-" | Closing: 48 Pairs =  1 Box | Value: ₹-3858.24 | In:  | Out: 
+  • "AJ CEG 207 MOSS GREEN 07/10 MRP141/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 207 RED 02/05 MRP131/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 210 DP.S.BLUE 07/10 MRP141/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEG 46 RED 02/05 MRP131/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 1023 DP.S.BLUE 03/06 MRP120/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 1023 MAGENTA 05/08 MRP120/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 1023 S.GRN 04/07 MRP120/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 1023 S.GRN 05/08 MRP120/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 1026 S.GRN 04/07 MRP120/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 1028 S.GREEN 05/08 MRP120/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 103 DP.BLUE 05/08 MRP127/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 105 MAGENTA 04/07 MRP127/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 107 MAGENTA 05/07 MRP132/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 108 MAGENTA 05/07 MRP127/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 108 ONION 05/07 MRP127/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 108 S.GRN 03/06 MRP127/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 110 MAGENTA 05/08 MRP132/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 110 MAGENTA 11/02 MRP126/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 110 ONION 05/07 MRP127/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 110 S.GRN 03/06 MRP127/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 111 C.BLUE 05/08 MRP127/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 111 MAGENTA 05/08 MRP127/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL 111 S.GREEN 05/08 MRP127/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CEL PLUS 01 DK.CYAN 05/07 MRP134/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 21028/4 06/10 MRP259/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 21028/9 07/08 MRP300/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 21028M/73 06/09 MRP243/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 21028M/9 06/10 MRP259/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 21051/73 05/09 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 21051/9 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 21051/9 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 3040 N.BLUE 06/10 MRP321/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 34 5-FINGER BLK 06/10 MRP469/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 34 5-FINGER BRN 06/10 MRP469/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 34 5-FINGER OLV 06/10 MRP469/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 36 TAN 06/10 MRP281/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 AQUA 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 AQUA 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 BEIGE 06/09 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 BEIGE 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 BROWN 06/09 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 BROWN 06/10 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 BROWN 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 BROWN 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 D.SKY 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 D.SKY 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 N.BLUE 06/09 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 N.BLUE 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 N.BLUE 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 OLIVE 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 OLIVE 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 P.BLUE 06/09 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 37 P.BLUE 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 39 TAN 06/10 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 4054/1 06/10 MRP384/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 AQUA 06/09 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 AQUA 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 AQUA 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 BEIGE 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 BEIGE 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 N.BLU 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 N.BLUE 06/09 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 N.BLUE 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 N.BLUE 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 OLIVE 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 OLIVE 07/10 MRP290/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 SKY 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 40 SKY 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 41 N.BLUE/RED 07/10 MRP290/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 41 OLIVE GREEN 07/10 MRP290/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 43 N.BLUE 07/10 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 44 N.BLUE 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 44 N.BLUE 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 44 OLV 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 47 DK.GRY/LT.GRY 07/10 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 47 N.BL/RED 07/10 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 47 N.BL/SKY 06/10 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 48 BROWN/BEIGE 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 48 BROWN/BEIGE 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 48 N.BLUE/RED 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 49 BROWN 06/09 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 49 DK. GREY 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 49 MOSS GREEN 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 49 N.BLUE 06/09 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 50 BLACK 07/10 MRP290/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 50 MOSS GREEN 06/10 MRP290/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 55 DK.GREY 06/10 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 55 SKY 06/10 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 56 MOSS GREEN 06/10 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 57 N.BLUE 06/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CG 70 BLACK 06/10 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CK 127/6 06/09 MRP289/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CK 127/73 05/09 MRP289/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CKL 203/86 01/04 MRP256/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CPL 1001 ONION 05/08 MRP133/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CPL 1001 S.GREEN 05/07 MRP133/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CPL 1001 S.GRN 05/08 MRP133/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CPL 1 RED 04/07 MRP138/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CPL 77 DP.S.BLUE 05/07 MRP133/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CPL 87 DP.S.BLU 04/07 MRP133/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CPL 87 LAV 04/07 MRP138/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CPL 87 S.GREEN 04/07 MRP138/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CPL 88 DP.S.BLUE 05/08 MRP133/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CS 5006/9 04/07 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CS 5006/9 05/08 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CS 5036/22 PINK 04/07 MRP300/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CS 5043/9 NAVY 05/08 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CS 5047/80 WINE 05/08 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CS 5049/80 WINE 04/08 MRP379/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CS 509/1 06/10 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CS 599/92 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 02/03 MRP137/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 06/08 MRP146/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 06/09 MRP146/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 06 MRP146/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 07/10 MRP146/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 07 MRP146/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 08 MRP146/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 09 MRP146/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 BEIGE 04/05 MRP137/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 BLB 02/05 MRP137/-" | Closing: 0 Pairs =  1 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 BLB 04/05 MRP137/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 BLB 06/09 MRP146/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 BLB 06/10 MRP146/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 BLUE 02/05 MRP137/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 BLUE 03 MRP137/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 BLUE 04/05 MRP137/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 BLUE 05 MRP137/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 BLUE 06/10 MRP146/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ CUSHION 024 BLUE 10 MRP146/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ DIVA 105 DK.CYAN 05/07 MRP127/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ DIVA 108 DP.C.BLUE 04/07 MRP127/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ DIVA 108 MAGENTA 05/07 MRP122/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ DODO 04 WINE 09/01 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ DODO 05 LT.GRN 09/01 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ DODO 14 LT.GRN 09/01 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ DODO 15 SKY 09/01 MRP135/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ DODO 19 DP.CYAN 12/01 MRP129/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ DODO 19 RED 11/01 MRP129/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO 14 DK.MEHENDI 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO 14 DK.MEHENDI 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO 14 N.BLUE 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO 15 LT.BRN 06/09 MRP149/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO 16 DK.MEHENDI 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO 16 DK.MEHENDI 07/10 MRP149/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO 16 S.GREEN 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO 19 DP.S.BLUE 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO 19 S.GREEN 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO 19 S.GREEN 06/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO 20 DP.S.BLUE 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO 21 S.GREEN 02/05 MRP149/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO PLUS 08 DP.S.BLUE 06/09 MRP179/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO PLUS 08 DP.S.BLUE 06/10 MRP179/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO PLUS 09 DP.S.BLUE 06/10 MRP179/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO PLUS 15 DP.S.BLU 06/10 MRP179/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO PLUS 15 DP.S.BLUE 02/05 MRP169/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO PLUS 15 F.GREEN 06/09 MRP179/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO PLUS 16 DP.S.BLUE 07/10 MRP179/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO SMART 08 BLACK 02/05 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO SMART 12 BURGUNDI 06/09 MRP169/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO SMART 13 BLACK 06/10 MRP169/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO SMART 13 L.BROWN 06/10 MRP169/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO SMART 14 B.BLUE 07/10 MRP169/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO SMART 14 F.GRN 07/10 MRP169/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO SMART 15 DP.S.BLUE 06/09 MRP169/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ECO SMART 15 LT.BROWN 06/09 MRP169/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ENERGY PLUS 101 L.BROWN 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ENERGY PLUS BLACK 07/10 MRP136/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ENERGY PLUS BLK 06/10 MRP136/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ENERGY PLUS BLUE BLK 06/09 MRP136/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ENERGY PLUS BLUE BLK 06/10 MRP136/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ EPG 01 WHT BLU 06/09 MRP139/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FEMINA NP 55 MAGENTA 11/02 MRP126/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FEMINA NP 60 MAGENTA 11/02 MRP126/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FEMINA NP 75 N.BLUE 03/06 MRP140/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FEMINA NP 76 F.GREEN 05/07 MRP140/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FEMINA NP 77 D.PINK 04/07 MRP140/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FEMINA NP 85 MEGENTA 05/08 MRP140/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FEMINA NP 86 WINE 03/06 MRP140/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FEMINA NP 86 WINE 05/07 MRP140/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FIRE 01 BLUE 06/10 MRP133/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS 101 B.GREEN MRP144/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS 101 TURKISH 02/05 MRP134/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS 101 TURKISH 06/09 MRP144/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS B.BLUE 02/05 MRP134/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS B.GREEN 06/10 MRP144/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS D.MAROON 06/10 MRP144/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS L.BROWN 02/05 MRP134/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS L.BROWN 06/09 MRP144/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS L.BROWN 06/10 MRP144/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 101 BLACK 06/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 101 DP.S.BLUE 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 101 DP.S.BLUE 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 101 DP.S.BLUE 07/10 MRP165/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 101 F.GREEN 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 101 P.BLUE 06/09 MRP165/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 101 P.BLUE 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 101 P.BLUE 07/10 MRP165/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 103 B.BLUE 06/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 103 BROWN 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 103 COBALT 06/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 103 RED 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 104 BRN 07/10 MRP165/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 104 BROWN 06/09 MRP165/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 104 F.GREEN 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 104 KHAKI 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 105 BLACK 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 105 BROWN 06/09 MRP165/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 105 F.GREEN 06/09 MRP165/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 105 F.GREEN 07/10 MRP165/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 106 BLACK 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 106 KHAKI 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 106 L.BRN MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 106 WINE 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS 107 BLACK 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS B.GREEN 06/09 MRP165/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS B.GREEN 06/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS BLACK 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS BLACK 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS D.BLUE 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS D.BLUE 06/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS DP.SKY 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS DP.SKY 06/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS DP.SKY 07/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS F.GREEN 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS N.BLUE 06/09 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS PLUS N.BLUE 06/10 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS R.BLU 06/09 MRP144/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS TURKISH 02/05 MRP134/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ FITNESS TURKISH 06/09 MRP144/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ G-FORCE 01 DP.BEIGE 06/09 MRP219/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ G-FORCE 01 DP.BEIGE 06/10 MRP219/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ HOOK 05 T.BLUE 07/10 MRP207/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ HOOK 12 DP.S.BLUE 07/10 MRP207/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ IMP 2014 BRONZE 06/09 MRP235/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ IMP 2014 DP.S.BLUE 06/09 MRP235/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LILY 110 MGNTA 05/07 MRP149/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LILY 116 C.GRN 05/07 MRP149/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LILY 125 N.BLUE 05/07 MRP149/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LINA 02 BURGUNDI 05/07 MRP139/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LINA 02 MAGENTA 05/07 MRP139/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LINA 03 BURGUNDI 04/07 MRP139/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LMB 07 B.GREEN 05/07 MRP170/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LMB 07 ONION 05/07 MRP165/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LOOK 02 SILVER 06/09 MRP189/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LOOK 08 BRONZE 06/10 MRP189/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LOOK 08 BRONZE 07/10 MRP179/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LOOK 09 BRONZE 06/09 MRP189/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LOOK 11 B.GREEN 06/10 MRP179/-" | Closing: 48 Pairs =  1 Box | Value: ₹-5114.88 | In:  | Out: 
+  • "AJ LOOK 11 BRONZE 06/09 MRP179/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LOOK 11 BRONZE 06/10 MRP189/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LOOK PLUS 06 DP.S.BLUE 06/09 MRP199/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LOOK PLUS 08 BROWN 06/10 MRP199/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ LOOK PLUS 08 DP.S.BLUE 07/10 MRP199/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ L-ORTHO SOFT 01 BROWN 05/08 MRP160/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ L-ORTHO SOFT 01 WINE 05/07 MRP165/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ L-ORTHO SOFT 01 WINE 05/08 MRP160/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ MEDI FIT (BR) 06/09 MRP188/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ MEDI FIT BROWN 06/10 MRP188/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ NANO 07 P.BLUE 09/01 MRP129/-" | Closing: 60 Pairs =  1 Box | Value: ₹-4139.4 | In:  | Out: 
+  • "AJ NANO 08 DP.BLUE 09/01 MRP129/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ NANO 09 DP.CYAN 09/01 MRP129/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PBC 1023/8 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PBC 1023/91 07/10 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PBC 1028/43 MAROON 11/01 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PBC 1028/73 OLIVE 02/05 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PG 440/4 06/10 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PG 440/41 06/09 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PG 480/1 06/09 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PG 482/1 06/09 MRP269/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PG 482/4 06/09 MRP269/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PGA 1415/73 06/09 MRP265/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PGA 1638/4 07/10 MRP259/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PGA 1907E/4 05/09 MRP199.75/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PORI 26 P.BLUE 05/08 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PORI 26 S.GREEN 03/06 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PORI 28 LAV 05/08 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PORI 32 LAV 05/08 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PORI 33 MAGENTA 05/07 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PORI 33 P.BLUE 05/08 MRP159/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUB 431/9 01/04 MRP314/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUB 431/9 11/13 MRP252/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUB 452/9 01/04 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUB 452/9 08/10 KIDS MRP279/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUB 452/9 11/13 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUB 463/9 08/10 MRP270/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUB 463/9 11/13 MRP285/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 709/1 06/10 MRP353/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8251/41 06/10 MRP499/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8323/1 06/09 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8323/4 06/09 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8323/42 06/09 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8415/1 07/10 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8415/4 06/09 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8415/4 07/10 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8415/41 06/09 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8438/1 06/09 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8438/1 06/10 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8438/4 06/09 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8438/41 KHAKI 06/10 MRP415/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8438/4 BROWN 06/09 MRP415/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8460/1 07/10 MRP305/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8464/41 06/09 MRP384/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8464/41 06/10 MRP384/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8464/41 07/10 MRP384/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8464/73 06/10 MRP384/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8464/73 OLV 07/10 MRP384/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8464/9 06/10 MRP384/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8465/41 06/09 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8468/0 06/09 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8468/0 06/10 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8468/4 06/09 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8468/4 06/10 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8468/4 07/10 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8468/41 06/09 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8468/41 06/10 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8468/41 07/10 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8468/42 06/09 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8468/42 06/10 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8469/41 06/10 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8482/1 06/09 MRP309.75/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8482E/9 06/10 MRP309.75/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8483/1 BLK 06/10 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8490/4 07/10 MRP604/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8496/9 06/10 MRP384/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8500/4 06/10 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8500/73 06/10 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8500/9 06/10 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8502/9 05/09 MRP234/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8507/1 06/09 MRP307/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8507/4 06/09 MRP279/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8508/41 06/10 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8508/73 06/09 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8511/1 05/09 MRP299/-" | Closing: 30 Pairs =  1 Box | Value: ₹-5339.7 | In:  | Out: 
+  • "AJ PUG 8511/1 06/09 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8511/1 06/10 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8511/4 06/09 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8511/4 06/10 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8511/4 07/10 MRP299/-" | Closing: 30 Pairs =  1 Box | Value: ₹-5339.7 | In:  | Out: 
+  • "AJ PUG 8513/41 06/10 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8516/1 06/09 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8516/41 06/08 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8517/1 BLK 06/10 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8518 07/10 MRP296/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8518/73 05/09 MRP296/-" | Closing: 30 Pairs =  1 Box | Value: ₹-5286 | In:  | Out: 
+  • "AJ PUG 8518/9 06/09 MRP296/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8518/9 07/10 MRP296/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8527/1 06/09 MRP289/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUG 8527/9 06/10 MRP275/-" | Closing: 30 Pairs =  1 Box | Value: ₹-5160.9 | In:  | Out: 
+  • "AJ PUG 8529/1 06/10 MRP275/-" | Closing: 30 Pairs =  1 Box | Value: ₹-4910.4 | In:  | Out: 
+  • "AJ PUG 8545/73 06/10 MRP289/-" | Closing: 30 Pairs =  1 Box | Value: ₹-5160.3 | In:  | Out: 
+  • "AJ PUG 8547/73 06/09 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9280/80 04/07 MRP289/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9295/3 05/08 MRP274/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9295/73 05/08 MRP274/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9295/83 04/07 MRP274/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9295/83 05/08 MRP274/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9299/72 03/07 MRP269/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9299/83 04/07 MRP269/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9300/80 04/07 MRP307/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9305/2 04/07 MRP289/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9305/72 04/07 MRP289/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9315/9 03/07 MRP229/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9315/9 05/08 MRP229/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9316/9 04/07 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9329/1 05/08 MRP289/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9330/72 C.GRN 05/08 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9330/80 05/08 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9331/1 05/08 MRP339/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9335/2 05/08 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9343/4 05/08 MRP339/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9343/80 05/08 MRP339/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9353/9 05/08 MRP289/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9356/9 05/08 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9368/2 05/08 MRP279/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9368/73 05/08 MRP279/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 9372/73 05/08 MRP345/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PUL 979E/CH+MR 04/07 MRP229.75/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PULC 1026/72 PEACOCK 01/03 MRP239/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PULC 1032/72 11/13 MRP269/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PULC 1036/80 01/03 MRP265/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ PULC 1037/7 08/10 MRP245/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SG 449/6 WHITE-TEAL 06/10 MRP599/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SL 320/72 TEAL 05/08 MRP659/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SL 320/73 OLIVE 05/08 MRP599/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SL 320/80 WINE 05/08 MRP659/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SL 320/83 PEACH 05/08 MRP599/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SPL 2034/73 OLIVE 05/09 MRP479/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SPL 2035/8 GREY-PINK 05/08 MRP699/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SSL 5127/2 CHERRY 05/09 MRP699/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SSL 5127/3 BEIGE 05/08 MRP699/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SSL 5127/9 BLUE 05/09 MRP699/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SSL 5130/83 PEACH MRP699/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SSL 5130/8 GREY 05/09 MRP699/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ SSL 5130/9 BLUE 05/09 MRP699/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOPZ 101 04/05 MRP139/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOPZ 101 06/08 MRP149/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOPZ 101 06/09 MRP149/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOPZ 101 06/10 MRP149/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOPZ 101 BLUE 02/05 MRP139/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOPZ 101 BLUE 06/10 MRP149/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOPZ 101 RED 02/05 MRP139/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT/34 B.BLUE 05/08 MRP114/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT/34 RED 05/08 MRP114/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT/40 LAV 05/08 MRP114/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT/40 LAV 09/01 MRP121/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT/43 DP.CYAN 09/01 MRP121/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT/44 DP.CYAN 09/01 MRP121/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT/46 DP.CYAN 09/01 MRP121/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT B.BLUE 09/01 MRP121/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT BLUE 09/01 MRP121/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT GRN 09/01 MRP121/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT MUSIC 09/01 MRP128/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT P.BLUE 09/01 MRP121/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ TOTO SOFT RED 09/01 MRP121/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "AJ ULTIMATE CLOGS 07/10 MRP285/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 21521 BLACK 05/09 MRP318/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 21535 LAV 05/09 MRP339/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 21535 PINK 05/09 MRP339/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 21576 BLACK 05/09 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 21577 WINE 05/09 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 21586 GOLD 05/09 MRP339/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 21586 SILVER 05/09 MRP339/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 21590 GOLD 05/09 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 21593 BROWN 05/09 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 24521 BISCUIT 04/08 MRP429/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 24523 GREEN 05/09 MRP459/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 29507 BLACK 04/09 MRP389/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 29507 GREEN 04/09 MRP389/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 29507 MAROON 04/09 MRP389/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 50291 BLACK 05/09 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 50433 CHIKKU 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 50433 FOSSIL 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 60601 GREY 01/04 MRP279/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 60604 COFFEE 05/09 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 60610 LAV 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 60627 GREEN 05/09 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 60630 COPPER 05/09 MRP309/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 69001 BEIGE 05/09 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 69001 BROWN 05/09 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 74002 BLACK 05/09 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 74002 BROWN 05/09 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 74003 BEIGE 05/09 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 74008 BEIGE 05/09 MRP379/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 74008 BLACK 05/09 MRP379/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 74008 PINK 05/09 MRP379/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 74532 BLACK 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 74559 BEIGE 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "CB 76546 PINK 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 12A4 PISTA 05/09 MRP479/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 1819 E BLUE 05/08 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 2017 BLUSH 05/09 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 2203 BLACK 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 3301 BLACK 06/09 MRP339/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 3302 PEACH 06/09 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 70020 BROWN 05/09 MRP389/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 80008 GREEN 05/09 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 80011 PEACH 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 80015 BLACK 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 80022 GREEN 05/09 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 8006 GREEN 05/09 MRP369/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP 90001 BEIGE 05/09 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP A25 PINK 05/08 MRP430/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP A 35 GREEN 05/09 MRP429/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP A43 BLACK 05/08 MRP419/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP A43 BLUE 05/08 MRP419/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP A46 WINE 05/08 MRP419/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP A54 CHIKOO 05/08 MRP419/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP A64 CLOUD 05/08 MRP449/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP A 75 BLACK 05/08 MRP439/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP A 80 MINT GREEN 05/09 MRP429/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 0502 ROSE 05/09 MRP469/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 0510 PISTA 05/09 MRP469/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 0514 GREEN 05/09 MRP459/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 0804 BLACK 05/09 MRP369/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 09A6 GREEN 05/09 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 12A1 BLACK 05/09 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 12A4 D PEACH 05/09 MRP389/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 13102 BLACK 05/09 MRP449/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 13102 TAN 05/09 MRP449/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 13A6 PEACOCK 05/09 MRP449/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 14A5 PINK 05/09 MRP449/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 15A1 BLACK 05/09 MRP379/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 15A4 MAROON 05/09 MRP355/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 1819 GREEN 04/08 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 1821 PISTA 04/08 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 1931 PISTA 06/09 MRP479/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 23A3 GREEN 01/04 MRP379/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 23A3 GREEN 10/13 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 25A3 PEACOCK 05/09 MRP429/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 25A3 WINE 05/09 MRP429/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 25A4 PEACOCK 05/09 MRP419/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 420 CREAM 05/09 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 5002 CREAM 05/09 MRP419/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA 5002 ROSE 05/08 MRP419/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP AIDA PU SHOE 1901 BLACK 05/09 MRP419/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C112 BLACK 05/09 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C112 WHITE 05/09 MRP299/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C218 LAVENDER 05/09 MRP339/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C222 BLACK 05/09 MRP369/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C228 LAVENDER 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C231 CLOUD 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C 231 PURPLE 01/04 MRP329/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C 231 PURPLE 10/13 MRP319/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C234 GREY 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C234 PURPLE 05/09 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C238 PEACH 05/09 MRP369/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C239 CLOUD 05/09 MRP369/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C241 PEACH 05/09 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C243 CLOUD 05/09 MRP369/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C245 BEIGE 05/09 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C245 LAVENDER 05/09 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP C 246 GOLD 07/09 MRP339/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP D16 BISCUIT 01/04 MRP389/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP D16 BISCUIT 10/13 MRP379/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP D 30 GREEN 01/04 MRP389/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP D 30 GREEN 10/13 MRP379/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP D 32 BEIGE 05/08 MRP419/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP D 40 GOLD 01/04 MRP359/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP D 40 GOLD 10/13 MRP349/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP J 150 PEACH 05/09 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP J 151 BROWN 05/09 MRP389/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP S009 BLACK 05/08 MRP399/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP W09 BROWN 10/12 MRP419/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP W14 BISCUIT 10/12 MRP419/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+  • "XP Z 31 CLOUD 05/09 MRP429/-" | Closing: 0 Pairs = 0 Box | Value: ₹0 | In:  | Out: 
+
+========================================================================
+4. DISCOUNTING & PRICING RULES AUDIT (INWARD & OUTWARD)
+========================================================================
+
+--- 4A. Ajanta Inward Purchase Discount Audit (37.50% Landed Rule) ---
+Under-Margin Ajanta Lines Found: 51 | Total Basic Overcharge: ₹6185.13 | Incl 5% GST: ₹6494.33
+Recent Under-Margin Lines (Pur #50 to #106):
+  Pur #66 (20261028, 1900422215) | AJ CARINA/2 03/06 MRP128/- | MRP 128 | Rate 76.85 (Landed 80.69, Disc 36.96%) | 120 prs | Overcharge ₹83.1 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CARINA/2 03/07 MRP128/- | MRP 128 | Rate 76.85 (Landed 80.69, Disc 36.96%) | 300 prs | Overcharge ₹207.75 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CARINA/2 04/07 MRP128/- | MRP 128 | Rate 76.85 (Landed 80.69, Disc 36.96%) | 120 prs | Overcharge ₹83.1 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CARINA/2 05/08 MRP128/- | MRP 128 | Rate 76.85 (Landed 80.69, Disc 36.96%) | 120 prs | Overcharge ₹83.1 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CEL 1023 DP.S.BLUE 03/06 MRP120/- | MRP 120 | Rate 72.05 (Landed 75.65, Disc 36.96%) | 180 prs | Overcharge ₹117.45 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CEL 1023 S.GRN 04/07 MRP120/- | MRP 120 | Rate 72.05 (Landed 75.65, Disc 36.96%) | 180 prs | Overcharge ₹117.45 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CEL 1026 S.GRN 04/07 MRP120/- | MRP 120 | Rate 72.05 (Landed 75.65, Disc 36.96%) | 60 prs | Overcharge ₹39.15 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CEL 103 DP.BLUE 05/08 MRP127/- | MRP 127 | Rate 76.25 (Landed 80.06, Disc 36.96%) | 60 prs | Overcharge ₹41.25 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CEL 105 MAGENTA 04/07 MRP127/- | MRP 127 | Rate 76.25 (Landed 80.06, Disc 36.96%) | 180 prs | Overcharge ₹123.75 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CEL 108 MAGENTA 05/07 MRP127/- | MRP 127 | Rate 76.25 (Landed 80.06, Disc 36.96%) | 120 prs | Overcharge ₹82.5 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CEL 108 ONION 05/07 MRP127/- | MRP 127 | Rate 76.25 (Landed 80.06, Disc 36.96%) | 120 prs | Overcharge ₹82.5 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CEL 108 S.GRN 03/06 MRP127/- | MRP 127 | Rate 76.25 (Landed 80.06, Disc 36.96%) | 60 prs | Overcharge ₹41.25 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CEL 110 ONION 05/07 MRP127/- | MRP 127 | Rate 76.25 (Landed 80.06, Disc 36.96%) | 180 prs | Overcharge ₹123.75 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CEL 110 S.GRN 03/06 MRP127/- | MRP 127 | Rate 76.25 (Landed 80.06, Disc 36.96%) | 60 prs | Overcharge ₹41.25 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ CEL PLUS 01 DK.CYAN 05/07 MRP134/- | MRP 134 | Rate 80.45 (Landed 84.47, Disc 36.96%) | 60 prs | Overcharge ₹43.35 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ FEMINA NP 55 MAGENTA 11/02 MRP126/- | MRP 126 | Rate 75.65 (Landed 79.43, Disc 36.96%) | 120 prs | Overcharge ₹81.9 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ FEMINA NP 60 MAGENTA 11/02 MRP126/- | MRP 126 | Rate 75.65 (Landed 79.43, Disc 36.96%) | 120 prs | Overcharge ₹81.9 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ FEMINA NP 75 N.BLUE 03/06 MRP140/- | MRP 140 | Rate 84.06 (Landed 88.26, Disc 36.95%) | 60 prs | Overcharge ₹45.78 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ FEMINA NP 76 F.GREEN 05/07 MRP140/- | MRP 140 | Rate 84.06 (Landed 88.26, Disc 36.95%) | 120 prs | Overcharge ₹91.56 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ FEMINA NP 86 WINE 03/06 MRP140/- | MRP 140 | Rate 84.06 (Landed 88.26, Disc 36.95%) | 60 prs | Overcharge ₹45.78 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ FEMINA NP 86 WINE 05/07 MRP140/- | MRP 140 | Rate 84.06 (Landed 88.26, Disc 36.95%) | 120 prs | Overcharge ₹91.56 incl. GST
+  Pur #66 (20261028, 1900422215) | AJ FEMINA NP 77 D.PINK 04/07 MRP140/- | MRP 140 | Rate 84.06 (Landed 88.26, Disc 36.95%) | 120 prs | Overcharge ₹91.56 incl. GST
+  Pur #73 (20261031, 1900424231) | AJ CEL 1023 MAGENTA 05/08 MRP120/- | MRP 120 | Rate 72.05 (Landed 75.65, Disc 36.96%) | 60 prs | Overcharge ₹39.15 incl. GST
+  Pur #80 (20261112, 1900426153) | AJ CEL 1028 S.GREEN 05/08 MRP120/- | MRP 120 | Rate 72.05 (Landed 75.65, Disc 36.96%) | 60 prs | Overcharge ₹39.15 incl. GST
+  Pur #80 (20261112, 1900426153) | AJ CPL 88 DP.S.BLUE 05/08 MRP133/- | MRP 133 | Rate 79.85 (Landed 83.84, Disc 36.96%) | 60 prs | Overcharge ₹43.05 incl. GST
+  Pur #80 (20261112, 1900426153) | AJ FEMINA NP 85 MEGENTA 05/08 MRP140/- | MRP 140 | Rate 84.06 (Landed 88.26, Disc 36.95%) | 60 prs | Overcharge ₹45.78 incl. GST
+  Pur #87 (20261119, 1900428077) | AJ CPL 1001 S.GRN 05/08 MRP133/- | MRP 133 | Rate 79.85 (Landed 83.84, Disc 36.96%) | 120 prs | Overcharge ₹86.1 incl. GST
+  Pur #87 (20261119, 1900428077) | AJ CPL 1001 ONION 05/08 MRP133/- | MRP 133 | Rate 79.85 (Landed 83.84, Disc 36.96%) | 120 prs | Overcharge ₹86.1 incl. GST
+  Pur #88 (20261119, 1900428078) | AJ CPL 1001 ONION 05/08 MRP133/- | MRP 133 | Rate 79.85 (Landed 83.84, Disc 36.96%) | 180 prs | Overcharge ₹129.15 incl. GST
+  Pur #88 (20261119, 1900428078) | AJ CPL 1001 S.GRN 05/08 MRP133/- | MRP 133 | Rate 79.85 (Landed 83.84, Disc 36.96%) | 180 prs | Overcharge ₹129.15 incl. GST
+  Pur #89 (20261119, 1900428079) | AJ CPL 1001 S.GRN 05/08 MRP133/- | MRP 133 | Rate 79.85 (Landed 83.84, Disc 36.96%) | 60 prs | Overcharge ₹43.05 incl. GST
+  Pur #89 (20261119, 1900428079) | AJ CPL 87 DP.S.BLU 04/07 MRP133/- | MRP 133 | Rate 79.85 (Landed 83.84, Disc 36.96%) | 60 prs | Overcharge ₹43.05 incl. GST
+  Pur #89 (20261119, 1900428079) | AJ DIVA 108 MAGENTA 05/07 MRP122/- | MRP 122 | Rate 73.25 (Landed 76.91, Disc 36.96%) | 60 prs | Overcharge ₹39.75 incl. GST
+  Pur #92 (20261119, 1900428206) | AJ CPL 77 DP.S.BLUE 05/07 MRP133/- | MRP 133 | Rate 79.85 (Landed 83.84, Disc 36.96%) | 60 prs | Overcharge ₹43.05 incl. GST
+  Pur #94 (20261119, 1900428080) | AJ CPL 1001 S.GREEN 05/07 MRP133/- | MRP 133 | Rate 79.85 (Landed 83.84, Disc 36.96%) | 60 prs | Overcharge ₹43.05 incl. GST
+  Pur #97 (20261123, 1900429137) | AJ PUG 8482/1 06/09 MRP309.75/- | MRP 309.75 | Rate 194.94 (Landed 204.69, Disc 33.92%) | 90 prs | Overcharge ₹998.39 incl. GST
+  Pur #103 (20261125, 1900429750) | AJ PUG 8527/9 06/10 MRP275/- | MRP 275 | Rate 172.03 (Landed 180.63, Disc 34.32%) | 30 prs | Overcharge ₹262.7 incl. GST
+
+--- 4B. Ajanta Outward Sales Discount Audit (Rate = MRP/1.05, Discount = 37.50%) ---
+❌ Sales SKIL-002 (20260812, DELIGHT FOOT WEAR): "AJ CG 40 SKY 07/10 MRP319/-" Rate = 276.19 (expected MRP/1.05 = 303.81)
+
+--- 4C. Cubix & Xpania Inward vs Outward Discount Audit ---
+Non-Ajanta Sale SKIL-023 (20260909, Ref: XPL/2041/26-27, Party: M/S SUSHILA BOOT HOUSE, Supplier: XPANIA FOOTCARE LLP):
+  • XP 2203 BLACK 05/09 MRP349/- | MRP 349 | InRate 216.38 (34.9% landed disc) | OutRate 216.38 (disc 0%, Landed 227.2, 34.9% off MRP) | Markup +0%
+  • XP C238 PEACH 05/09 MRP369/- | MRP 369 | InRate 228.78 (34.9% landed disc) | OutRate 228.78 (disc 0%, Landed 240.22, 34.9% off MRP) | Markup +0%
+  • XP D 32 BEIGE 05/08 MRP419/- | MRP 419 | InRate 259.78 (34.9% landed disc) | OutRate 259.78 (disc 0%, Landed 272.77, 34.9% off MRP) | Markup +0%
+  • XP 8006 GREEN 05/09 MRP369/- | MRP 369 | InRate 228.78 (34.9% landed disc) | OutRate 228.78 (disc 0%, Landed 240.22, 34.9% off MRP) | Markup +0%
+  • XP 80011 PEACH 05/09 MRP349/- | MRP 349 | InRate 216.38 (34.9% landed disc) | OutRate 216.38 (disc 0%, Landed 227.2, 34.9% off MRP) | Markup +0%
+  • XP C222 BLACK 05/09 MRP369/- | MRP 369 | InRate 228.78 (34.9% landed disc) | OutRate 228.78 (disc 0%, Landed 240.22, 34.9% off MRP) | Markup +0%
+  • XP 90001 BEIGE 05/09 MRP329/- | MRP 329 | InRate 203.98 (34.9% landed disc) | OutRate 203.98 (disc 0%, Landed 214.18, 34.9% off MRP) | Markup +0%
+  • XP Z 31 CLOUD 05/09 MRP429/- | MRP 429 | InRate 265.98 (34.9% landed disc) | OutRate 265.98 (disc 0%, Landed 279.28, 34.9% off MRP) | Markup +0%
+  • XP A64 CLOUD 05/08 MRP449/- | MRP 449 | InRate 278.38 (34.9% landed disc) | OutRate 278.38 (disc 0%, Landed 292.3, 34.9% off MRP) | Markup +0%
+  • XP S009 BLACK 05/08 MRP399/- | MRP 399 | InRate 247.38 (34.9% landed disc) | OutRate 247.38 (disc 0%, Landed 259.75, 34.9% off MRP) | Markup +0%
+  • XP D16 BISCUIT 01/04 MRP389/- | MRP 389 | InRate 241.18 (34.9% landed disc) | OutRate 241.18 (disc 0%, Landed 253.24, 34.9% off MRP) | Markup +0%
+  • XP A43 BLUE 05/08 MRP419/- | MRP 419 | InRate 259.78 (34.9% landed disc) | OutRate 259.78 (disc 0%, Landed 272.77, 34.9% off MRP) | Markup +0%
+  • XP A25 PINK 05/08 MRP430/- | MRP 430 | InRate 266.6 (34.9% landed disc) | OutRate 266.6 (disc 0%, Landed 279.93, 34.9% off MRP) | Markup +0%
+  • XP A43 BLACK 05/08 MRP419/- | MRP 419 | InRate 259.78 (34.9% landed disc) | OutRate 259.78 (disc 0%, Landed 272.77, 34.9% off MRP) | Markup +0%
+  • XP A54 CHIKOO 05/08 MRP419/- | MRP 419 | InRate 259.78 (34.9% landed disc) | OutRate 259.78 (disc 0%, Landed 272.77, 34.9% off MRP) | Markup +0%
+  • XP C112 WHITE 05/09 MRP299/- | MRP 299 | InRate 185.38 (34.9% landed disc) | OutRate 185.38 (disc 0%, Landed 194.65, 34.9% off MRP) | Markup +0%
+  • XP C245 BEIGE 05/09 MRP359/- | MRP 359 | InRate 222.58 (34.9% landed disc) | OutRate 222.58 (disc 0%, Landed 233.71, 34.9% off MRP) | Markup +0%
+  • XP A 75 BLACK 05/08 MRP439/- | MRP 439 | InRate 272.18 (34.9% landed disc) | OutRate 272.18 (disc 0%, Landed 285.79, 34.9% off MRP) | Markup +0%
+  • XP AIDA 14A5 PINK 05/09 MRP449/- | MRP 449 | InRate 278.38 (34.9% landed disc) | OutRate 278.38 (disc 0%, Landed 292.3, 34.9% off MRP) | Markup +0%
+  • XP D16 BISCUIT 10/13 MRP379/- | MRP 379 | InRate 234.98 (34.9% landed disc) | OutRate 234.98 (disc 0%, Landed 246.73, 34.9% off MRP) | Markup +0%
+Non-Ajanta Sale SKIL-035 (20260919, Ref: XPL/2140/26-27, Party: MAHAVIR SHOE HOUSE, Supplier: XPANIA FOOTCARE LLP):
+  • XP C218 LAVENDER 05/09 MRP339/- | MRP 339 | InRate 203.4 (37% landed disc) | OutRate 203.4 (disc 0%, Landed 213.57, 37% off MRP) | Markup +0%
+  • XP A 35 GREEN 05/09 MRP429/- | MRP 429 | InRate 257.4 (37% landed disc) | OutRate 257.4 (disc 0%, Landed 270.27, 37% off MRP) | Markup +0%
+  • XP Z 31 CLOUD 05/09 MRP429/- | MRP 429 | InRate 257.4 (37% landed disc) | OutRate 257.4 (disc 0%, Landed 270.27, 37% off MRP) | Markup +0%
+  • XP A43 BLUE 05/08 MRP419/- | MRP 419 | InRate 251.4 (37% landed disc) | OutRate 251.4 (disc 0%, Landed 263.97, 37% off MRP) | Markup +0%
+  • XP 80008 GREEN 05/09 MRP329/- | MRP 329 | InRate 197.4 (37% landed disc) | OutRate 197.4 (disc 0%, Landed 207.27, 37% off MRP) | Markup +0%
+  • XP J 150 PEACH 05/09 MRP399/- | MRP 399 | InRate 239.4 (37% landed disc) | OutRate 239.4 (disc 0%, Landed 251.37, 37% off MRP) | Markup +0%
+  • XP W14 BISCUIT 10/12 MRP419/- | MRP 419 | InRate 251.4 (37% landed disc) | OutRate 251.4 (disc 0%, Landed 263.97, 37% off MRP) | Markup +0%
+  • XP C231 CLOUD 05/09 MRP349/- | MRP 349 | InRate 209.4 (37% landed disc) | OutRate 209.4 (disc 0%, Landed 219.87, 37% off MRP) | Markup +0%
+  • XP W09 BROWN 10/12 MRP419/- | MRP 419 | InRate 251.4 (37% landed disc) | OutRate 251.4 (disc 0%, Landed 263.97, 37% off MRP) | Markup +0%
+  • XP A54 CHIKOO 05/08 MRP419/- | MRP 419 | InRate 251.4 (37% landed disc) | OutRate 251.4 (disc 0%, Landed 263.97, 37% off MRP) | Markup +0%
+  • XP D 30 GREEN 10/13 MRP379/- | MRP 379 | InRate 227.4 (37% landed disc) | OutRate 227.4 (disc 0%, Landed 238.77, 37% off MRP) | Markup +0%
+  • XP D 30 GREEN 01/04 MRP389/- | MRP 389 | InRate 233.4 (37% landed disc) | OutRate 233.4 (disc 0%, Landed 245.07, 37% off MRP) | Markup +0%
+  • XP A46 WINE 05/08 MRP419/- | MRP 419 | InRate 251.4 (37% landed disc) | OutRate 251.4 (disc 0%, Landed 263.97, 37% off MRP) | Markup +0%
+  • XP 90001 BEIGE 05/09 MRP329/- | MRP 329 | InRate 197.4 (37% landed disc) | OutRate 197.4 (disc 0%, Landed 207.27, 37% off MRP) | Markup +0%
+  • XP D 40 GOLD 10/13 MRP349/- | MRP 349 | InRate 209.4 (37% landed disc) | OutRate 209.4 (disc 0%, Landed 219.87, 37% off MRP) | Markup +0%
+  • XP D 40 GOLD 01/04 MRP359/- | MRP 359 | InRate 215.4 (37% landed disc) | OutRate 215.4 (disc 0%, Landed 226.17, 37% off MRP) | Markup +0%
+  • XP AIDA 15A1 BLACK 05/09 MRP379/- | MRP 379 | InRate 227.4 (37% landed disc) | OutRate 227.4 (disc 0%, Landed 238.77, 37% off MRP) | Markup +0%
+  • XP AIDA 0804 BLACK 05/09 MRP369/- | MRP 369 | InRate 221.4 (37% landed disc) | OutRate 221.4 (disc 0%, Landed 232.47, 37% off MRP) | Markup +0%
+  • XP AIDA 5002 ROSE 05/08 MRP419/- | MRP 419 | InRate 251.4 (37% landed disc) | OutRate 251.4 (disc 0%, Landed 263.97, 37% off MRP) | Markup +0%
+  • XP AIDA 25A3 WINE 05/09 MRP429/- | MRP 429 | InRate 257.4 (37% landed disc) | OutRate 257.4 (disc 0%, Landed 270.27, 37% off MRP) | Markup +0%
+  • XP 1819 E BLUE 05/08 MRP399/- | MRP 399 | InRate 239.4 (37% landed disc) | OutRate 239.4 (disc 0%, Landed 251.37, 37% off MRP) | Markup +0%
+  • XP AIDA 25A3 PEACOCK 05/09 MRP429/- | MRP 429 | InRate 257.4 (37% landed disc) | OutRate 257.4 (disc 0%, Landed 270.27, 37% off MRP) | Markup +0%
+  • XP AIDA 13A6 PEACOCK 05/09 MRP449/- | MRP 449 | InRate 269.4 (37% landed disc) | OutRate 269.4 (disc 0%, Landed 282.87, 37% off MRP) | Markup +0%
+  • XP AIDA 12A1 BLACK 05/09 MRP399/- | MRP 399 | InRate 239.4 (37% landed disc) | OutRate 239.4 (disc 0%, Landed 251.37, 37% off MRP) | Markup +0%
+  • XP AIDA 15A4 MAROON 05/09 MRP355/- | MRP 355 | InRate 213 (37% landed disc) | OutRate 213 (disc 0%, Landed 223.65, 37% off MRP) | Markup +0%
+  • XP AIDA 09A6 GREEN 05/09 MRP359/- | MRP 359 | InRate 215.4 (37% landed disc) | OutRate 215.4 (disc 0%, Landed 226.17, 37% off MRP) | Markup +0%
+  • XP AIDA 1821 PISTA 04/08 MRP399/- | MRP 399 | InRate 239.4 (37% landed disc) | OutRate 239.4 (disc 0%, Landed 251.37, 37% off MRP) | Markup +0%
+  • XP AIDA 5002 CREAM 05/09 MRP419/- | MRP 419 | InRate 251.4 (37% landed disc) | OutRate 251.4 (disc 0%, Landed 263.97, 37% off MRP) | Markup +0%
+  • XP AIDA 23A3 GREEN 10/13 MRP359/- | MRP 359 | InRate 215.4 (37% landed disc) | OutRate 215.4 (disc 0%, Landed 226.17, 37% off MRP) | Markup +0%
+  • XP AIDA 23A3 GREEN 01/04 MRP379/- | MRP 379 | InRate 227.4 (37% landed disc) | OutRate 227.4 (disc 0%, Landed 238.77, 37% off MRP) | Markup +0%
+  • XP AIDA 0502 ROSE 05/09 MRP469/- | MRP 469 | InRate 281.4 (37% landed disc) | OutRate 281.4 (disc 0%, Landed 295.47, 37% off MRP) | Markup +0%
+Non-Ajanta Sale SKIL-054 (20261008, Ref: XPL/2327/26-27, Party: MAHAVIR SHOE HOUSE, Supplier: XPANIA FOOTCARE LLP):
+  • XP AIDA 13102 BLACK 05/09 MRP449/- | MRP 449 | InRate 269.4 (37% landed disc) | OutRate 269.4 (disc 0%, Landed 282.87, 37% off MRP) | Markup +0%
+  • XP AIDA 13102 TAN 05/09 MRP449/- | MRP 449 | InRate 269.4 (37% landed disc) | OutRate 269.4 (disc 0%, Landed 282.87, 37% off MRP) | Markup +0%
+  • XP AIDA 0514 GREEN 05/09 MRP459/- | MRP 459 | InRate 275.4 (37% landed disc) | OutRate 275.4 (disc 0%, Landed 289.17, 37% off MRP) | Markup +0%
+  • XP J 151 BROWN 05/09 MRP389/- | MRP 389 | InRate 233.4 (37% landed disc) | OutRate 233.4 (disc 0%, Landed 245.07, 37% off MRP) | Markup +0%
+  • XP C231 CLOUD 05/09 MRP349/- | MRP 349 | InRate 209.4 (37% landed disc) | OutRate 209.4 (disc 0%, Landed 219.87, 37% off MRP) | Markup +0%
+  • XP C 246 GOLD 07/09 MRP339/- | MRP 339 | InRate 203.4 (37% landed disc) | OutRate 203.4 (disc 0%, Landed 213.57, 37% off MRP) | Markup +0%
+  • XP C239 CLOUD 05/09 MRP369/- | MRP 369 | InRate 221.4 (37% landed disc) | OutRate 221.4 (disc 0%, Landed 232.47, 37% off MRP) | Markup +0%
+  • XP C218 LAVENDER 05/09 MRP339/- | MRP 339 | InRate 203.4 (37% landed disc) | OutRate 203.4 (disc 0%, Landed 213.57, 37% off MRP) | Markup +0%
+  • XP 80022 GREEN 05/09 MRP359/- | MRP 359 | InRate 215.4 (37% landed disc) | OutRate 215.4 (disc 0%, Landed 226.17, 37% off MRP) | Markup +0%
+  • XP C234 PURPLE 05/09 MRP349/- | MRP 349 | InRate 209.4 (37% landed disc) | OutRate 209.4 (disc 0%, Landed 219.87, 37% off MRP) | Markup +0%
+  • XP 2017 BLUSH 05/09 MRP399/- | MRP 399 | InRate 239.4 (37% landed disc) | OutRate 239.4 (disc 0%, Landed 251.37, 37% off MRP) | Markup +0%
+  • XP C234 GREY 05/09 MRP349/- | MRP 349 | InRate 209.4 (37% landed disc) | OutRate 209.4 (disc 0%, Landed 219.87, 37% off MRP) | Markup +0%
+  • XP A 80 MINT GREEN 05/09 MRP429/- | MRP 429 | InRate 257.4 (37% landed disc) | OutRate 257.4 (disc 0%, Landed 270.27, 37% off MRP) | Markup +0%
+  • XP C 231 PURPLE 10/13 MRP319/- | MRP 319 | InRate 191.4 (37% landed disc) | OutRate 191.4 (disc 0%, Landed 200.97, 37% off MRP) | Markup +0%
+  • XP C 231 PURPLE 01/04 MRP329/- | MRP 329 | InRate 197.4 (37% landed disc) | OutRate 197.4 (disc 0%, Landed 207.27, 37% off MRP) | Markup +0%
+  • XP D 30 GREEN 10/13 MRP379/- | MRP 379 | InRate 227.4 (37% landed disc) | OutRate 227.4 (disc 0%, Landed 238.77, 37% off MRP) | Markup +0%
+  • XP D 30 GREEN 01/04 MRP389/- | MRP 389 | InRate 233.4 (37% landed disc) | OutRate 233.4 (disc 0%, Landed 245.07, 37% off MRP) | Markup +0%
+Non-Ajanta Sale SKIL-055 (20261010, Ref: XPL/2367/26-27, Party: SHREE ADITYA FOOT FASHION, Supplier: XPANIA FOOTCARE LLP):
+  • XP 70020 BROWN 05/09 MRP389/- | MRP 389 | InRate 226 (39% landed disc) | OutRate 226 (disc 0%, Landed 237.3, 39% off MRP) | Markup +0%
+  • XP C245 LAVENDER 05/09 MRP359/- | MRP 359 | InRate 208 (39.16% landed disc) | OutRate 208 (disc 0%, Landed 218.4, 39.16% off MRP) | Markup +0%
+  • XP C245 BEIGE 05/09 MRP359/- | MRP 359 | InRate 208 (39.16% landed disc) | OutRate 208 (disc 0%, Landed 218.4, 39.16% off MRP) | Markup +0%
+  • XP C112 WHITE 05/09 MRP299/- | MRP 299 | InRate 173 (39.25% landed disc) | OutRate 173 (disc 0%, Landed 181.65, 39.25% off MRP) | Markup +0%
+  • XP C112 BLACK 05/09 MRP299/- | MRP 299 | InRate 173 (39.25% landed disc) | OutRate 173 (disc 0%, Landed 181.65, 39.25% off MRP) | Markup +0%
+  • XP C241 PEACH 05/09 MRP359/- | MRP 359 | InRate 208 (39.16% landed disc) | OutRate 208 (disc 0%, Landed 218.4, 39.16% off MRP) | Markup +0%
+  • XP C243 CLOUD 05/09 MRP369/- | MRP 369 | InRate 214 (39.11% landed disc) | OutRate 214 (disc 0%, Landed 224.7, 39.11% off MRP) | Markup +0%
+  • XP D 32 BEIGE 05/08 MRP419/- | MRP 419 | InRate 243 (39.11% landed disc) | OutRate 243 (disc 0%, Landed 255.15, 39.11% off MRP) | Markup +0%
+  • XP 80015 BLACK 05/09 MRP349/- | MRP 349 | InRate 202 (39.23% landed disc) | OutRate 202 (disc 0%, Landed 212.1, 39.23% off MRP) | Markup +0%
+  • XP 3302 PEACH 06/09 MRP319/- | MRP 319 | InRate 185 (39.11% landed disc) | OutRate 185 (disc 0%, Landed 194.25, 39.11% off MRP) | Markup +0%
+  • XP 3301 BLACK 06/09 MRP339/- | MRP 339 | InRate 197 (38.98% landed disc) | OutRate 197 (disc 0%, Landed 206.85, 38.98% off MRP) | Markup +0%
+  • XP AIDA 0510 PISTA 05/09 MRP469/- | MRP 469 | InRate 272 (39.1% landed disc) | OutRate 272 (disc 0%, Landed 285.6, 39.1% off MRP) | Markup +0%
+  • XP AIDA 420 CREAM 05/09 MRP399/- | MRP 399 | InRate 231 (39.21% landed disc) | OutRate 231 (disc 0%, Landed 242.55, 39.21% off MRP) | Markup +0%
+  • XP AIDA 0514 GREEN 05/09 MRP459/- | MRP 459 | InRate 266 (39.15% landed disc) | OutRate 266 (disc 0%, Landed 279.3, 39.15% off MRP) | Markup +0%
+Non-Ajanta Sale SKIL-056 (20261010, Ref: XPL/2366/26-27, Party: M/S. RAJAN TRADERS, Supplier: XPANIA FOOTCARE LLP):
+  • XP 80022 GREEN 05/09 MRP359/- | MRP 359 | InRate 208 (39.16% landed disc) | OutRate 208 (disc 0%, Landed 218.4, 39.16% off MRP) | Markup +0%
+  • XP A 80 MINT GREEN 05/09 MRP429/- | MRP 429 | InRate 249 (39.06% landed disc) | OutRate 249 (disc 0%, Landed 261.45, 39.06% off MRP) | Markup +0%
+  • XP C234 PURPLE 05/09 MRP349/- | MRP 349 | InRate 202 (39.23% landed disc) | OutRate 202 (disc 0%, Landed 212.1, 39.23% off MRP) | Markup +0%
+  • XP C228 LAVENDER 05/09 MRP349/- | MRP 349 | InRate 202 (39.23% landed disc) | OutRate 202 (disc 0%, Landed 212.1, 39.23% off MRP) | Markup +0%
+  • XP C218 LAVENDER 05/09 MRP339/- | MRP 339 | InRate 197 (38.98% landed disc) | OutRate 197 (disc 0%, Landed 206.85, 38.98% off MRP) | Markup +0%
+  • XP AIDA 1819 GREEN 04/08 MRP399/- | MRP 399 | InRate 231 (39.21% landed disc) | OutRate 231 (disc 0%, Landed 242.55, 39.21% off MRP) | Markup +0%
+  • XP 12A4 PISTA 05/09 MRP479/- | MRP 479 | InRate 226 (50.46% landed disc) | OutRate 226 (disc 0%, Landed 237.3, 50.46% off MRP) | Markup +0%
+  • XP AIDA 1931 PISTA 06/09 MRP479/- | MRP 479 | InRate 278 (39.06% landed disc) | OutRate 278 (disc 0%, Landed 291.9, 39.06% off MRP) | Markup +0%
+  • XP AIDA PU SHOE 1901 BLACK 05/09 MRP419/- | MRP 419 | InRate 236 (40.86% landed disc) | OutRate 243 (disc 0%, Landed 255.15, 39.11% off MRP) | Markup +2.97%
+  • XP AIDA 25A4 PEACOCK 05/09 MRP419/- | MRP 419 | InRate 243 (39.11% landed disc) | OutRate 243 (disc 0%, Landed 255.15, 39.11% off MRP) | Markup +0%
+  • XP AIDA 12A4 D PEACH 05/09 MRP389/- | MRP 389 | InRate 226 (39% landed disc) | OutRate 226 (disc 0%, Landed 237.3, 39% off MRP) | Markup +0%
+  • XP AIDA 0510 PISTA 05/09 MRP469/- | MRP 469 | InRate 272 (39.1% landed disc) | OutRate 272 (disc 0%, Landed 285.6, 39.1% off MRP) | Markup +0%
+  • XP AIDA 12A1 BLACK 05/09 MRP399/- | MRP 399 | InRate 231 (39.21% landed disc) | OutRate 231 (disc 0%, Landed 242.55, 39.21% off MRP) | Markup +0%
+Non-Ajanta Sale SKIL-058 (20261021, Ref: 2026-27/2155, Party: FAMOUS FOOT WEAR, Supplier: Cubix Footcare):
+  • CB 50291 BLACK 05/09 MRP359/- | MRP 359 | InRate 208 (39.16% landed disc) | OutRate 208 (disc 0%, Landed 218.4, 39.16% off MRP) | Markup +0%
+  • CB 69001 BROWN 05/09 MRP399/- | MRP 399 | InRate 231 (39.21% landed disc) | OutRate 231 (disc 0%, Landed 242.55, 39.21% off MRP) | Markup +0%
+  • CB 50433 CHIKKU 05/09 MRP349/- | MRP 349 | InRate 202 (39.23% landed disc) | OutRate 202 (disc 0%, Landed 212.1, 39.23% off MRP) | Markup +0%
+  • CB 69001 BEIGE 05/09 MRP399/- | MRP 399 | InRate 231 (39.21% landed disc) | OutRate 231 (disc 0%, Landed 242.55, 39.21% off MRP) | Markup +0%
+  • CB 74008 BLACK 05/09 MRP379/- | MRP 379 | InRate 220 (39.05% landed disc) | OutRate 220 (disc 0%, Landed 231, 39.05% off MRP) | Markup +0%
+  • CB 74003 BEIGE 05/09 MRP359/- | MRP 359 | InRate 208 (39.16% landed disc) | OutRate 208 (disc 0%, Landed 218.4, 39.16% off MRP) | Markup +0%
+  • CB 74008 BEIGE 05/09 MRP379/- | MRP 379 | InRate 220 (39.05% landed disc) | OutRate 220 (disc 0%, Landed 231, 39.05% off MRP) | Markup +0%
+  • CB 74008 PINK 05/09 MRP379/- | MRP 379 | InRate 220 (39.05% landed disc) | OutRate 220 (disc 0%, Landed 231, 39.05% off MRP) | Markup +0%
+  • CB 50433 FOSSIL 05/09 MRP349/- | MRP 349 | InRate 202 (39.23% landed disc) | OutRate 202 (disc 0%, Landed 212.1, 39.23% off MRP) | Markup +0%
+Non-Ajanta Sale SKIL-077 (20261109, Ref: 2026-27/2383, Party: M/S.SHREE FOOTWEAR, Supplier: Cubix Footcare):
+  • CB 60601 GREY 01/04 MRP279/- | MRP 279 | InRate 154 (42.04% landed disc) | OutRate 154 (disc 0%, Landed 161.7, 42.04% off MRP) | Markup +0%
+  • CB 60610 LAV 05/09 MRP349/- | MRP 349 | InRate 193 (41.93% landed disc) | OutRate 193 (disc 0%, Landed 202.65, 41.93% off MRP) | Markup +0%
+  • CB 60604 COFFEE 05/09 MRP329/- | MRP 329 | InRate 182 (41.91% landed disc) | OutRate 182 (disc 0%, Landed 191.1, 41.91% off MRP) | Markup +0%
+  • CB 74532 BLACK 05/09 MRP349/- | MRP 349 | InRate 193 (41.93% landed disc) | OutRate 193 (disc 0%, Landed 202.65, 41.93% off MRP) | Markup +0%
+  • CB 76546 PINK 05/09 MRP349/- | MRP 349 | InRate 193 (41.93% landed disc) | OutRate 193 (disc 0%, Landed 202.65, 41.93% off MRP) | Markup +0%
+  • CB 74559 BEIGE 05/09 MRP349/- | MRP 349 | InRate 193 (41.93% landed disc) | OutRate 193 (disc 0%, Landed 202.65, 41.93% off MRP) | Markup +0%
+  • CB 74002 BLACK 05/09 MRP359/- | MRP 359 | InRate 198 (42.09% landed disc) | OutRate 198 (disc 0%, Landed 207.9, 42.09% off MRP) | Markup +0%
+  • CB 21576 BLACK 05/09 MRP329/- | MRP 329 | InRate 182 (41.91% landed disc) | OutRate 182 (disc 0%, Landed 191.1, 41.91% off MRP) | Markup +0%
+  • CB 21521 BLACK 05/09 MRP318/- | MRP 318 | InRate 176 (41.89% landed disc) | OutRate 176 (disc 0%, Landed 184.8, 41.89% off MRP) | Markup +0%
+Non-Ajanta Sale SKIL-087 (20261118, Ref: 2026-27/2420, Party: M/S.SHREE FOOTWEAR, Supplier: Cubix Footcare):
+  • CB 60601 GREY 01/04 MRP279/- | MRP 279 | InRate 154 (42.04% landed disc) | OutRate 154 (disc 0%, Landed 161.7, 42.04% off MRP) | Markup +0%
+  • CB 21577 WINE 05/09 MRP319/- | MRP 319 | InRate 176 (42.07% landed disc) | OutRate 176 (disc 0%, Landed 184.8, 42.07% off MRP) | Markup +0%
+  • CB 74002 BROWN 05/09 MRP359/- | MRP 359 | InRate 198 (42.09% landed disc) | OutRate 198 (disc 0%, Landed 207.9, 42.09% off MRP) | Markup +0%
+  • CB 60627 GREEN 05/09 MRP329/- | MRP 329 | InRate 182 (41.91% landed disc) | OutRate 182 (disc 0%, Landed 191.1, 41.91% off MRP) | Markup +0%
+  • CB 60630 COPPER 05/09 MRP309/- | MRP 309 | InRate 171 (41.89% landed disc) | OutRate 171 (disc 0%, Landed 179.55, 41.89% off MRP) | Markup +0%
+  • CB 21593 BROWN 05/09 MRP329/- | MRP 329 | InRate 182 (41.91% landed disc) | OutRate 182 (disc 0%, Landed 191.1, 41.91% off MRP) | Markup +0%
+Non-Ajanta Sale SKIL-091 (20261119, Ref: 2026-27/2459, Party: FAMOUS FOOT WEAR, Supplier: Cubix Footcare):
+  • CB 21535 LAV 05/09 MRP339/- | MRP 339 | InRate 142 (56.02% landed disc) | OutRate 197 (disc 0%, Landed 206.85, 38.98% off MRP) | Markup +38.73%
+  • CB 21535 PINK 05/09 MRP339/- | MRP 339 | InRate 142 (56.02% landed disc) | OutRate 197 (disc 0%, Landed 206.85, 38.98% off MRP) | Markup +38.73%
+  • CB 29507 GREEN 04/09 MRP389/- | MRP 389 | InRate 163 (56% landed disc) | OutRate 226 (disc 0%, Landed 237.3, 39% off MRP) | Markup +38.65%
+  • CB 29507 BLACK 04/09 MRP389/- | MRP 389 | InRate 163 (56% landed disc) | OutRate 226 (disc 0%, Landed 237.3, 39% off MRP) | Markup +38.65%
+  • CB 24521 BISCUIT 04/08 MRP429/- | MRP 429 | InRate 180 (55.94% landed disc) | OutRate 249 (disc 0%, Landed 261.45, 39.06% off MRP) | Markup +38.33%
+  • CB 24523 GREEN 05/09 MRP459/- | MRP 459 | InRate 193 (55.85% landed disc) | OutRate 266 (disc 0%, Landed 279.3, 39.15% off MRP) | Markup +37.82%
+  • CB 69001 BROWN 05/09 MRP399/- | MRP 399 | InRate 168 (55.79% landed disc) | OutRate 231 (disc 0%, Landed 242.55, 39.21% off MRP) | Markup +37.5%
+  • CB 69001 BEIGE 05/09 MRP399/- | MRP 399 | InRate 168 (55.79% landed disc) | OutRate 231 (disc 0%, Landed 242.55, 39.21% off MRP) | Markup +37.5%
+  • CB 74008 PINK 05/09 MRP379/- | MRP 379 | InRate 159 (55.95% landed disc) | OutRate 220 (disc 0%, Landed 231, 39.05% off MRP) | Markup +38.36%
+  • CB 74008 BLACK 05/09 MRP379/- | MRP 379 | InRate 159 (55.95% landed disc) | OutRate 220 (disc 0%, Landed 231, 39.05% off MRP) | Markup +38.36%
+  • CB 21586 SILVER 05/09 MRP339/- | MRP 339 | InRate 142 (56.02% landed disc) | OutRate 197 (disc 0%, Landed 206.85, 38.98% off MRP) | Markup +38.73%
+  • CB 21586 GOLD 05/09 MRP339/- | MRP 339 | InRate 142 (56.02% landed disc) | OutRate 197 (disc 0%, Landed 206.85, 38.98% off MRP) | Markup +38.73%
+  • CB 21590 GOLD 05/09 MRP329/- | MRP 329 | InRate 138 (55.96% landed disc) | OutRate 191 (disc 0%, Landed 200.55, 39.04% off MRP) | Markup +38.41%
+  • CB 29507 MAROON 04/09 MRP389/- | MRP 389 | InRate 163 (56% landed disc) | OutRate 226 (disc 0%, Landed 237.3, 39% off MRP) | Markup +38.65%
+  • CB 21577 WINE 05/09 MRP319/- | MRP 319 | InRate 134 (55.89% landed disc) | OutRate 185 (disc 0%, Landed 194.25, 39.11% off MRP) | Markup +38.06%
+
+========================================================================
+5. CREDIT NOTES (5% CD ON TAXABLE) & DEBIT NOTES AUDIT
+========================================================================
+CN #1 (20260919) | K G N FOOTWARE | ₹5421 | Ledgers: K G N FOOTWARE:5421, Cash Discount:-5420.66, Round Off -(+/-):-0.34 | Nar: Being Credit Note issued to K G N FOOTWARE towards 5% Cash Discount on total value of August sales invoices (SKIL-004 to SKIL-006).
+CN #2 (20260922) | M/S.SHREE FOOTWEAR | ₹26539 | Ledgers: M/S.SHREE FOOTWEAR:26539, Cash Discount:-26538.97, Round Off -(+/-):-0.03 | Nar: Being Credit Note issued to M/S.SHREE FOOTWEAR towards 5% Cash Discount on total value of August sales invoices (SKIL-011 to SKIL-020).
+CN #3 (20260930) | DELIGHT FOOT WEAR | ₹7436 | Ledgers: DELIGHT FOOT WEAR:7436, Cash Discount:-7436.3, Round Off -(+/-):0.3 | Nar: Being Commercial Credit Note issued to DELIGHT FOOT WEAR towards 5% Cash Discount on taxable value of August sales invoice #SKIL-002 dt 12.08.2026 as per settlement agreement.
+CN #4 (20260930) | M/s Sri Brundabana Enterprises, Rayagada | ₹20480 | Ledgers: M/s Sri Brundabana Enterprises, Rayagada:20480, Cash Discount:-20480 | Nar: Being Credit Note issued to M/s Sri Brundabana Enterprises towards 5% Cash Discount on taxable value of August invoices (SKIL-001, SKIL-003, SKIL-007 to 010, SKIL-021, SKIL-022).
+CN #5 (20261001) | M/s Sri Brundabana Enterprises, Rayagada | ₹4984 | Ledgers: M/s Sri Brundabana Enterprises, Rayagada:4984, Cash Discount:-4984.09, Round Off -(+/-):0.09 | Nar: Being 5% Cash Discount allowed on taxable value of September sales invoices (SKIL-038, SKIL-039, SKIL-044 to 046) dt. 27-09-2026 to 29-09-2026 amounting to Rs. 99,682.08.
+CN #6 (20261001) | M/S.SHREE FOOTWEAR | ₹6498 | Ledgers: M/S.SHREE FOOTWEAR:6498, Cash Discount:-6498.04, Round Off -(+/-):0.04 | Nar: Being 5% Cash Discount allowed on taxable value of September sales invoices (SKIL-031 to 034, SKIL-036, SKIL-037, SKIL-049, SKIL-051, SKIL-053) dt. 16-09-2026 to 30-09-2026 amounting to Rs. 1,29,961.23.
+CN #7 (20261023) | MAHAVIR SHOE HOUSE | ₹19475 | Ledgers: MAHAVIR SHOE HOUSE:19475, Cash Discount:-19475 | Nar: Being Credit Note issued to MAHAVIR SHOE HOUSE towards 5% Cash Discount on total value of sales invoices (SKIL-035 dt. 19-09-2026 & SKIL-054 dt. 08-10-2026) amounting to Rs. 4,08,993.00.
+CN #8 (20261031) | DELIGHT FOOT WEAR | ₹59971 | Ledgers: DELIGHT FOOT WEAR:59971, GST Sales:-57115.5, Output CGST:-1427.9, Output SGST:-1427.9, Round Off -(+/-):0.3 | Nar: DELIGHT CANCELLED 13 CTNs
+CN #9 (20261113) | JYOTHI FOOT WEAR | ₹3726 | Ledgers: JYOTHI FOOT WEAR:3726, Cash Discount:-3726 | Nar: Being 5% Cash Discount allowed on taxable value of sales invoice #SKIL-041 dt. 28-09-2026 amounting to Rs. 74,523.00.
+CN #10 (20261117) | M/S.SHREE FOOTWEAR | ₹6434 | Ledgers: M/S.SHREE FOOTWEAR:6434, Cash Discount:-6434 | Nar: Being 5% Cash Discount allowed on taxable value of October sales invoices (SKIL-057, SKIL-070, SKIL-073, SKIL-074, SKIL-075, SKIL-076) dt. 31-10-2026 amounting to Rs. 1,28,672.07.
+CN #11 (20261117) | M/s Sri Brundabana Enterprises, Rayagada | ₹4974 | Ledgers: M/s Sri Brundabana Enterprises, Rayagada:4974, Cash Discount:-4974 | Nar: Being 5% Cash Discount allowed on taxable value of October sales invoices (SKIL-059 to SKIL-061) dt. 26-10-2026 amounting to Rs. 99,478.78.
+CN #12 (20261117) | M/S SRI BRUNDABAN ENTERPRISES, MALKANGIRI | ₹4781 | Ledgers: M/S SRI BRUNDABAN ENTERPRISES, MALKANGIRI:4781, Cash Discount:-4781 | Nar: Being 5% Cash Discount allowed on taxable value of September sales invoices (SKIL-048, SKIL-050, SKIL-052) dt. 30-09-2026 amounting to Rs. 95,621.23.
+
+Debit Notes:
+DN #1 (20260916) | Ref:  | Ajanta Shoes India Pvt. Ltd. | ₹25727 | Ledgers: Ajanta Shoes India Pvt. Ltd.:-25727, Incentive Received:24501.9, Input IGST:1225.1 | Nar: Being discount received from Ajanta Shoes towards Non-Bengal Scratch Coupon Scheme for August 2026 as per credit note #160005179 dt 16.09.2026.
+DN #2 (20260916) | Ref:  | Ajanta Shoes India Pvt. Ltd. | ₹37552.12 | Ledgers: Ajanta Shoes India Pvt. Ltd.:-37552.12, Cash Discount Received:35763.92, Input IGST:1788.2 | Nar: Being 3% Cash Discount received from Ajanta Shoes on August 2026 purchases as per credit note #160005126 dt 16.09.2026.
+DN #3 (20260916) | Ref:  | Ajanta Shoes India Pvt. Ltd. | ₹45896 | Ledgers: Ajanta Shoes India Pvt. Ltd.:-45896, Incentive Received:43710.48, Input IGST:2185.52 | Nar: Being 3.78% Retail Scheme discount received from Ajanta Shoes on August 2026 purchases as per credit note #160005123 dt 16.09.2026.
+DN #4 (20260916) | Ref:  | Ajanta Shoes India Pvt. Ltd. | ₹2773.95 | Ledgers: Ajanta Shoes India Pvt. Ltd.:-2773.95, Rate Difference Received:2641.86, Input IGST:132.09 | Nar: Being rate difference rebate received from Ajanta Shoes on article UL 979E/CH+M (invoices 1900405893 & 1900402693) as per credit note #160005127 dt 16.09.2026.
+DN #5 (20260930) | Ref:  | Ajanta Shoes India Pvt. Ltd. | ₹39584 | Ledgers: Ajanta Shoes India Pvt. Ltd.:-39584, Incentive Received:37699.05, Input IGST:1884.95 | Nar: Being 3.78% Retail Scheme discount received from Ajanta Shoes on September 2026 purchases as per credit note #160005610 dt 30.09.2026.
+DN #6 (20260930) | Ref:  | Ajanta Shoes India Pvt. Ltd. | ₹26180 | Ledgers: Ajanta Shoes India Pvt. Ltd.:-26180, Incentive Received:24933.33, Input IGST:1246.67 | Nar: Being scheme discount received from Ajanta Shoes for September 2026 as per credit note #160005580 dt 30.09.2026.
+DN #7 (20260930) | Ref:  | Ajanta Shoes India Pvt. Ltd. | ₹20943 | Ledgers: Ajanta Shoes India Pvt. Ltd.:-20943, Cash Discount Received:19945.71, Input IGST:997.29 | Nar: Being Cash Discount received from Ajanta Shoes on September 2026 purchases as per credit note #160005562 dt 30.09.2026.
+DN #8 (20261012) | Ref:  | Ajanta Shoes India Pvt. Ltd. | ₹20129 | Ledgers: Ajanta Shoes India Pvt. Ltd.:-20129, Incentive Received:19170.48, Input IGST:958.52 | Nar: Being slab discount received from Ajanta Shoes for September 2026 (Non-Bengal HW+FTW Slab Scheme) as per Ajanta Credit Note #160006436 dt 12.10.2026.
+DN #9 (20261016) | Ref:  | Ajanta Shoes India Pvt. Ltd. | ₹31415.66 | Ledgers: Ajanta Shoes India Pvt. Ltd.:-31415.66, Cash Discount Received:29919.68, Input IGST:1495.98 | Nar: Being 3% Cash Discount received from Ajanta Shoes on September 2026 purchases as per Ajanta Credit Note #160007004 dt 16.10.2026.
+DN #10 (20261102) | Ref:  | Ajanta Shoes India Pvt. Ltd. | ₹235 | Ledgers: Ajanta Shoes India Pvt. Ltd.:-235, Rate Difference Received:223.81, Input IGST:11.19 | Nar: Being rate difference rebate received from Ajanta Shoes on September 2026 purchases (invoices 1900412399 to 1900416912) as per Ajanta Credit Note #160007394 dt 02.11.2026.
+DN #11 (20261102) | Ref:  | Ajanta Shoes India Pvt. Ltd. | ₹1869 | Ledgers: Ajanta Shoes India Pvt. Ltd.:-1869, Rate Difference Received:1780, Input IGST:89 | Nar: Being rate difference rebate received from Ajanta Shoes on October 2026 purchases (invoices 1900422215 to 1900424231) as per Ajanta Credit Note #160007395 dt 02.11.2026.
+DN #12 (20261118) | Ref:  | Ajanta Shoes India Pvt. Ltd. | ₹59134 | Ledgers: Ajanta Shoes India Pvt. Ltd.:-59134, Incentive Received:56318.1, Input IGST:2815.9 | Nar: Being 3.78% Retail Scheme discount received from Ajanta Shoes on October 2026 purchases (HW+FTW Retail Scheme) as per Ajanta Credit Note #160007483 dt 13.11.2026.
+
+========================================================================
+6. RECENT PHYSICAL PDFs (#70-#106) vs TALLY PURCHASE VOUCHERS
+========================================================================
+✅ OK: 070 - 1900423667 - SF SKLM - 31-10-26.pdf <-> Pur #70 (20261031, ₹36562, 408 prs, 8 ctn)
+✅ OK: 071 - 1900423838 - Delight VZM - 31-10-26.pdf <-> Pur #71 (20261031, ₹59983, 672 prs, 13 ctn)
+✅ OK: 072 - 1900424102 - Sharvani SKLM - 31-10-26.pdf <-> Pur #72 (20261031, ₹145323, 1596 prs, 33 ctn)
+✅ OK: 073 - 1900424231 - SF SKLM - 31-10-26.pdf <-> Pur #73 (20261031, ₹13236, 132 prs, 3 ctn)
+✅ OK: 074 - 1900424235 - SF SKLM - 31-10-26.pdf <-> Pur #74 (20261031, ₹38727, 198 prs, 6 ctn)
+✅ OK: 075 - 1900424392 - SF SKLM - 31-10-26.pdf <-> Pur #75 (20261031, ₹18584, 96 prs, 4 ctn)
+✅ OK: 076 - 1900424427 - SF SKLM - 31-10-26.pdf <-> Pur #76 (20261031, ₹22034, 126 prs, 5 ctn)
+✅ OK: 077 - 2026-27-2383 - SF SKLM - 09-11-26.pdf <-> Pur #77 (20261109, ₹105720, 544 prs, 15 ctn)
+✅ OK: 078 - 1900426119 - Jyothi Anakapalli - 12-11-26.pdf <-> Pur #78 (20261112, ₹118027, 1356 prs, 24 ctn)
+✅ OK: 079 - 1900426120 - SF SKLM - 12-11-26.pdf <-> Pur #79 (20261112, ₹54086, 600 prs, 12 ctn)
+✅ OK: 080 - 1900426153 - Sri Laxmi Narasimha Nellore - 12-11-26.pdf <-> Pur #80 (20261112, ₹41990, 468 prs, 9 ctn)
+✅ OK: 081 - 1900426275 - Sri Laxmi Narasimha Nellore - 13-11-26.pdf <-> Pur #81 (20261113, ₹9226, 60 prs, 2 ctn)
+✅ OK: 082 - 1900426475 - Sharvani VZAG - 13-11-26.pdf <-> Pur #82 (20261113, ₹34456, 396 prs, 7 ctn)
+✅ OK: 083 - 1900427149 - Sharvani VZAG - 16-11-26.pdf <-> Pur #83 (20261116, ₹82223, 960 prs, 16 ctn)
+✅ OK: 084 - 1900427151 - Sri Laxmi Narasimha Nellore - 16-11-26.pdf <-> Pur #84 (20261116, ₹54086, 600 prs, 12 ctn)
+✅ OK: 085 - 1900427150 - Jyothi Anakapalli - 16-11-26.pdf <-> Pur #85 (20261116, ₹50463, 564 prs, 11 ctn)
+✅ OK: 087 - 1900428077 - KGN PVM - 19-11-26.pdf <-> Pur #87 (20261119, ₹20122, 240 prs, 4 ctn)
+✅ OK: 088 - 1900428078 - SF SKLM - 19-11-26.pdf <-> Pur #88 (20261119, ₹30183, 360 prs, 6 ctn)
+✅ OK: 089 - 1900428079 - SBE RGDA - 19-11-26.pdf <-> Pur #89 (20261119, ₹99236, 876 prs, 21 ctn)
+✅ OK: 090 - 2026-27-2459 - Famous VZM - 19-11-26.pdf <-> Pur #90 (20261119, ₹77156, 474 prs, 15 ctn)
+✅ OK: 091 - 1900428134 - SBE RGDA - 19-11-26.pdf <-> Pur #91 (20261119, ₹33095, 150 prs, 5 ctn)
+✅ OK: 092 - 1900428206 - Delight VZM - 19-11-26.pdf <-> Pur #92 (20261119, ₹17974, 186 prs, 4 ctn)
+✅ OK: 093 - 1900428135 - Delight VZM - 19-11-26.pdf <-> Pur #93 (20261119, ₹2138, 12 prs, 1 ctn)
+✅ OK: 094 - 1900428080 - Delight VZM - 19-11-26.pdf <-> Pur #94 (20261119, ₹72573, 732 prs, 15 ctn)
+✅ OK: 095 - 1900428205 - SBE RGDA - 19-11-26.pdf <-> Pur #95 (20261119, ₹188127, 810 prs, 26 ctn)
+✅ OK: 096 - 1900428997 - SVF Sompeta - 23-11-26.pdf <-> Pur #96 (20261123, ₹9542, 96 prs, 2 ctn)
+✅ OK: 097 - 1900429137 - SVF Sompeta - 23-11-26.pdf <-> Pur #97 (20261123, ₹50601, 390 prs, 10 ctn)
+✅ OK: 098 - 1900429136 - SF SKLM - 23-11-26.pdf <-> Pur #98 (20261123, ₹97016, 666 prs, 19 ctn)
+✅ OK: 099 - 1900429263 - SVF Sompeta - 23-11-26.pdf <-> Pur #99 (20261123, ₹32182, 360 prs, 7 ctn)
+✅ OK: 100 - 1900429266 - Jyothi Anakapalli - 23-11-26.pdf <-> Pur #100 (20261123, ₹120891, 1380 prs, 25 ctn)
+⚠️ PDF vs TALLY DISCREPANCY: 101 - 1900429264 - Delight VZM - 23-11-26.pdf <-> Pur #101 (20261123):
+   - Cartons PDF=13 vs Tally=14
+✅ OK: Invoice for -SKIL LIFESTYLE (93).PDF <-> Pur #106 (20261126, ₹72367, 804 prs, 16 ctn)
+✅ OK: Invoice for -SKIL LIFESTYLE (94).PDF <-> Pur #104 (20261126, ₹46082, 516 prs, 10 ctn)
+✅ OK: Invoice for -SKIL LIFESTYLE (95).PDF <-> Pur #105 (20261126, ₹20256, 240 prs, 5 ctn)

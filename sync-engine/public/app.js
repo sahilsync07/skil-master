@@ -1614,8 +1614,13 @@ window.generateAndShareStatementPdf = async function(mode = 'share') {
 function formatShortDayMonth(isoOrCompact) {
   const s = String(isoOrCompact || '').replace(/-/g, '');
   if (s.length !== 8) return isoOrCompact || '—';
-  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  return `${parseInt(s.slice(6, 8), 10)}-${months[parseInt(s.slice(4, 6), 10) - 1] || s.slice(4, 6)}`;
+  return `${s.slice(6, 8)}/${s.slice(4, 6)}`;
+}
+
+function formatCompactVoucherRef(vchNo) {
+  const s = String(vchNo || '').trim();
+  if (!s) return '—';
+  return '#' + s.replace(/^SKIL-?/i, '');
 }
 
 function formatSlashDate(isoStr) {
@@ -1683,13 +1688,19 @@ function compute45DayPartyStatement(groupParent = state.stmt45Group || 'Sundry D
       }
 
       const signedImpact = groupParent === 'Sundry Debtors' ? deltaDr : -deltaDr;
-      const otherLedger = (v.ledgerEntries || []).find(le => le.ledgerName && le.ledgerName.toLowerCase() !== pLower)?.ledgerName || '';
+      const allOtherLedgers = (v.ledgerEntries || [])
+        .filter(le => le.ledgerName && le.ledgerName.toLowerCase() !== pLower)
+        .map(le => le.ledgerName);
+      const hasUnionBank = allOtherLedgers.some(n => /union bank/i.test(n));
+      const hasCash = allOtherLedgers.some(n => /^cash$/i.test(n.trim()) || /\bcash\b/i.test(n));
       const nar = v.narration || '';
       let modeHint = '';
       if (/upi/i.test(nar)) modeHint = 'UPI';
-      else if (/rtgs|neft|imps/i.test(nar)) modeHint = 'NEFT/RTGS';
-      else if (/cash/i.test(otherLedger)) modeHint = 'Cash';
-      else if (/union bank/i.test(otherLedger)) modeHint = 'Bank';
+      else if (/rtgs/i.test(nar)) modeHint = 'RTGS';
+      else if (/neft|imps/i.test(nar)) modeHint = 'NEFT';
+      else if (/cash discount|cd/i.test(nar) && (v.voucherType || '').includes('Note')) modeHint = '5% CD';
+      else if (hasCash) modeHint = 'Cash';
+      else if (hasUnionBank) modeHint = 'Bank';
 
       const ctnMatch = nar.match(/(\d+)\s*(?:CTN|BOX|CS|CARTON)/i);
       const cartons = ctnMatch ? parseInt(ctnMatch[1], 10) : null;
@@ -1751,27 +1762,33 @@ function compute45DayPartyStatement(groupParent = state.stmt45Group || 'Sundry D
 }
 
 function formatStmtOpeningHtml(r, isPrint = false) {
-  if (r.openingBalance === 0 && (!r.openingBills || r.openingBills.length === 0)) return `<div class="stmt45-dash">₹0</div>`;
+  if (r.openingBalance === 0 && (!r.openingBills || r.openingBills.length === 0)) return `<div class="stmt45-dash">—</div>`;
   if (r.openingBalance < 0) {
-    return `<div class="stmt45-stack"><div class="stmt45-line"><span class="stmt45-line-left"><span class="stmt45-tag tag-cn">ADV</span> Pre-window credit</span><span class="stmt45-amt" style="color:#059669;">-${formatINR(Math.abs(r.openingBalance))}</span></div></div>`;
+    return `<div class="stmt45-stack"><div class="stmt45-line"><span class="stmt45-line-left"><span class="stmt45-tag tag-cn">ADV</span><span>Pre-45d Cr</span></span><span class="stmt45-amt" style="color:#059669;">-${formatINR(Math.abs(r.openingBalance))}</span></div></div>`;
   }
   const billLines = (r.openingBills || []).map(b => `
     <div class="stmt45-line">
-      <span class="stmt45-line-left"><span style="color:#64748B;">${formatShortDayMonth(b.date)}</span> <strong>${isPrint ? b.voucherNumber : '#' + b.voucherNumber}</strong></span>
+      <span class="stmt45-line-left"><span class="stmt45-dt">${formatShortDayMonth(b.date)}</span><strong class="stmt45-ref">${formatCompactVoucherRef(b.voucherNumber)}</strong></span>
       <span class="stmt45-amt">${formatINR(b.remainingAmount)}</span>
     </div>
   `).join('');
-  return `<div class="stmt45-stack">${billLines}<div class="stmt45-total-line"><span>Opening (${r.openingBills.length})</span><span class="stmt45-amt">${formatINR(r.openingBalance)}</span></div></div>`;
+  return `<div class="stmt45-stack">${billLines}<div class="stmt45-total-line"><span>Open (${r.openingBills.length})</span><span class="stmt45-amt">${formatINR(r.openingBalance)}</span></div></div>`;
 }
 
 function formatStmtBills45dHtml(r, isPrint = false) {
   if (!r.bills45d || r.bills45d.length === 0) return `<div class="stmt45-dash">—</div>`;
-  const lines = r.bills45d.map(b => `
+  const lines = r.bills45d.map(b => {
+    const isPay = b.voucherType === 'Payment';
+    const refHtml = isPay
+      ? `<strong class="stmt45-ref">P-${b.voucherNumber}</strong><span class="stmt45-tag tag-pay">Pay</span>`
+      : `<strong class="stmt45-ref">${formatCompactVoucherRef(b.voucherNumber)}</strong>`;
+    return `
     <div class="stmt45-line">
-      <span class="stmt45-line-left">${formatShortDayMonth(b.date)} <strong>${isPrint ? b.voucherNumber : '#' + b.voucherNumber}</strong></span>
+      <span class="stmt45-line-left"><span class="stmt45-dt">${formatShortDayMonth(b.date)}</span>${refHtml}</span>
       <span class="stmt45-amt">${formatINR(b.amount)}</span>
     </div>
-  `).join('');
+  `;
+  }).join('');
   return `<div class="stmt45-stack">${lines}${r.bills45d.length > 1 || isPrint ? `<div class="stmt45-total-line"><span>Total (${r.bills45d.length})</span><span class="stmt45-amt">${formatINR(r.billsTotal45d)}</span></div>` : ''}</div>`;
 }
 
@@ -1779,16 +1796,23 @@ function formatStmtPayments45dHtml(r, isPrint = false) {
   if (!r.payments45d || r.payments45d.length === 0) return `<div class="stmt45-dash">—</div>`;
   const lines = r.payments45d.map(c => {
     const isCn = c.voucherType === 'Credit Note';
-    const tag = isCn ? `<span class="stmt45-tag tag-cn">CN</span>` : (c.modeHint ? `<span class="stmt45-tag tag-mode">${c.modeHint}</span>` : '');
-    const refLabel = isCn ? `CN-${c.voucherNumber}` : (c.voucherNumber ? `Rct-${c.voucherNumber}` : c.voucherType);
+    const isDn = c.voucherType === 'Debit Note';
+    const isPay = c.voucherType === 'Payment';
+    const modeLabel = c.modeHint === 'NEFT/RTGS' ? 'NEFT' : c.modeHint;
+    const tag = isCn
+      ? `<span class="stmt45-tag tag-cn">CN</span>`
+      : (isDn ? `<span class="stmt45-tag tag-cn">DN</span>` : (modeLabel ? `<span class="stmt45-tag tag-mode">${modeLabel}</span>` : ''));
+    const refLabel = (isCn || isDn)
+      ? `#${c.voucherNumber}`
+      : (c.voucherNumber ? `${isPay ? 'P' : 'R'}-${c.voucherNumber}` : c.voucherType);
     return `
       <div class="stmt45-line">
-        <span class="stmt45-line-left">${tag}<span>${formatShortDayMonth(c.date)} <strong>${refLabel}</strong></span></span>
+        <span class="stmt45-line-left"><span class="stmt45-dt">${formatShortDayMonth(c.date)}</span><strong class="stmt45-ref">${refLabel}</strong>${tag}</span>
         <span class="stmt45-amt" style="color:#059669;">${formatINR(c.amount)}</span>
       </div>
     `;
   }).join('');
-  return `<div class="stmt45-stack">${lines}${r.payments45d.length > 1 || isPrint ? `<div class="stmt45-total-line"><span>Total Cr (${r.payments45d.length})</span><span class="stmt45-amt" style="color:#059669;">${formatINR(r.paymentsTotal45d)}</span></div>` : ''}</div>`;
+  return `<div class="stmt45-stack">${lines}${r.payments45d.length > 1 || isPrint ? `<div class="stmt45-total-line"><span>Cr (${r.payments45d.length})</span><span class="stmt45-amt" style="color:#059669;">${formatINR(r.paymentsTotal45d)}</span></div>` : ''}</div>`;
 }
 
 window.setStmt45Group = function(group) {
@@ -1898,6 +1922,41 @@ window.render45DayStatementView = function() {
   }).join('');
 };
 
+function getStmt45PrintStyles() {
+  return `
+    @page { size: A4 portrait; margin: 7mm 7mm 8mm 7mm; }
+    .print-stmt-sheet { font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif; color: #0F172A; width: 100%; }
+    .print-stmt-header { text-align: center; margin-bottom: 5px; }
+    .print-stmt-title { font-size: 14pt; font-weight: 800; color: #0F172A; letter-spacing: -0.2px; }
+    .print-stmt-sub { font-size: 8.5pt; color: #475569; margin-top: 1px; }
+    .print-stmt-meta { display: flex; justify-content: space-between; align-items: center; font-size: 9pt; font-weight: 700; color: #1E293B; margin: 5px 0 6px; border-bottom: 1.5px solid #1E293B; padding-bottom: 4px; }
+    .print-stmt-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 8pt; font-variant-numeric: tabular-nums; }
+    .print-stmt-table thead { display: table-header-group; }
+    .print-stmt-table tr { break-inside: avoid; page-break-inside: avoid; }
+    .print-stmt-table th { background: #1E293B !important; color: #FFFFFF !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 5.5px 6px; border: 1px solid #334155; font-size: 7.8pt; font-weight: 700; text-transform: uppercase; text-align: left; letter-spacing: 0.2px; }
+    .print-stmt-table td { padding: 5px 6px; border: 1px solid #CBD5E1; vertical-align: top; word-wrap: break-word; }
+    .print-stmt-table tbody tr:nth-child(even) td { background: #F8FAFC !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .print-stmt-party { font-weight: 800; font-size: 8.5pt; line-height: 1.2; color: #0F172A; }
+    .print-stmt-city { font-size: 7.6pt; color: #475569; font-weight: 600; margin-top: 1.5px; }
+    .print-stmt-close { text-align: right; font-weight: 800; font-size: 8.8pt; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .print-stmt-table .stmt45-stack { display: flex; flex-direction: column; gap: 1.5px; }
+    .print-stmt-table .stmt45-line { display: flex; align-items: center; justify-content: space-between; gap: 4px; font-size: 8pt; line-height: 1.28; padding-bottom: 1px; border-bottom: 0.5px solid #F1F5F9; }
+    .print-stmt-table .stmt45-line:last-of-type { border-bottom: none; padding-bottom: 0; }
+    .print-stmt-table .stmt45-line-left { display: inline-flex; align-items: center; gap: 3px; flex-wrap: nowrap; white-space: nowrap; min-width: 0; overflow: hidden; }
+    .print-stmt-table .stmt45-dt { font-size: 7.6pt; color: #64748B; min-width: 24px; display: inline-block; }
+    .print-stmt-table .stmt45-ref { font-size: 8pt; font-weight: 700; color: #0F172A; }
+    .print-stmt-table .stmt45-amt { font-family: inherit; font-weight: 600; font-size: 8.1pt; color: #0F172A; white-space: nowrap; flex-shrink: 0; font-variant-numeric: tabular-nums; }
+    .print-stmt-table .stmt45-tag { font-size: 6.5pt; font-weight: 800; padding: 0.5px 3px; border-radius: 3px; line-height: 1.15; letter-spacing: 0.1px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .print-stmt-table .tag-cn { background: #DCFCE7 !important; color: #166534 !important; }
+    .print-stmt-table .tag-pay { background: #FEE2E2 !important; color: #991B1B !important; }
+    .print-stmt-table .tag-mode { background: #EFF6FF !important; color: #1E40AF !important; }
+    .print-stmt-table .stmt45-total-line { margin-top: 2.5px; padding-top: 2.5px; border-top: 1px solid #64748B; display: flex; justify-content: space-between; gap: 4px; font-size: 8pt; font-weight: 800; color: #0F172A; white-space: nowrap; }
+    .print-stmt-table .stmt45-dash { text-align: center; color: #94A3B8; font-weight: 600; padding-top: 2px; font-size: 8pt; }
+    .print-stmt-table tfoot { display: table-row-group; }
+    .print-stmt-tfoot td { background: #E2E8F0 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 6px; border: 1px solid #334155; font-weight: 800; font-size: 8.6pt; font-variant-numeric: tabular-nums; }
+  `;
+}
+
 function buildPrintable45DaySheetHtml() {
   const { dataset, rows } = getFilteredStmt45Data();
   const totOpen = rows.reduce((s, r) => s + r.openingBalance, 0);
@@ -1909,42 +1968,48 @@ function buildPrintable45DaySheetHtml() {
 
   return `
     <div class="print-stmt-sheet">
-      <div style="text-align:center;margin-bottom:6px;">
-        <div style="font-size:15pt;font-weight:800;color:#0F172A;">SKIL LIFESTYLE LLP, Rayagada.</div>
-        <div style="font-size:8.5pt;color:#475569;margin-top:2px;">Updated: ${nowStr} &bull; 45-Day Detailed Party Statement</div>
+      <div class="print-stmt-header">
+        <div class="print-stmt-title">SKIL LIFESTYLE LLP, Rayagada</div>
+        <div class="print-stmt-sub">Updated: ${nowStr} &bull; 45-Day Detailed Party Statement</div>
       </div>
-      <div style="display:flex;justify-content:space-between;font-size:9pt;font-weight:700;color:#0F172A;margin:6px 0;border-bottom:1.5px solid #1E293B;padding-bottom:4px;">
+      <div class="print-stmt-meta">
         <span>Group: ${groupLabel} (${rows.length} Accounts)</span>
         <span>Period: ${dataset.periodLabel}</span>
       </div>
       <table class="print-stmt-table">
         <thead>
           <tr>
-            <th style="width:18%;">Party Name</th>
-            <th style="width:23.5%;">Old Balance (&gt;45d)</th>
-            <th style="width:23.5%;">Bills (Dr) — 45d</th>
-            <th style="width:23%;">Payments (Cr) — 45d</th>
-            <th style="width:12%;text-align:right;">Closing</th>
+            <th style="width:20%;">Party Name</th>
+            <th style="width:22%;">Old (&gt;45d)</th>
+            <th style="width:21%;">Bills (Dr) &mdash; 45d</th>
+            <th style="width:24%;">Payments / CN (Cr)</th>
+            <th style="width:13%;text-align:right;">Closing</th>
           </tr>
         </thead>
         <tbody>
-          ${rows.map(r => `
-            <tr>
-              <td><div style="font-weight:800;font-size:8.8pt;">${escapeHtml(r.partyName)}</div><div style="font-size:7.5pt;color:#475569;">${escapeHtml(r.city)}</div></td>
-              <td>${formatStmtOpeningHtml(r, true)}</td>
-              <td>${formatStmtBills45dHtml(r, true)}</td>
-              <td>${formatStmtPayments45dHtml(r, true)}</td>
-              <td style="text-align:right;font-family:monospace;font-weight:800;font-size:8.8pt;">${r.closingBalance < 0 ? '-' + formatINR(Math.abs(r.closingBalance)) + ' (Adv)' : formatINR(r.closingBalance)}</td>
-            </tr>
-          `).join('')}
+          ${rows.map(r => {
+            const closeColor = r.closingBalance < 0 ? '#059669' : (r.closingBalance === 0 ? '#16A34A' : '#0F172A');
+            const closeTxt = r.closingBalance < 0
+              ? `-${formatINR(Math.abs(r.closingBalance))}<div style="font-size:7pt;font-weight:700;color:#059669;">Adv Cr</div>`
+              : (r.closingBalance === 0 ? `₹0<div style="font-size:7pt;font-weight:700;color:#16A34A;">Cleared</div>` : formatINR(r.closingBalance));
+            return `
+              <tr>
+                <td><div class="print-stmt-party">${escapeHtml(r.partyName)}</div><div class="print-stmt-city">${escapeHtml(r.city)}</div></td>
+                <td>${formatStmtOpeningHtml(r, true)}</td>
+                <td>${formatStmtBills45dHtml(r, true)}</td>
+                <td>${formatStmtPayments45dHtml(r, true)}</td>
+                <td class="print-stmt-close" style="color:${closeColor};">${closeTxt}</td>
+              </tr>
+            `;
+          }).join('')}
         </tbody>
         <tfoot>
-          <tr style="background:#E2E8F0;font-weight:800;">
-            <td style="padding:7px;border:1px solid #334155;">TOTAL (${rows.length})</td>
-            <td style="padding:7px;border:1px solid #334155;text-align:right;font-family:monospace;">${formatINR(totOpen)}</td>
-            <td style="padding:7px;border:1px solid #334155;text-align:right;font-family:monospace;">${formatINR(totBills)}</td>
-            <td style="padding:7px;border:1px solid #334155;text-align:right;font-family:monospace;">${formatINR(totPay)}</td>
-            <td style="padding:7px;border:1px solid #334155;text-align:right;font-family:monospace;">${formatINR(totClose)}</td>
+          <tr class="print-stmt-tfoot">
+            <td>TOTAL (${rows.length})</td>
+            <td style="text-align:right;">${formatINR(totOpen)}</td>
+            <td style="text-align:right;">${formatINR(totBills)}</td>
+            <td style="text-align:right;color:#065F46;">${formatINR(totPay)}</td>
+            <td style="text-align:right;">${formatINR(totClose)}</td>
           </tr>
         </tfoot>
       </table>
@@ -1966,7 +2031,7 @@ window.openAndPrint45DaySheet = function() {
 
 window.download45DayStatementHtml = function() {
   const inner = buildPrintable45DaySheetHtml();
-  const fullHtml = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SKIL 45-Day Statement</title><style>@page{size:A4 portrait;margin:9mm}body{font-family:'Segoe UI',Arial,sans-serif;color:#0F172A;margin:16px}.print-stmt-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:8.2pt}.print-stmt-table th{background:#1E293B;color:#fff;padding:6px;border:1px solid #334155;text-align:left}.print-stmt-table td{padding:6px;border:1px solid #94A3B8;vertical-align:top}.stmt45-line{display:flex;justify-content:space-between;gap:6px;font-size:7.8pt}.stmt45-total-line{border-top:1px solid #64748B;margin-top:3px;padding-top:3px;display:flex;justify-content:space-between;font-weight:800}@media print{.toolbar{display:none}body{margin:0}}</style></head><body><div class="toolbar" style="text-align:right;margin-bottom:10px;"><button onclick="window.print()" style="background:#0F172A;color:#fff;border:none;padding:8px 14px;border-radius:6px;font-weight:700;cursor:pointer;">Print / Save PDF</button></div>${inner}</body></html>`;
+  const fullHtml = `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SKIL 45-Day Statement</title><style>body{font-family:'Segoe UI',system-ui,Arial,sans-serif;color:#0F172A;margin:14px auto;max-width:196mm;background:#fff}${getStmt45PrintStyles()}@media print{.toolbar{display:none!important}body{margin:0;max-width:none}}</style></head><body><div class="toolbar" style="text-align:right;margin-bottom:10px;"><button onclick="window.print()" style="background:#0F172A;color:#fff;border:none;padding:8px 14px;border-radius:6px;font-weight:700;cursor:pointer;">Print / Save A4 PDF</button></div>${inner}</body></html>`;
   triggerBlobDownload(fullHtml, 'text/html;charset=utf-8', `SKIL_45Day_Statement_${getLocalIsoDate()}.html`);
 };
 

@@ -90,16 +90,19 @@ function build45DayStatement(ledgersList, vouchersList, groupParent = 'Sundry De
 
       const signedImpact = groupParent === 'Sundry Debtors' ? deltaDr : -deltaDr;
 
-      const otherLedger = (v.ledgerEntries || []).find(
-        le => le.ledgerName && le.ledgerName.toLowerCase() !== pLower
-      )?.ledgerName || '';
+      const allOtherLedgers = (v.ledgerEntries || [])
+        .filter(le => le.ledgerName && le.ledgerName.toLowerCase() !== pLower)
+        .map(le => le.ledgerName);
+      const hasUnionBank = allOtherLedgers.some(n => /union bank/i.test(n));
+      const hasCash = allOtherLedgers.some(n => /^cash$/i.test(n.trim()) || /\bcash\b/i.test(n));
       const nar = v.narration || '';
       let modeHint = '';
       if (/upi/i.test(nar)) modeHint = 'UPI';
-      else if (/rtgs|neft|imps/i.test(nar)) modeHint = 'NEFT/RTGS';
+      else if (/rtgs/i.test(nar)) modeHint = 'RTGS';
+      else if (/neft|imps/i.test(nar)) modeHint = 'NEFT';
       else if (/cash discount|cd/i.test(nar) && (v.voucherType || '').includes('Note')) modeHint = '5% CD';
-      else if (/cash/i.test(otherLedger)) modeHint = 'Cash';
-      else if (/union bank/i.test(otherLedger)) modeHint = 'Bank';
+      else if (hasCash) modeHint = 'Cash';
+      else if (hasUnionBank) modeHint = 'Bank';
 
       const ctnMatch = nar.match(/(\d+)\s*(?:CTN|BOX|CS|CARTON)/i);
       const cartons = ctnMatch ? parseInt(ctnMatch[1], 10) : null;

@@ -2365,7 +2365,7 @@
     "voucherType": "Sales",
     "date": "20261126",
     "partyName": "M/S.SHREE FOOTWEAR",
-    "amount": 32493
+    "amount": 32756
   },
   {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000013f",
@@ -2510,5 +2510,69 @@
     "date": "20261130",
     "partyName": "M/S.SHREE FOOTWEAR",
     "amount": 22118
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000153",
+    "voucherNumber": "26",
+    "voucherType": "Receipt",
+    "date": "20261130",
+    "partyName": "ALAKA SHOES",
+    "amount": 100000
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000154",
+    "voucherNumber": "39",
+    "voucherType": "Payment",
+    "date": "20261130",
+    "partyName": "Ajanta Shoes India Pvt. Ltd.",
+    "amount": 200000
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000155",
+    "voucherNumber": "40",
+    "voucherType": "Payment",
+    "date": "20261130",
+    "partyName": "XPANIA FOOTCARE LLP",
+    "amount": 200000
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000156",
+    "voucherNumber": "41",
+    "voucherType": "Payment",
+    "date": "20261201",
+    "partyName": "Union Bank Current A/c",
+    "amount": 7500
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000157",
+    "voucherNumber": "42",
+    "voucherType": "Payment",
+    "date": "20261201",
+    "partyName": "Union Bank Current A/c",
+    "amount": 15000
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000158",
+    "voucherNumber": "27",
+    "voucherType": "Receipt",
+    "date": "20261202",
+    "partyName": "SRI SHARVANI TRADERS",
+    "amount": 200000
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000159",
+    "voucherNumber": "43",
+    "voucherType": "Payment",
+    "date": "20261203",
+    "partyName": "Union Bank Current A/c",
+    "amount": 30000
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000015a",
+    "voucherNumber": "44",
+    "voucherType": "Payment",
+    "date": "20261203",
+    "partyName": "Union Bank Current A/c",
+    "amount": 324.95
   }
 ]

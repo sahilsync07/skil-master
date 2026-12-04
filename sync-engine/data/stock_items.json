@@ -21878,15 +21878,15 @@
       "@_RESERVEDNAME": ""
     }
   },
-  "AJ PUG 8527/9 06/10 MRP275/-": {
+  "AJ PUG 8527/9 06/10 MRP289/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000365",
-    "name": "AJ PUG 8527/9 06/10 MRP275/-",
+    "name": "AJ PUG 8527/9 06/10 MRP289/-",
     "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
     "baseUnit": "Pairs",
     "additionalUnit": "Box",
     "openingBalance": "",
     "openingValue": 0,
-    "alterId": 1070,
+    "alterId": 1109,
     "raw": {
       "GUID": {
         "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000365",
@@ -21905,7 +21905,7 @@
         "@_TYPE": "String"
       },
       "ALTERID": {
-        "#text": "1070",
+        "#text": "1109",
         "@_TYPE": "Number"
       },
       "OPENINGBALANCE": {
@@ -21917,7 +21917,7 @@
       },
       "LANGUAGENAME.LIST": {
         "NAME.LIST": {
-          "NAME": "AJ PUG 8527/9 06/10 MRP275/-",
+          "NAME": "AJ PUG 8527/9 06/10 MRP289/-",
           "@_TYPE": "String"
         },
         "LANGUAGEID": {
@@ -21925,7 +21925,7 @@
           "@_TYPE": "Number"
         }
       },
-      "@_NAME": "AJ PUG 8527/9 06/10 MRP275/-",
+      "@_NAME": "AJ PUG 8527/9 06/10 MRP289/-",
       "@_RESERVEDNAME": ""
     }
   },

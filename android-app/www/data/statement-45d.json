@@ -3,11 +3,11 @@
     "company": "SKIL LIFESTYLE LLP",
     "location": "Rayagada, Odisha",
     "group": "Sundry Debtors",
-    "periodStartIso": "2026-10-16",
-    "periodEndIso": "2026-11-30",
-    "periodLabel": "16/10/2026 to 30/11/2026",
+    "periodStartIso": "2026-10-20",
+    "periodEndIso": "2026-12-04",
+    "periodLabel": "20/10/2026 to 04/12/2026",
     "durationDays": 45,
-    "generatedAt": "2026-11-30T12:43:18.990Z",
+    "generatedAt": "2026-12-04T04:56:01.980Z",
     "rows": [
       {
         "partyName": "M/S.SHREE FOOTWEAR",
@@ -208,7 +208,7 @@
             "date": "2026-11-26",
             "voucherType": "Sales",
             "voucherNumber": "SKIL-107",
-            "amount": 32493,
+            "amount": 32756,
             "cartons": 6,
             "narration": "SF 6 CTNS"
           },
@@ -245,7 +245,7 @@
             "narration": "SF 4CTNS"
           }
         ],
-        "billsTotal45d": 927659,
+        "billsTotal45d": 927922,
         "payments45d": [
           {
             "date": "2026-11-17",
@@ -262,10 +262,18 @@
             "amount": 200000,
             "modeHint": "Bank",
             "narration": ""
+          },
+          {
+            "date": "2026-11-30",
+            "voucherType": "Receipt",
+            "voucherNumber": "26",
+            "amount": 200000,
+            "modeHint": "Bank",
+            "narration": ""
           }
         ],
-        "paymentsTotal45d": 206434,
-        "closingBalance": 831965
+        "paymentsTotal45d": 406434,
+        "closingBalance": 632228
       },
       {
         "partyName": "SRI SHARVANI TRADERS",
@@ -344,9 +352,18 @@
           }
         ],
         "billsTotal45d": 321921,
-        "payments45d": [],
-        "paymentsTotal45d": 0,
-        "closingBalance": 758038
+        "payments45d": [
+          {
+            "date": "2026-12-02",
+            "voucherType": "Receipt",
+            "voucherNumber": "27",
+            "amount": 200000,
+            "modeHint": "Bank",
+            "narration": ""
+          }
+        ],
+        "paymentsTotal45d": 200000,
+        "closingBalance": 558038
       },
       {
         "partyName": "SRI LAKSHMI GAYATRI CHAPPELS",
@@ -562,10 +579,18 @@
             "amount": 100000,
             "modeHint": "Bank",
             "narration": ""
+          },
+          {
+            "date": "2026-11-30",
+            "voucherType": "Receipt",
+            "voucherNumber": "26",
+            "amount": 100000,
+            "modeHint": "Bank",
+            "narration": ""
           }
         ],
-        "paymentsTotal45d": 200000,
-        "closingBalance": 361751
+        "paymentsTotal45d": 300000,
+        "closingBalance": 261751
       },
       {
         "partyName": "K G N FOOTWARE",
@@ -1165,11 +1190,11 @@
     "company": "SKIL LIFESTYLE LLP",
     "location": "Rayagada, Odisha",
     "group": "Sundry Creditors",
-    "periodStartIso": "2026-10-16",
-    "periodEndIso": "2026-11-30",
-    "periodLabel": "16/10/2026 to 30/11/2026",
+    "periodStartIso": "2026-10-20",
+    "periodEndIso": "2026-12-04",
+    "periodLabel": "20/10/2026 to 04/12/2026",
     "durationDays": 45,
-    "generatedAt": "2026-11-30T12:43:18.991Z",
+    "generatedAt": "2026-12-04T04:56:01.982Z",
     "rows": [
       {
         "partyName": "Ajanta Shoes India Pvt. Ltd.",
@@ -1177,7 +1202,7 @@
         "state": "West Bengal",
         "gstin": "19AAECB6793N1ZV",
         "mobile": "",
-        "openingBalance": -109856.57,
+        "openingBalance": -141272.23,
         "openingBills": [],
         "openingBillsSum": 0,
         "bills45d": [
@@ -1601,14 +1626,6 @@
         "billsTotal45d": 3383227,
         "payments45d": [
           {
-            "date": "2026-10-16",
-            "voucherType": "Debit Note",
-            "voucherNumber": "9",
-            "amount": 31415.66,
-            "modeHint": "5% CD",
-            "narration": "Being 3% Cash Discount received from Ajanta Shoes on September 2026 purchases as per Ajanta Credit Note #160007004 dt 16.10.2026."
-          },
-          {
             "date": "2026-10-31",
             "voucherType": "Payment",
             "voucherNumber": "25",
@@ -1679,10 +1696,18 @@
             "amount": 100000,
             "modeHint": "Bank",
             "narration": ""
+          },
+          {
+            "date": "2026-11-30",
+            "voucherType": "Payment",
+            "voucherNumber": "39",
+            "amount": 200000,
+            "modeHint": "Bank",
+            "narration": ""
           }
         ],
-        "paymentsTotal45d": 776553.04,
-        "closingBalance": 2496817.39
+        "paymentsTotal45d": 945137.38,
+        "closingBalance": 2296817.39
       },
       {
         "partyName": "XPANIA FOOTCARE LLP",
@@ -1752,10 +1777,18 @@
             "amount": 100000,
             "modeHint": "Bank",
             "narration": ""
+          },
+          {
+            "date": "2026-11-30",
+            "voucherType": "Payment",
+            "voucherNumber": "40",
+            "amount": 200000,
+            "modeHint": "Bank",
+            "narration": ""
           }
         ],
-        "paymentsTotal45d": 200000,
-        "closingBalance": 600089
+        "paymentsTotal45d": 400000,
+        "closingBalance": 400089
       },
       {
         "partyName": "Cubix Footcare",

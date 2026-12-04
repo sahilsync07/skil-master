@@ -1,0 +1,109 @@
+=== 1. ALL TALLY RECEIPTS & PAYMENTS (01-10-2026 ONWARDS) ===
+  Payment #16  | 20261001 | M/s Sri Brundabana Enterprises, Rayagada   | ₹   110000 | 
+  Payment #17  | 20261001 | Union Bank Current A/c                     | ₹    30000 | 
+  Payment #18  | 20261003 | Union Bank Current A/c                     | ₹     7500 | 
+  Payment #19  | 20261003 | Union Bank Current A/c                     | ₹    317.9 | 
+  Receipt #12  | 20261007 | M/S. RAJAN TRADERS                         | ₹    25000 | 
+  Payment #20  | 20261007 | Union Bank Current A/c                     | ₹    22100 | 
+  Receipt #13  | 20261008 | M/S.SHREE FOOTWEAR                         | ₹    30000 | 
+  Payment #21  | 20261008 | Union Bank Current A/c                     | ₹    10000 | 
+  Receipt #15  | 20261022 | M/S SUSHILA BOOT HOUSE                     | ₹   100000 | 
+  Payment #22  | 20261022 | XPANIA FOOTCARE LLP                        | ₹   100000 | 
+  Payment #23  | 20261022 | Union Bank Current A/c                     | ₹     9241 | 
+  Receipt #14  | 20261023 | MAHAVIR SHOE HOUSE                         | ₹   389518 | 
+  Payment #24  | 20261026 | M/s Sri Brundabana Enterprises, Rayagada   | ₹   300000 | 
+  Payment #28  | 20261026 | Union Bank Current A/c                     | ₹     1000 | Being markeing expenses paid to Nakkina Ravi Kumar via NEFT.
+  Receipt #16  | 20261028 | ALAKA SHOES                                | ₹   100000 | 
+  Receipt #17  | 20261030 | ALAKA SHOES                                | ₹   100000 | 
+  Payment #25  | 20261031 | Ajanta Shoes India Pvt. Ltd.               | ₹   200000 | 
+  Payment #26  | 20261101 | Union Bank Current A/c                     | ₹     7500 | 
+  Payment #27  | 20261101 | Union Bank Current A/c                     | ₹    14686 | 
+  Payment #29  | 20261102 | Union Bank Current A/c                     | ₹    15000 | 
+  Payment #30  | 20261102 | Union Bank Current A/c                     | ₹    322.9 | 
+  Receipt #18  | 20261103 | K G N FOOTWARE                             | ₹    25000 | 
+  Payment #31  | 20261104 | Union Bank Current A/c                     | ₹    30000 | 
+  Payment #32  | 20261104 | XPANIA FOOTCARE LLP                        | ₹   100000 | 
+  Receipt #19  | 20261110 | M/S. RAJAN TRADERS                         | ₹    25000 | 
+  Receipt #20  | 20261113 | JYOTHI FOOT WEAR                           | ₹    78249 | 
+  Receipt #21  | 20261117 | M/S SUSHILA BOOT HOUSE                     | ₹    50000 | 
+
+=== 2. STOCK ITEM NAMING: MISSING SIZE / SPELLING / FORMAT CHECKS ===
+Stock items missing standard 2-digit size before MRP: 4
+  - AJ FITNESS 101 B.GREEN MRP144/-
+  - AJ FITNESS PLUS 106 L.BRN MRP159/-
+  - AJ PUB 452/9 08/10 KIDS MRP279/-
+  - AJ SSL 5130/83 PEACH MRP699/-
+Stock items with spelling variants/typos: 1
+  - AJ FEMINA NP 85 MEGENTA 05/08 MRP140/-
+
+=== 3. AJANTA MONTHLY PURCHASES vs BACKEND SCHEMES (AUG - NOV 2026) ===
+
+Month 202608: 22 bills | Basic: ₹1192130.34 | GST: ₹59606.53 | Gross: ₹1251736.5
+  • Entitled 3% CD (on Basic): ₹35763.91 (incl 5% GST: ₹37552.11)
+  • Entitled 3.78% Retail (on Basic): ₹45062.53 (incl 5% GST: ₹47315.65)
+  • Target ₹10L Basic Check: ✅ MET (3% Target Bonus = ₹35763.91 basic)
+  • Under-Margin (<37.50%): 9 lines | Basic ₹2235.4 | Incl GST ₹2347.15
+
+Month 202609: 29 bills | Basic: ₹997322.76 | GST: ₹49866.12 | Gross: ₹1047192
+  • Entitled 3% CD (on Basic): ₹29919.68 (incl 5% GST: ₹31415.67)
+  • Entitled 3.78% Retail (on Basic): ₹37698.8 (incl 5% GST: ₹39583.74)
+  • Target ₹10L Basic Check: ❌ NOT MET (short by ₹2677.24)
+  • Under-Margin (<37.50%): 5 lines | Basic ₹224.54 | Incl GST ₹235.77
+
+Month 202610: 19 bills | Basic: ₹1489885.92 | GST: ₹74494.21 | Gross: ₹1564379
+  • Entitled 3% CD (on Basic): ₹44696.58 (incl 5% GST: ₹46931.41)
+  • Entitled 3.78% Retail (on Basic): ₹56317.69 (incl 5% GST: ₹59133.57)
+  • Target ₹10L Basic Check: ✅ MET (3% Target Bonus = ₹44696.58 basic)
+  • Under-Margin (<37.50%): 23 lines | Basic ₹1790.4 | Incl GST ₹1879.89
+
+Month 202611: 27 bills | Basic: ₹1401474.48 | GST: ₹70073.68 | Gross: ₹1471552
+  • Entitled 3% CD (on Basic): ₹42044.23 (incl 5% GST: ₹44146.45)
+  • Entitled 3.78% Retail (on Basic): ₹52975.74 (incl 5% GST: ₹55624.52)
+  • Target ₹10L Basic Check: ✅ MET (3% Target Bonus = ₹42044.23 basic)
+  • Under-Margin (<37.50%): 14 lines | Basic ₹1934.79 | Incl GST ₹2031.52
+
+=== 4. ALL SALES SKIL-077 TO SKIL-105 LINE & TAX SUMMARY ===
+  SKIL-077 | 20261109 | Ref: 2026-27/2383 (Pur #77) | M/S.SHREE FOOTWEAR | Taxbl: ₹100686 | CGST/SGST: 2517.15/2517.15 | IGST: 0 | Gross: ₹105720 | Disc%: [0]
+  SKIL-078 | 20261111 | Ref: 1900423838 (Pur #71) | SRI SHARVANI TRADERS | Taxbl: ₹57115.5 | CGST/SGST: 1427.9/1427.9 | IGST: 0 | Gross: ₹59971 | Disc%: [37.5]
+  SKIL-079 | 20261112 | Ref: 1900426119 (Pur #78) | JYOTHI FOOT WEAR | Taxbl: ₹112381.5 | CGST/SGST: 2809.54/2809.54 | IGST: 0 | Gross: ₹118001 | Disc%: [37.5]
+  SKIL-080 | 20261112 | Ref: 1900426120 (Pur #79) | M/S.SHREE FOOTWEAR | Taxbl: ₹51501 | CGST/SGST: 1287.53/1287.53 | IGST: 0 | Gross: ₹54076 | Disc%: [37.5]
+  SKIL-081 | 20261112 | Ref: 1900426153 (Pur #80) | SRI LAXMI NARASIMHA AGENCIES | Taxbl: ₹39864.36 | CGST/SGST: 996.62/996.62 | IGST: 0 | Gross: ₹41858 | Disc%: [37.5]
+  SKIL-082 | 20261113 | Ref: 1900426275 (Pur #81) | SRI LAXMI NARASIMHA AGENCIES | Taxbl: ₹8785.88 | CGST/SGST: 219.64/219.64 | IGST: 0 | Gross: ₹9225 | Disc%: [37.5]
+  SKIL-083 | 20261113 | Ref: 1900426475 (Pur #82) | SRI SHARVANI TRADERS | Taxbl: ₹32808 | CGST/SGST: 820.21/820.21 | IGST: 0 | Gross: ₹34448 | Disc%: [37.5]
+  SKIL-084 | 20261116 | Ref: 1900427149 (Pur #83) | SRI SHARVANI TRADERS | Taxbl: ₹78288 | CGST/SGST: 1957.2/1957.2 | IGST: 0 | Gross: ₹82202 | Disc%: [37.5]
+  SKIL-085 | 20261116 | Ref: 1900427151 (Pur #84) | SRI LAXMI NARASIMHA AGENCIES | Taxbl: ₹51501 | CGST/SGST: 1287.53/1287.53 | IGST: 0 | Gross: ₹54076 | Disc%: [37.5]
+  SKIL-086 | 20261116 | Ref: 1900427150 (Pur #85) | JYOTHI FOOT WEAR | Taxbl: ₹48051 | CGST/SGST: 1201.28/1201.28 | IGST: 0 | Gross: ₹50454 | Disc%: [37.5]
+  SKIL-087 | 20261118 | Ref: 2026-27/2420 (Pur #86) | M/S.SHREE FOOTWEAR | Taxbl: ₹66116 | CGST/SGST: 1652.9/1652.9 | IGST: 0 | Gross: ₹69422 | Disc%: [0]
+  SKIL-088 | 20261119 | Ref: 1900428077 (Pur #87) | K G N FOOTWARE | Taxbl: ₹19000.5 | CGST/SGST: 475.02/475.02 | IGST: 0 | Gross: ₹19951 | Disc%: [37.5]
+  SKIL-089 | 20261119 | Ref: 1900428078 (Pur #88) | M/S.SHREE FOOTWEAR | Taxbl: ₹28500.74 | CGST/SGST: 712.52/712.52 | IGST: 0 | Gross: ₹29926 | Disc%: [37.5]
+  SKIL-090 | 20261119 | Ref: 1900428079 (Pur #89) | M/s Sri Brundabana Enterprises, Rayagada | Taxbl: ₹95585.83 | CGST/SGST: 0/0 | IGST: 4779.33 | Gross: ₹100365 | Disc%: [37.5]
+  SKIL-091 | 20261119 | Ref: 2026-27/2459 (Pur #90) | FAMOUS FOOT WEAR | Taxbl: ₹101664 | CGST/SGST: 2541.6/2541.6 | IGST: 0 | Gross: ₹106747 | Disc%: [0]
+  SKIL-092 | 20261119 | Ref: 1900428134 (Pur #91) | M/s Sri Brundabana Enterprises, Rayagada | Taxbl: ₹31517.62 | CGST/SGST: 0/0 | IGST: 1575.87 | Gross: ₹33093 | Disc%: [37.5]
+  SKIL-093 | 20261119 | Ref: 1900428206 (Pur #92) | DELIGHT FOOT WEAR | Taxbl: ₹17075.39 | CGST/SGST: 426.89/426.89 | IGST: 0 | Gross: ₹17929 | Disc%: [37.5]
+  SKIL-094 | 20261119 | Ref: 1900428135 (Pur #93) | DELIGHT FOOT WEAR | Taxbl: ₹2035.72 | CGST/SGST: 50.89/50.89 | IGST: 0 | Gross: ₹2138 | Disc%: [37.5]
+  SKIL-095 | 20261119 | Ref: 1900428080 (Pur #94) | DELIGHT FOOT WEAR | Taxbl: ₹69064.42 | CGST/SGST: 1726.61/1726.61 | IGST: 0 | Gross: ₹72518 | Disc%: [37.5]
+  SKIL-096 | 20261119 | Ref: 1900428205 (Pur #95) | M/s Sri Brundabana Enterprises, Rayagada | Taxbl: ₹188427.66 | CGST/SGST: 0/0 | IGST: 9421.39 | Gross: ₹197849 | Disc%: [37.5]
+  SKIL-097 | 20261123 | Ref: 1900428997 (Pur #96) | SRI VENKATESWARA FO0TWEAR AND GENERAL | Taxbl: ₹9085.8 | CGST/SGST: 227.15/227.15 | IGST: 0 | Gross: ₹9540 | Disc%: [37.5]
+  SKIL-098 | 20261123 | Ref: 1900429137 (Pur #97) | SRI VENKATESWARA FO0TWEAR AND GENERAL | Taxbl: ₹47236.43 | CGST/SGST: 1180.91/1180.91 | IGST: 0 | Gross: ₹49598 | Disc%: [37.5]
+  SKIL-099 | 20261123 | Ref: 1900429136 (Pur #98) | M/S.SHREE FOOTWEAR | Taxbl: ₹92388.54 | CGST/SGST: 2309.73/2309.73 | IGST: 0 | Gross: ₹97008 | Disc%: [37.5]
+  SKIL-100 | 20261123 | Ref: 1900429263 (Pur #99) | SRI VENKATESWARA FO0TWEAR AND GENERAL | Taxbl: ₹30643.5 | CGST/SGST: 766.09/766.09 | IGST: 0 | Gross: ₹32176 | Disc%: [37.5]
+  SKIL-101 | 20261123 | Ref: 1900429266 (Pur #100) | JYOTHI FOOT WEAR | Taxbl: ₹115110 | CGST/SGST: 2877.76/2877.76 | IGST: 0 | Gross: ₹120866 | Disc%: [37.5]
+  SKIL-102 | 20261123 | Ref: 1900429264 (Pur #101) | DELIGHT FOOT WEAR | Taxbl: ₹57115.5 | CGST/SGST: 1427.89/1427.89 | IGST: 0 | Gross: ₹59971 | Disc%: [37.5]
+  SKIL-103 | 20261126 | Ref: 1900430187 (Pur #104) | M/S.SHREE FOOTWEAR | Taxbl: ₹43879.5 | CGST/SGST: 1096.99/1096.99 | IGST: 0 | Gross: ₹46073 | Disc%: [37.5]
+  SKIL-104 | 20261126 | Ref: 1900430267 (Pur #105) | M/S.SHREE FOOTWEAR | Taxbl: ₹19285.5 | CGST/SGST: 482.14/482.14 | IGST: 0 | Gross: ₹20250 | Disc%: [37.5]
+  SKIL-105 | 20261126 | Ref: 1900430385 (Pur #106) | M/S.SHREE FOOTWEAR | Taxbl: ₹68908.5 | CGST/SGST: 1722.72/1722.72 | IGST: 0 | Gross: ₹72354 | Disc%: [37.5]
+
+=== 5. CHECK PUR #104, #105, #106 vs ROOT PDFs (94, 95, 93) ===
+Pur #104 (1900430187) -> Sales SKIL-103:
+  Pur: AJ CUSHION 024 BLUE 04/05 MRP137/- | 180 Pairs =  3 Box | Rate=81.57/Pairs | Amt=-14682.6
+  Pur: AJ CUSHION 024 BLUE 06/10 MRP146/- | 336 Pairs =  7 Box | Rate=86.92/Pairs | Amt=-29205.12
+  Sal: AJ CUSHION 024 BLUE 04/05 MRP137/- | 180 Pairs =  3 Box | Rate=130.48/Pairs | Disc=37.5% | Amt=14679
+  Sal: AJ CUSHION 024 BLUE 06/10 MRP146/- | 336 Pairs =  7 Box | Rate=139.05/Pairs | Disc=37.5% | Amt=29200.5
+Pur #105 (1900430267) -> Sales SKIL-104:
+  Pur: AJ CEG 1001 B.BLUE 06/10 MRP135/- | 240 Pairs =  5 Box | Rate=80.38/Pairs | Amt=-19291.2
+  Sal: AJ CEG 1001 B.BLUE 06/10 MRP135/- | 240 Pairs =  5 Box | Rate=128.57/Pairs | Disc=37.5% | Amt=19285.5
+Pur #106 (1900430385) -> Sales SKIL-105:
+  Pur: AJ CUSHION 024 BLUE 04/05 MRP137/- | 180 Pairs =  3 Box | Rate=81.57/Pairs | Amt=-14682.6
+  Pur: AJ CUSHION 024 BLUE 06/10 MRP146/- | 624 Pairs =  13 Box | Rate=86.92/Pairs | Amt=-54238.08
+  Sal: AJ CUSHION 024 BLUE 04/05 MRP137/- | 180 Pairs =  3 Box | Rate=130.48/Pairs | Disc=37.5% | Amt=14679
+  Sal: AJ CUSHION 024 BLUE 06/10 MRP146/- | 624 Pairs =  13 Box | Rate=139.05/Pairs | Disc=37.5% | Amt=54229.5

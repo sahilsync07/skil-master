@@ -1,0 +1,356 @@
+=== 1. PUR #101 & SKIL-102 LINE ITEMS ===
+Pur #101 lines:
+  AJ CUSHION 024 BLB 02/05 MRP137/- | actual="120 Pairs =  3 Box" | billed="120 Pairs =  3 Box" | rate=81.57/Pairs | amt=-9788.4
+  AJ CUSHION 024 BLB 04/05 MRP137/- | actual="120 Pairs =  2 Box" | billed="120 Pairs =  2 Box" | rate=81.57/Pairs | amt=-9788.4
+  AJ CUSHION 024 BLB 06/10 MRP146/- | actual="288 Pairs =  6 Box" | billed="288 Pairs =  6 Box" | rate=86.92/Pairs | amt=-25032.96
+  AJ CUSHION 024 BLB 06/09 MRP146/- | actual="144 Pairs =  3 Box" | billed="144 Pairs =  3 Box" | rate=86.92/Pairs | amt=-12516.48
+SKIL-102 lines:
+  AJ CUSHION 024 BLB 02/05 MRP137/- | actual="120 Pairs =  2 Box" | billed="120 Pairs =  2 Box" | rate=130.48/Pairs | disc=37.5% | amt=9786
+  AJ CUSHION 024 BLB 04/05 MRP137/- | actual="120 Pairs =  2 Box" | billed="120 Pairs =  2 Box" | rate=130.48/Pairs | disc=37.5% | amt=9786
+  AJ CUSHION 024 BLB 06/10 MRP146/- | actual="288 Pairs =  6 Box" | billed="288 Pairs =  6 Box" | rate=139.05/Pairs | disc=37.5% | amt=25029
+  AJ CUSHION 024 BLB 06/09 MRP146/- | actual="144 Pairs =  3 Box" | billed="144 Pairs =  3 Box" | rate=139.05/Pairs | disc=37.5% | amt=12514.5
+
+=== 2. VARIANCE BILLS: PUR #89, #95, #97, #102-#106 vs SALES ===
+
+--- Pur #89 (1900428079, ₹99236) vs SKIL-090 (₹100365) ---
+  AJ BETA 12 BLUE 02/05 MRP132/- | 60 Pairs =  1 Box | In=78.59 (37.49% landed disc, amt 4715.4) | Out=78.57 (disc 37.5%, amt 4714.12)
+  AJ CG 37 AQUA 06/10 MRP319/- | 24 Pairs =  1 Box | In=184.37 (39.31% landed disc, amt 4424.88) | Out=189.88 (disc 37.5%, amt 4557.15)
+  AJ CG 37 BEIGE 06/10 MRP319/- | 24 Pairs =  1 Box | In=184.37 (39.31% landed disc, amt 4424.88) | Out=189.88 (disc 37.5%, amt 4557.15)
+  AJ CG 37 BROWN 06/10 MRP319/- | 24 Pairs =  1 Box | In=184.37 (39.31% landed disc, amt 4424.88) | Out=189.88 (disc 37.5%, amt 4557.15)
+  AJ CG 37 D.SKY 06/10 MRP319/- | 24 Pairs =  1 Box | In=184.37 (39.31% landed disc, amt 4424.88) | Out=189.88 (disc 37.5%, amt 4557.15)
+  AJ CG 37 N.BLUE 07/10 MRP319/- | 24 Pairs =  1 Box | In=184.37 (39.31% landed disc, amt 4424.88) | Out=189.88 (disc 37.5%, amt 4557.15)
+  AJ CG 37 OLIVE 06/10 MRP319/- | 24 Pairs =  1 Box | In=184.37 (39.31% landed disc, amt 4424.88) | Out=189.88 (disc 37.5%, amt 4557.15)
+  AJ CG 40 AQUA 06/09 MRP319/- | 24 Pairs =  1 Box | In=184.37 (39.31% landed disc, amt 4424.88) | Out=189.88 (disc 37.5%, amt 4557.15)
+  AJ CG 40 N.BLU 06/10 MRP319/- | 24 Pairs =  1 Box | In=184.37 (39.31% landed disc, amt 4424.88) | Out=189.88 (disc 37.5%, amt 4557.15)
+  AJ CG 70 BLACK 06/10 MRP349/- | 24 Pairs =  1 Box | In=201.72 (39.31% landed disc, amt 4841.28) | Out=207.74 (disc 37.5%, amt 4985.7)
+  AJ CPL 1001 S.GRN 05/08 MRP133/- | 60 Pairs =  1 Box | In=79.85 (36.96% landed disc, amt 4791) | Out=79.17 (disc 37.5%, amt 4750.12)
+  AJ CPL 87 DP.S.BLU 04/07 MRP133/- | 60 Pairs =  1 Box | In=79.85 (36.96% landed disc, amt 4791) | Out=79.17 (disc 37.5%, amt 4750.12)
+  AJ DIVA 108 MAGENTA 05/07 MRP122/- | 60 Pairs =  1 Box | In=73.25 (36.96% landed disc, amt 4395) | Out=72.62 (disc 37.5%, amt 4357.12)
+  AJ DODO 19 DP.CYAN 12/01 MRP129/- | 60 Pairs =  1 Box | In=76.8 (37.49% landed disc, amt 4608) | Out=76.79 (disc 37.5%, amt 4607.25)
+  AJ DODO 19 RED 11/01 MRP129/- | 60 Pairs =  1 Box | In=76.8 (37.49% landed disc, amt 4608) | Out=76.79 (disc 37.5%, amt 4607.25)
+  AJ ECO PLUS 15 DP.S.BLU 06/10 MRP179/- | 48 Pairs =  1 Box | In=106.56 (37.49% landed disc, amt 5114.88) | Out=106.55 (disc 37.5%, amt 5114.4)
+  AJ FITNESS 101 B.GREEN MRP144/- | 48 Pairs =  1 Box | In=85.73 (37.49% landed disc, amt 4115.04) | Out=85.71 (disc 37.5%, amt 4114.2)
+  AJ FITNESS 101 TURKISH 02/05 MRP134/- | 60 Pairs =  1 Box | In=79.78 (37.49% landed disc, amt 4786.8) | Out=79.76 (disc 37.5%, amt 4785.75)
+  AJ FITNESS D.MAROON 06/10 MRP144/- | 48 Pairs =  1 Box | In=85.73 (37.49% landed disc, amt 4115.04) | Out=85.71 (disc 37.5%, amt 4114.2)
+  AJ FITNESS R.BLU 06/09 MRP144/- | 48 Pairs =  1 Box | In=85.73 (37.49% landed disc, amt 4115.04) | Out=85.71 (disc 37.5%, amt 4114.2)
+  AJ FITNESS TURKISH 06/09 MRP144/- | 48 Pairs =  1 Box | In=85.73 (37.49% landed disc, amt 4115.04) | Out=85.71 (disc 37.5%, amt 4114.2)
+
+--- Pur #95 (1900428205, ₹188127) vs SKIL-096 (₹197849) ---
+  AJ CG 40 SKY 06/10 MRP319/- | 24 Pairs =  1 Box | In=184.37 (39.31% landed disc, amt 4424.88) | Out=189.88 (disc 37.5%, amt 4557.15)
+  AJ CS 5006/9 04/07 MRP319/- | 30 Pairs =  1 Box | In=189.89 (37.5% landed disc, amt 5696.7) | Out=189.88 (disc 37.5%, amt 5696.44)
+  AJ CS 5036/22 PINK 04/07 MRP300/- | 30 Pairs =  1 Box | In=178.58 (37.5% landed disc, amt 5357.4) | Out=178.57 (disc 37.5%, amt 5357.06)
+  AJ CS 5043/9 NAVY 05/08 MRP329/- | 30 Pairs =  1 Box | In=195.84 (37.5% landed disc, amt 5875.2) | Out=195.83 (disc 37.5%, amt 5874.94)
+  AJ CS 5047/80 WINE 05/08 MRP349/- | 30 Pairs =  1 Box | In=207.74 (37.5% landed disc, amt 6232.2) | Out=207.74 (disc 37.5%, amt 6232.12)
+  AJ CS 5049/80 WINE 04/08 MRP379/- | 30 Pairs =  1 Box | In=225.6 (37.5% landed disc, amt 6768) | Out=225.59 (disc 37.5%, amt 6767.81)
+  AJ CS 509/1 06/10 MRP299/- | 36 Pairs =  1 Box | In=177.98 (37.5% landed disc, amt 6407.28) | Out=177.98 (disc 37.5%, amt 6407.1)
+  AJ CS 599/92 05/09 MRP349/- | 30 Pairs =  1 Box | In=207.75 (37.5% landed disc, amt 6232.5) | Out=207.74 (disc 37.5%, amt 6232.12)
+  AJ FITNESS 101 TURKISH 06/09 MRP144/- | 48 Pairs =  1 Box | In=85.73 (37.49% landed disc, amt 4115.04) | Out=85.71 (disc 37.5%, amt 4114.2)
+  AJ FITNESS B.BLUE 02/05 MRP134/- | 60 Pairs =  1 Box | In=79.78 (37.49% landed disc, amt 4786.8) | Out=79.76 (disc 37.5%, amt 4785.75)
+  AJ FITNESS B.GREEN 06/10 MRP144/- | 48 Pairs =  1 Box | In=85.73 (37.49% landed disc, amt 4115.04) | Out=85.71 (disc 37.5%, amt 4114.2)
+  AJ FITNESS L.BROWN 06/10 MRP144/- | 48 Pairs =  1 Box | In=85.73 (37.49% landed disc, amt 4115.04) | Out=85.71 (disc 37.5%, amt 4114.2)
+  AJ PUG 8468/4 06/10 MRP299/- | 30 Pairs =  1 Box | In=177.98 (37.5% landed disc, amt 5339.4) | Out=177.98 (disc 37.5%, amt 5339.25)
+  AJ PUG 8468/41 06/10 MRP299/- | 30 Pairs =  1 Box | In=177.98 (37.5% landed disc, amt 5339.4) | Out=177.98 (disc 37.5%, amt 5339.25)
+  AJ PUL 9305/72 04/07 MRP289/- | 30 Pairs =  1 Box | In=172.03 (37.5% landed disc, amt 5160.9) | Out=172.03 (disc 37.5%, amt 5160.75)
+  AJ SL 320/83 PEACH 05/08 MRP599/- | 24 Pairs =  1 Box | In=356.54 (37.5% landed disc, amt 8556.96) | Out=356.55 (disc 37.5%, amt 8557.2)
+  AJ SL 320/72 TEAL 05/08 MRP659/- | 24 Pairs =  1 Box | In=355.67 (43.33% landed disc, amt 8536.08) | Out=392.26 (disc 37.5%, amt 9414.3)
+  AJ SL 320/80 WINE 05/08 MRP659/- | 24 Pairs =  1 Box | In=355.67 (43.33% landed disc, amt 8536.08) | Out=392.26 (disc 37.5%, amt 9414.3)
+  AJ SPL 2034/73 OLIVE 05/09 MRP479/- | 30 Pairs =  1 Box | In=285.12 (37.5% landed disc, amt 8553.6) | Out=285.12 (disc 37.5%, amt 8553.56)
+  AJ SPL 2035/8 GREY-PINK 05/08 MRP699/- | 30 Pairs =  1 Box | In=356.54 (46.44% landed disc, amt 10696.2) | Out=416.07 (disc 37.5%, amt 12482.06)
+  AJ SSL 5127/3 BEIGE 05/08 MRP699/- | 24 Pairs =  1 Box | In=377.25 (43.33% landed disc, amt 9054) | Out=416.07 (disc 37.5%, amt 9985.65)
+  AJ SSL 5127/9 BLUE 05/09 MRP699/- | 24 Pairs =  1 Box | In=377.25 (43.33% landed disc, amt 9054) | Out=416.07 (disc 37.5%, amt 9985.65)
+  AJ SSL 5127/2 CHERRY 05/09 MRP699/- | 24 Pairs =  1 Box | In=377.25 (43.33% landed disc, amt 9054) | Out=416.07 (disc 37.5%, amt 9985.65)
+  AJ SSL 5130/9 BLUE 05/09 MRP699/- | 24 Pairs =  1 Box | In=377.25 (43.33% landed disc, amt 9054) | Out=416.07 (disc 37.5%, amt 9985.65)
+  AJ SSL 5130/8 GREY 05/09 MRP699/- | 24 Pairs =  1 Box | In=377.25 (43.33% landed disc, amt 9054) | Out=416.07 (disc 37.5%, amt 9985.65)
+  AJ SSL 5130/83 PEACH MRP699/- | 24 Pairs =  1 Box | In=377.25 (43.33% landed disc, amt 9054) | Out=416.07 (disc 37.5%, amt 9985.65)
+
+--- Pur #97 (1900429137, ₹50601) vs SKIL-098 (₹49598) ---
+  AJ ATL 587/86 04/07 MRP246/- | 30 Pairs =  1 Box | In=146.44 (37.5% landed disc, amt 4393.2) | Out=146.43 (disc 37.5%, amt 4392.94)
+  AJ ATL 587/80 04/07 MRP246/- | 30 Pairs =  1 Box | In=146.44 (37.5% landed disc, amt 4393.2) | Out=146.43 (disc 37.5%, amt 4392.94)
+  AJ FITNESS PLUS 105 BLACK 06/09 MRP159/- | 96 Pairs =  2 Box | In=94.66 (37.49% landed disc, amt 9087.36) | Out=94.64 (disc 37.5%, amt 9085.8)
+  AJ PUG 8482/1 06/09 MRP309.75/- | 90 Pairs =  3 Box | In=194.94 (33.92% landed disc, amt 17544.6) | Out=184.38 (disc 37.5%, amt 16593.75)
+  AJ TOPZ 101 BLUE 06/10 MRP149/- | 144 Pairs =  3 Box | In=88.7 (37.49% landed disc, amt 12772.8) | Out=88.69 (disc 37.5%, amt 12771)
+
+--- Pur #102 (1900429720, ₹21870) vs NO SALES (-) ---
+  AJ CEG 1003 B.BLUE 06/09 MRP135/- | 48 Pairs =  1 Box | In=80.38 (37.48% landed disc, amt 3858.24) | NO SALE
+  AJ CEG 1003 B.BLUE 06/10 MRP135/- | 48 Pairs =  1 Box | In=80.38 (37.48% landed disc, amt 3858.24) | NO SALE
+  AJ CEG 1009 YELLOW 06/10 MRP135/- | 48 Pairs =  1 Box | In=80.38 (37.48% landed disc, amt 3858.24) | NO SALE
+  AJ LOOK 11 B.GREEN 06/10 MRP179/- | 48 Pairs =  1 Box | In=106.56 (37.49% landed disc, amt 5114.88) | NO SALE
+  AJ NANO 07 P.BLUE 09/01 MRP129/- | 60 Pairs =  1 Box | In=68.99 (43.85% landed disc, amt 4139.4) | NO SALE
+
+--- Pur #103 (1900429750, ₹32757) vs NO SALES (-) ---
+  AJ PUG 8511/1 05/09 MRP299/- | 30 Pairs =  1 Box | In=177.99 (37.5% landed disc, amt 5339.7) | NO SALE
+  AJ PUG 8511/4 07/10 MRP299/- | 30 Pairs =  1 Box | In=177.99 (37.5% landed disc, amt 5339.7) | NO SALE
+  AJ PUG 8518/73 05/09 MRP296/- | 30 Pairs =  1 Box | In=176.2 (37.5% landed disc, amt 5286) | NO SALE
+  AJ PUG 8527/9 06/10 MRP275/- | 30 Pairs =  1 Box | In=172.03 (34.32% landed disc, amt 5160.9) | NO SALE
+  AJ PUG 8529/1 06/10 MRP275/- | 30 Pairs =  1 Box | In=163.68 (37.5% landed disc, amt 4910.4) | NO SALE
+  AJ PUG 8545/73 06/10 MRP289/- | 30 Pairs =  1 Box | In=172.01 (37.51% landed disc, amt 5160.3) | NO SALE
+
+--- Pur #104 (1900430187, ₹46082) vs SKIL-103 (₹46073) ---
+  AJ CUSHION 024 BLUE 04/05 MRP137/- | 180 Pairs =  3 Box | In=81.57 (37.48% landed disc, amt 14682.6) | Out=81.55 (disc 37.5%, amt 14679)
+  AJ CUSHION 024 BLUE 06/10 MRP146/- | 336 Pairs =  7 Box | In=86.92 (37.49% landed disc, amt 29205.12) | Out=86.91 (disc 37.5%, amt 29200.5)
+
+--- Pur #105 (1900430267, ₹20256) vs SKIL-104 (₹20250) ---
+  AJ CEG 1001 B.BLUE 06/10 MRP135/- | 240 Pairs =  5 Box | In=80.38 (37.48% landed disc, amt 19291.2) | Out=80.36 (disc 37.5%, amt 19285.5)
+
+--- Pur #106 (1900430385, ₹72367) vs SKIL-105 (₹72354) ---
+  AJ CUSHION 024 BLUE 04/05 MRP137/- | 180 Pairs =  3 Box | In=81.57 (37.48% landed disc, amt 14682.6) | Out=81.55 (disc 37.5%, amt 14679)
+  AJ CUSHION 024 BLUE 06/10 MRP146/- | 624 Pairs =  13 Box | In=86.92 (37.49% landed disc, amt 54238.08) | Out=86.91 (disc 37.5%, amt 54229.5)
+
+=== 3. CLEAN 1-TO-1 PDF LINE vs TALLY LINE AUDIT (PUR #70-#106) ===
+⚠️ Pur #89 (1900428079, 089 - 1900428079 - SBE RGDA - 19-11-26.pdf):
+   PDF  : H2UL58744760 1CPL 1001 .S.GREEN SZ-4X7 (60)/J1 | 1 ctn, 60 prs, MRP 133, Rate 79.85
+   Tally: AJ CPL 1001 S.GRN 05/08 MRP133/- | 60 Pairs =  1 Box, Rate 79.85/Pairs
+   Diffs: Size: PDF=04/07 vs Tally=05/08
+⚠️ Pur #101 (1900429264, 101 - 1900429264 - Delight VZM - 23-11-26.pdf):
+   PDF  : H2UL59212560 1AJ CUSHION 024 BL + BZ SZ-02X05 (60)/B1 | 2 ctn, 120 prs, MRP 137, Rate 81.57
+   Tally: AJ CUSHION 024 BLB 02/05 MRP137/- | 120 Pairs =  3 Box, Rate 81.57/Pairs
+   Diffs: Cartons: PDF=2 vs Tally=3
+
+=== 4. UNION BANK STATEMENT (NOV 2026 EXCERPT) ===
+Statement of Account
+SKIL LIFESTYLE LLP
+C/O SKIL LIFESTYLE LLP
+D NO 28 10 04 SHOP NO 7A THIRD FLOOR
+VASAVI PLAZA THEATRE ROAD REVENUE WARD NO
+VISAK
+ANDHRA PRADESH
+INDIA
+530020
+919348343310
+SKILLIFESTYLE.VIZAG@GMAIL.COM
+Statement Date : 24/11/2026 21:19
+Union Bank of India
+RAYAGADA
+Customer Id 902316343
+Account No 348621010000129
+Account Currency INR
+Account Type Current Account
+MICR Code 765026005
+IFSC Code UBIN0934861
+CKYC Number 70051066922775
+Date Tran Id-1	Remarks UTR Number Instr. ID Withdrawals Deposits Balance
+29-07-2026
+17:53:57
+S86693806	UPIAB/357887146677
+/CR/SAHIL KU/HDFC/
+sync07@ax
+- 1,00,000.00 1,00,000.00
+29-07-2026
+22:23:04
+T8898958	IMPSAB/62102277043
+9/SISINTI
+LOKANATHA
+P/9437094667
+- 1,00,000.00 2,00,000.00
+30-07-2026
+09:56:05
+T26350054	RTGS:SRI
+BRUNDABAN
+ENTERPRI
+SBINR120260730370
+97671
+- 10,00,000.00 12,00,000.00
+30-07-2026
+12:30:06
+T36074316	RTGSO-AJANTA
+SHOES INDIA PV
+UBINR220260730017
+63487
+- 10,00,000.00 2,00,000.00
+01-08-2026
+08:40:47
+U70746110	NEFTO-DHIRAJ
+AGRAWAL
+002890295829
+- 7,500.00 1,92,500.00
+06-08-2026
+17:20:14
+Y95415790	ePAY/To:ATOM
+TECHNOLOGIES
+/706684985/July
+Electric
+- 408.95 1,92,091.05
+11-08-2026
+09:33:42
+V39458924	NEFTO-AJANTA
+SHOES INDIA PVT
+LTD 002910886931
+- 1,00,000.00 92,091.05
+17-08-2026
+14:10:21
+T99893264	NEFTO-VM RAO AND
+CO 002921904036
+- 1,380.00 90,711.05
+30-08-2026
+11:02:44
+X17645684	NEFT:SHREE
+FOOTWEAR
+HDFCH01223056022
+Sender
+No:HDFCH01223
+056022
+1,70,000.00 2,60,711.05
+30-08-2026
+11:49:54
+X22759429	NEFTO-AJANTA
+SHOES INDIA PVT
+LTD 002944936808
+- 1,70,000.00 90,711.05
+31-08-2026
+16:56:50
+Y12859134	NEFT:SALIM KHAN
+BARBT26243438443
+Sender
+No:BARBT26243
+438443
+50,000.00 1,40,711.05
+01-09-2026
+08:28:56
+Y51638681	NEFTO-DHIRAJ
+AGRAWAL
+002947638153
+- 7,500.00 1,33,211.05
+Records from 1 to 60. No more records available.
+City
+State
+Country
+Zip
+Mobile No
+E-mail
+Branch
+Statement Period From -01/04/2026 To 24/11/2026
+Page No1
+For any queries, please get in touch with us on our 24 x 7 customer service help line no.1800 2222 44 #. Customers outside India need to dial +91 80 2530 2510.
+This is a system generated output and requires no signature. Customers are requested to immediately notify the Bank of any discrepancy in the statement
+TO AVAIL OUR LOAN PRODUCTS GIVE MISSED CALL AT 9619333333 OR SMS <ULOAN> TO 56161
+
+-- 1 of 4 --
+
+02-09-2026
+14:54:51
+T61753406	NEFTO-SALIM KHAN
+002951852032
+- 50,000.00 83,211.05
+02-09-2026
+14:58:44
+T62005583	ePAY/To:ATOM
+TECHNOLOGIES
+/709764788/
+- 395.95 82,815.10
+10-09-2026
+13:37:44
+T67965279	RTGS:SHREE
+FOOTWEAR
+HDFCR520260910571
+79784
+- 2,00,000.00 2,82,815.10
+10-09-2026
+13:51:53
+T69052816	RTGSO-AJANTA
+SHOES INDIA PV
+UBINR220260910011
+18390
+- 2,00,000.00 82,815.10
+17-09-2026
+18:32:18
+T8014488	NEFT:K G N
+FOOTWARE
+BARBP26260996628
+Sender
+No:BARBP26260
+996628
+1,02,300.00 1,85,115.10
+18-09-2026
+11:48:48
+T52271120	GST/26093700068655
+/01/711677381/GST
+for August
+- 1,350.00 1,83,765.10
+23-09-2026
+19:33:26
+X51944685	NEFT:SHREE
+FOOTWEAR
+HDFCH01279663958
+Sender
+No:HDFCH01279
+663958
+1,50,000.00 3,33,765.10
+24-09-2026
+11:09:08
+X94393689	RTGSO-AJANTA
+SHOES INDIA PV
+UBINR220260924011
+89693
+- 3,00,000.00 33,765.10
+28-09-2026
+10:46:56
+U91534535	RTGS:SRI
+BRUNDABAN
+ENTERPRI
+SBINR120260928441
+49169
+- 2,50,000.00 2,83,765.10
+28-09-2026
+11:53:20
+U95925022	RTGSO-AJANTA
+SHOES INDIA PV
+UBINR220260928015
+20658
+- 2,50,000.00 33,765.10
+29-09-2026
+16:27:28
+V82983109	NEFTO-AJANTA
+SHOES INDIA PVT
+LTD 003001739648
+- 30,000.00 3,765.10
+30-09-2026
+10:06:11
+W29493176	NEFT:SRI
+BRUNDABAN
+ENTERPRISES
+SBIN326273550311
+Sender
+No:SBIN3262735
+50311
+1,40,000.00 1,43,765.10
+30-09-2026
+10:26:19
+W30826780	NEFTO-AJANTA
+SHOES INDIA PVT
+LTD 003003265197
+- 1,40,000.00 3,765.10
+30-09-2026
+20:41:22
+W82505568	IMPSAB/62732005887
+2/s DELIGHT FOOT
+WEA/9440548998
+- 1,48,728.00 1,52,493.10
+01-10-2026
+10:04:24
+X9439801	NEFTO-SRI
+BRUNDABANA
+ENTERPRISES
+003005579745
+- 1,10,000.00 42,493.10
+01-10-2026
+10:07:10
+X9652971	NEFTO-SAHIL
+KUMAR
+003005590825
+- 30,000.00 12,493.10
+03-10-2026
+11:44:31
+Y70979548	NEFTO-DHIRAJ
+AGR
+
+=== 5. TALLY NOV 2026 RECEIPTS & PAYMENTS ===
+  Payment #26 | 20261101 | Union Bank Current A/c | ₹7500 | 
+  Payment #27 | 20261101 | Union Bank Current A/c | ₹14686 | 
+  Payment #29 | 20261102 | Union Bank Current A/c | ₹15000 | 
+  Payment #30 | 20261102 | Union Bank Current A/c | ₹322.9 | 
+  Receipt #18 | 20261103 | K G N FOOTWARE | ₹25000 | 
+  Payment #31 | 20261104 | Union Bank Current A/c | ₹30000 | 
+  Payment #32 | 20261104 | XPANIA FOOTCARE LLP | ₹100000 | 
+  Receipt #19 | 20261110 | M/S. RAJAN TRADERS | ₹25000 | 
+  Receipt #20 | 20261113 | JYOTHI FOOT WEAR | ₹78249 | 
+  Receipt #21 | 20261117 | M/S SUSHILA BOOT HOUSE | ₹50000 | 

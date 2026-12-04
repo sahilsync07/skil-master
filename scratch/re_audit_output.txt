@@ -1,0 +1,106 @@
+Total Vouchers: 294 | Ledgers: 47 | Stock Items: 595
+By Type: {"Receipt":23,"Payment":34,"Purchase":106,"Sales":107,"Debit Note":12,"Credit Note":12}
+
+=== 1. ALL RECEIPTS (SHOWING MULTI-LINE SPLITS) ===
+  Rcpt #1  | 20260729 | Union Bank Current A/c                     | SumParty=₹100000 | SumBank=₹100000
+  Rcpt #2  | 20260729 | Union Bank Current A/c                     | SumParty=₹100000 | SumBank=₹100000
+  Rcpt #3  | 20260730 | M/s Sri Brundabana Enterprises, Rayagada   | SumParty=₹1000000 | SumBank=₹1000000
+  Rcpt #4  | 20260830 | M/S.SHREE FOOTWEAR                         | SumParty=₹170000 | SumBank=₹170000
+  Rcpt #5  | 20260831 | SALIM KHAN KGN, RAJAM                      | SumParty=₹50000 | SumBank=₹50000
+  Rcpt #6  | 20260910 | M/S.SHREE FOOTWEAR                         | SumParty=₹200000 | SumBank=₹200000
+  Rcpt #7  | 20260917 | K G N FOOTWARE                             | SumParty=₹102300 | SumBank=₹102300
+  Rcpt #8  | 20260923 | M/S.SHREE FOOTWEAR                         | SumParty=₹150000 | SumBank=₹150000
+  Rcpt #9  | 20260928 | M/s Sri Brundabana Enterprises, Rayagada   | SumParty=₹250000 | SumBank=₹250000
+  Rcpt #10 | 20260930 | M/s Sri Brundabana Enterprises, Rayagada   | SumParty=₹140000 | SumBank=₹140000
+  Rcpt #11 | 20260930 | DELIGHT FOOT WEAR                          | SumParty=₹148728 | SumBank=₹148728
+  Rcpt #12 | 20261007 | M/S. RAJAN TRADERS                         | SumParty=₹25000 | SumBank=₹25000
+  Rcpt #13 | 20261008 | M/S.SHREE FOOTWEAR                         | SumParty=₹30000 | SumBank=₹30000
+  Rcpt #15 | 20261022 | M/S SUSHILA BOOT HOUSE                     | SumParty=₹100000 | SumBank=₹100000
+  Rcpt #14 | 20261023 | MAHAVIR SHOE HOUSE                         | SumParty=₹389518 | SumBank=₹389518
+  Rcpt #16 | 20261028 | ALAKA SHOES                                | SumParty=₹100000 | SumBank=₹100000
+  Rcpt #17 | 20261030 | ALAKA SHOES                                | SumParty=₹100000 | SumBank=₹100000
+  Rcpt #18 | 20261103 | K G N FOOTWARE                             | SumParty=₹100000 | SumBank=₹100000 [MULTI-LINE x4: 25000+25000+25000+25000]
+  Rcpt #19 | 20261110 | M/S. RAJAN TRADERS                         | SumParty=₹25000 | SumBank=₹25000
+  Rcpt #20 | 20261113 | JYOTHI FOOT WEAR                           | SumParty=₹78249 | SumBank=₹78249
+  Rcpt #21 | 20261117 | M/S SUSHILA BOOT HOUSE                     | SumParty=₹50000 | SumBank=₹50000
+  Rcpt #22 | 20261120 | JYOTHI FOOT WEAR                           | SumParty=₹44460 | SumBank=₹44460
+  Rcpt #23 | 20261121 | FAMOUS FOOT WEAR                           | SumParty=₹63171 | SumBank=₹63171
+
+=== 2. ALL PAYMENTS FROM OCT 1 (SHOWING MULTI-LINE SPLITS) ===
+  Pmt  #16 | 20261001 | M/s Sri Brundabana Enterprises, Rayagada   | Sum=₹110000 | Other=[Union Bank Current A/c:110000]
+  Pmt  #17 | 20261001 | Union Bank Current A/c                     | Sum=₹30000 | Other=[Partner Renumeration - Sahil Kumar:30000]
+  Pmt  #18 | 20261003 | Union Bank Current A/c                     | Sum=₹7500 | Other=[Office Rent A/c:7500]
+  Pmt  #19 | 20261003 | Union Bank Current A/c                     | Sum=₹317.9 | Other=[Eastern Power Electricity Charges:317.9]
+  Pmt  #20 | 20261007 | Union Bank Current A/c                     | Sum=₹22100 | Other=[CA Professional Expenses:22100]
+  Pmt  #21 | 20261008 | Union Bank Current A/c                     | Sum=₹10000 | Other=[Nakkina Ravi Kumar Salary A/c:10000]
+  Pmt  #22 | 20261022 | XPANIA FOOTCARE LLP                        | Sum=₹100000 | Other=[Union Bank Current A/c:100000]
+  Pmt  #23 | 20261022 | Union Bank Current A/c                     | Sum=₹9241 | Other=[Output CGST:9241]
+  Pmt  #24 | 20261026 | M/s Sri Brundabana Enterprises, Rayagada   | Sum=₹300000 | Other=[Union Bank Current A/c:300000]
+  Pmt  #28 | 20261026 | Union Bank Current A/c                     | Sum=₹1000 | Other=[Marketing Expenses:1000]
+  Pmt  #25 | 20261031 | Ajanta Shoes India Pvt. Ltd.               | Sum=₹200000 | Other=[Union Bank Current A/c:200000]
+  Pmt  #26 | 20261101 | Union Bank Current A/c                     | Sum=₹7500 | Other=[Office Rent A/c:7500]
+  Pmt  #27 | 20261101 | Union Bank Current A/c                     | Sum=₹14686 | Other=[Uday Singh Sekhawat Salary:14686]
+  Pmt  #29 | 20261102 | Union Bank Current A/c                     | Sum=₹15000 | Other=[Nakkina Ravi Kumar Salary A/c:15000]
+  Pmt  #30 | 20261102 | Union Bank Current A/c                     | Sum=₹322.9 | Other=[Eastern Power Electricity Charges:322.9]
+  Pmt  #31 | 20261104 | Union Bank Current A/c                     | Sum=₹30000 | Other=[Partner Renumeration - Sahil Kumar:30000]
+  Pmt  #32 | 20261104 | XPANIA FOOTCARE LLP                        | Sum=₹100000 | Other=[Union Bank Current A/c:100000]
+  Pmt  #33 | 20261118 | Union Bank Current A/c                     | Sum=₹2895 | Other=[Output CGST:2895]
+  Pmt  #36 | 20261123 | Ajanta Shoes India Pvt. Ltd.               | Sum=₹200000 | Other=[Union Bank Current A/c:200000]
+
+=== 3. 2-STEP LEDGER BALANCE VERIFICATION (DEBTORS & CREDITORS) ===
+  Ajanta Shoes India Pvt. Ltd.                  | TallyClos=2433420.77 | CalcClos=2433420.77 | Sales=0 Rcpt=0 Pur=5334859.5 Pmt=2590000 ✅ MATCH
+  ALAKA SHOES                                   | TallyClos=-361751 | CalcClos=-361751 | Sales=561751 Rcpt=200000 Pur=0 Pmt=0 ✅ MATCH
+  Cubix Footcare                                | TallyClos=317327 | CalcClos=317327 | Sales=0 Rcpt=0 Pur=317327 Pmt=0 ✅ MATCH
+  DELIGHT FOOT WEAR                             | TallyClos=-152556 | CalcClos=-152556 | Sales=368691 Rcpt=148728 Pur=0 Pmt=0 ✅ MATCH
+  FAMOUS FOOT WEAR                              | TallyClos=-108605 | CalcClos=-108605 | Sales=171776 Rcpt=63171 Pur=0 Pmt=0 ✅ MATCH
+  JYOTHI FOOT WEAR                              | TallyClos=-291731 | CalcClos=-291731 | Sales=418166 Rcpt=122709 Pur=0 Pmt=0 ✅ MATCH
+  K G N FOOTWARE                                | TallyClos=-162083 | CalcClos=-162083 | Sales=369804 Rcpt=202300 Pur=0 Pmt=0 ✅ MATCH
+  MAHAVIR SHOE HOUSE                            | TallyClos=0 | CalcClos=0 | Sales=408993 Rcpt=389518 Pur=0 Pmt=0 ✅ MATCH
+  M/S. RAJAN TRADERS                            | TallyClos=-60382 | CalcClos=-60382 | Sales=110382 Rcpt=50000 Pur=0 Pmt=0 ✅ MATCH
+  M/S.SHREE FOOTWEAR                            | TallyClos=-789092 | CalcClos=-789092 | Sales=1378563 Rcpt=550000 Pur=0 Pmt=0 ✅ MATCH
+  M/s Sri Brundabana Enterprises, Rayagada      | TallyClos=39922 | CalcClos=39922 | Sales=970516 Rcpt=1390000 Pur=0 Pmt=410000 ✅ MATCH
+  M/S SRI BRUNDABAN ENTERPRISES, MALKANGIRI     | TallyClos=-95621 | CalcClos=-95621 | Sales=100402 Rcpt=0 Pur=0 Pmt=0 ✅ MATCH
+  M/S SUSHILA BOOT HOUSE                        | TallyClos=-20306 | CalcClos=-20306 | Sales=170306 Rcpt=150000 Pur=0 Pmt=0 ✅ MATCH
+  SALIM KHAN KGN, RAJAM                         | TallyClos=0 | CalcClos=0 | Sales=0 Rcpt=50000 Pur=0 Pmt=50000 ✅ MATCH
+  SHREE ADITYA FOOT FASHION                     | TallyClos=-110672 | CalcClos=-110672 | Sales=110672 Rcpt=0 Pur=0 Pmt=0 ✅ MATCH
+  SRI LAKSHMI GAYATRI CHAPPELS                  | TallyClos=-473090 | CalcClos=-473090 | Sales=473090 Rcpt=0 Pur=0 Pmt=0 ✅ MATCH
+  SRI LAXMI NARASIMHA AGENCIES                  | TallyClos=-105159 | CalcClos=-105159 | Sales=105159 Rcpt=0 Pur=0 Pmt=0 ✅ MATCH
+  SRI SHARVANI TRADERS                          | TallyClos=-758038 | CalcClos=-758038 | Sales=758038 Rcpt=0 Pur=0 Pmt=0 ✅ MATCH
+  SRI VENKATESWARA FOOTWEAR AND GENERAL         | TallyClos=-91314 | CalcClos=-91314 | Sales=91314 Rcpt=0 Pur=0 Pmt=0 ✅ MATCH
+  XPANIA FOOTCARE LLP                           | TallyClos=600089 | CalcClos=600089 | Sales=0 Rcpt=0 Pur=800089 Pmt=200000 ✅ MATCH
+
+=== 4. UNION BANK STATEMENT vs TALLY MATCHING (USING BALANCE DELTA) ===
+
+=== 5. STATUS OF PREVIOUSLY FLAGGED ERRORS ===
+5a. Ledgers:
+  - "SALIM KHAN KGN, RAJAM" | GSTIN="" | State="Andhra Pradesh"
+5b. Pur #101 (1900429264): Total Boxes = 13 | Lines: AJ CUSHION 024 BLB 02/05 MRP137/- (120 Pairs =  2 Box); AJ CUSHION 024 BLB 04/05 MRP137/- (120 Pairs =  2 Box); AJ CUSHION 024 BLB 06/10 MRP146/- (288 Pairs =  6 Box); AJ CUSHION 024 BLB 06/09 MRP146/- (144 Pairs =  3 Box)
+5c. Purchases WITHOUT Sales (0): 
+5d. Non-zero stock items (0): 
+5e. Pur #89 CPL 1001 lines: AJ CPL 1001 S.GRN 05/08 MRP133/-; AJ CPL 87 DP.S.BLU 04/07 MRP133/-
+5f. Stock items missing size (4): AJ FITNESS 101 B.GREEN MRP144/-, AJ FITNESS PLUS 106 L.BRN MRP159/-, AJ PUB 452/9 08/10 KIDS MRP279/-, AJ SSL 5130/83 PEACH MRP699/-
+5g. Stock items spelling (1): AJ FEMINA NP 85 MEGENTA 05/08 MRP140/-
+5h. Ajanta missing items check: 1900429796=MISSING, 160007955=MISSING, Nov23-2L-Pmt=MISSING
+
+=== 6. RECENT PURCHASES (#100+) & SALES (SKIL-100+) & DEBIT/CREDIT NOTES (#10+) ===
+  Credit Note #10 | 20261117 | Ref: | M/S.SHREE FOOTWEAR | ₹6434 | Being 5% Cash Discount allowed on taxable value of October sales invoices (SKIL-057, SKIL-070, SKIL-073, SKIL-074, SKIL-075, SKIL-076) dt. 31-10-2026 amounting to Rs. 1,28,672.07.
+  Credit Note #11 | 20261117 | Ref: | M/s Sri Brundabana Enterprises, Rayagada | ₹4974 | Being 5% Cash Discount allowed on taxable value of October sales invoices (SKIL-059 to SKIL-061) dt. 26-10-2026 amounting to Rs. 99,478.78.
+  Credit Note #12 | 20261117 | Ref: | M/S SRI BRUNDABAN ENTERPRISES, MALKANGIRI | ₹4781 | Being 5% Cash Discount allowed on taxable value of September sales invoices (SKIL-048, SKIL-050, SKIL-052) dt. 30-09-2026 amounting to Rs. 95,621.23.
+  Debit Note #10 | 20261102 | Ref: | Ajanta Shoes India Pvt. Ltd. | ₹235 | Being rate difference rebate received from Ajanta Shoes on September 2026 purchases (invoices 1900412399 to 1900416912) as per Ajanta Credit Note #160007394 dt 02.11.2026.
+  Debit Note #11 | 20261102 | Ref: | Ajanta Shoes India Pvt. Ltd. | ₹1869 | Being rate difference rebate received from Ajanta Shoes on October 2026 purchases (invoices 1900422215 to 1900424231) as per Ajanta Credit Note #160007395 dt 02.11.2026.
+  Debit Note #12 | 20261118 | Ref: | Ajanta Shoes India Pvt. Ltd. | ₹59134 | Being 3.78% Retail Scheme discount received from Ajanta Shoes on October 2026 purchases (HW+FTW Retail Scheme) as per Ajanta Credit Note #160007483 dt 13.11.2026.
+  Purchase #100 | 20261123 | Ref:1900429266 | Ajanta Shoes India Pvt. Ltd. | ₹120891 | JYOTHI 25CTNS
+  Purchase #101 | 20261123 | Ref:1900429264 | Ajanta Shoes India Pvt. Ltd. | ₹59983 | DELIGHT 13CTNS
+  Purchase #102 | 20261125 | Ref:1900429720 | Ajanta Shoes India Pvt. Ltd. | ₹21870 | SF 5CTNS
+  Purchase #103 | 20261125 | Ref:1900429750 | Ajanta Shoes India Pvt. Ltd. | ₹32757 | SF 6 CTNS
+  Purchase #104 | 20261126 | Ref:1900430187 | Ajanta Shoes India Pvt. Ltd. | ₹46082 | SF 10 CTNS
+  Purchase #105 | 20261126 | Ref:1900430267 | Ajanta Shoes India Pvt. Ltd. | ₹20256 | SF 5 CTNS
+  Purchase #106 | 20261126 | Ref:1900430385 | Ajanta Shoes India Pvt. Ltd. | ₹72367 | SF 16 CTNS
+  Sales #SKIL-100 | 20261123 | Ref:1900429263 | SRI VENKATESWARA FOOTWEAR AND GENERAL | ₹32176 | SVFAG 7CTNS
+  Sales #SKIL-101 | 20261123 | Ref:1900429266 | JYOTHI FOOT WEAR | ₹120866 | JYOTHI 25CTNS
+  Sales #SKIL-102 | 20261123 | Ref:1900429264 | DELIGHT FOOT WEAR | ₹59971 | DELIGHT 13CTNS
+  Sales #SKIL-103 | 20261126 | Ref:1900430187 | M/S.SHREE FOOTWEAR | ₹46073 | SF 10 CTNS
+  Sales #SKIL-104 | 20261126 | Ref:1900430267 | M/S.SHREE FOOTWEAR | ₹20250 | SF 5 CTNS
+  Sales #SKIL-105 | 20261126 | Ref:1900430385 | M/S.SHREE FOOTWEAR | ₹72354 | SF 16 CTNS
+  Sales #SKIL-106 | 20261126 | Ref:1900429720 | M/S.SHREE FOOTWEAR | ₹22358 | SF 5CTNS
+  Sales #SKIL-107 | 20261126 | Ref:1900429750 | M/S.SHREE FOOTWEAR | ₹32493 | SF 6 CTNS

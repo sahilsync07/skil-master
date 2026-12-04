@@ -9,10 +9,10 @@
     "stateName": "Andhra Pradesh"
   },
   "lastMasterAlterId": 1082,
-  "lastStockAlterId": 1107,
-  "lastVoucherAlterId": 550,
-  "lastSyncTimestamp": "2026-11-30T12:43:17.722Z",
-  "totalSyncRuns": 43,
+  "lastStockAlterId": 1109,
+  "lastVoucherAlterId": 562,
+  "lastSyncTimestamp": "2026-12-04T04:03:11.640Z",
+  "totalSyncRuns": 45,
   "autoSyncEnabled": false,
   "autoSyncIntervalSec": 30
 }

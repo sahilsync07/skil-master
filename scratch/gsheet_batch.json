@@ -1,0 +1,22 @@
+[
+  {
+    "op": "write",
+    "range": "Sheet1!A2:I7",
+    "data": [
+      ["SKIL-108", "M/S.SHREE FOOTWEAR", 46352, "", "", 7, 38512, "Pending", "=IF(ISNUMBER(H2),G2-H2,G2)"],
+      ["SKIL-107", "M/S.SHREE FOOTWEAR", 46352, "", "", 6, 32493, "Pending", "=IF(ISNUMBER(H3),G3-H3,G3)"],
+      ["SKIL-106", "M/S.SHREE FOOTWEAR", 46352, "", "", 5, 22358, "Pending", "=IF(ISNUMBER(H4),G4-H4,G4)"],
+      ["SKIL-105", "M/S.SHREE FOOTWEAR", 46352, "", "", 16, 72354, "Pending", "=IF(ISNUMBER(H5),G5-H5,G5)"],
+      ["SKIL-104", "M/S.SHREE FOOTWEAR", 46352, "", "", 5, 20250, "Pending", "=IF(ISNUMBER(H6),G6-H6,G6)"],
+      ["SKIL-103", "M/S.SHREE FOOTWEAR", 46352, "", "", 10, 46073, "Pending", "=IF(ISNUMBER(H7),G7-H7,G7)"]
+    ]
+  },
+  {"op": "write", "range": "Sheet1!B10", "data": [["SRI VENKATESWARA FOOTWEAR AND GENERAL"]]},
+  {"op": "write", "range": "Sheet1!B12", "data": [["SRI VENKATESWARA FOOTWEAR AND GENERAL"]]},
+  {"op": "write", "range": "Sheet1!B13", "data": [["SRI VENKATESWARA FOOTWEAR AND GENERAL"]]},
+  {"op": "write", "range": "Sheet1!H52", "data": [[1858]]},
+  {"op": "write", "range": "Sheet1!H79", "data": [[219]]},
+  {"op": "write", "range": "Sheet1!H83", "data": [[202]]},
+  {"op": "write", "range": "Sheet1!H84", "data": [[898]]},
+  {"op": "write", "range": "Sheet1!H85", "data": [[1090]]}
+]

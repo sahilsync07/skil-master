@@ -4,7 +4,7 @@
     "name": "Ajanta Shoes India Pvt. Ltd.",
     "parent": "Sundry Creditors",
     "openingBalance": 0,
-    "closingBalance": 2496817.39,
+    "closingBalance": 2296817.39,
     "gstin": "19AAECB6793N1ZV",
     "state": "West Bengal",
     "email": "",
@@ -35,7 +35,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "2496817.39",
+        "#text": "2296817.39",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -94,7 +94,7 @@
     "name": "ALAKA SHOES",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": -361751,
+    "closingBalance": -261751,
     "gstin": "21IMKPS3071K1ZO",
     "state": "Odisha",
     "email": "",
@@ -125,7 +125,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-361751.00",
+        "#text": "-261751.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -688,7 +688,7 @@
     "name": "Eastern Power Electricity Charges",
     "parent": "Indirect Expenses",
     "openingBalance": 0,
-    "closingBalance": -1445.7,
+    "closingBalance": -1770.65,
     "gstin": "",
     "state": "Andhra Pradesh",
     "email": "",
@@ -715,7 +715,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-1445.70",
+        "#text": "-1770.65",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -904,7 +904,7 @@
     "name": "GST Sales",
     "parent": "Sales Accounts",
     "openingBalance": 0,
-    "closingBalance": 6529816.33,
+    "closingBalance": 6530066.46,
     "gstin": "",
     "state": "",
     "email": "",
@@ -927,7 +927,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "6529816.33",
+        "#text": "6530066.46",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -1663,7 +1663,7 @@
     "name": "M/S.SHREE FOOTWEAR",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": -831965,
+    "closingBalance": -632228,
     "gstin": "37AEBPP0086L1Z9",
     "state": "Andhra Pradesh",
     "email": "",
@@ -1698,7 +1698,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-831965.00",
+        "#text": "-632228.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2036,7 +2036,7 @@
     "name": "Nakkina Ravi Kumar Salary A/c",
     "parent": "Indirect Expenses",
     "openingBalance": 0,
-    "closingBalance": -25000,
+    "closingBalance": -40000,
     "gstin": "",
     "state": "Andhra Pradesh",
     "email": "",
@@ -2063,7 +2063,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-25000.00",
+        "#text": "-40000.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2104,7 +2104,7 @@
     "name": "Office Rent A/c",
     "parent": "Indirect Expenses",
     "openingBalance": 0,
-    "closingBalance": -30000,
+    "closingBalance": -37500,
     "gstin": "",
     "state": "Andhra Pradesh",
     "email": "",
@@ -2131,7 +2131,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-30000.00",
+        "#text": "-37500.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2172,7 +2172,7 @@
     "name": "Output CGST",
     "parent": "Duties & Taxes",
     "openingBalance": 0,
-    "closingBalance": 95140.59,
+    "closingBalance": 95146.84,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2195,7 +2195,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "95140.59",
+        "#text": "95146.84",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2289,7 +2289,7 @@
     "name": "Output SGST",
     "parent": "Duties & Taxes",
     "openingBalance": 0,
-    "closingBalance": 107276.59,
+    "closingBalance": 107282.84,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2312,7 +2312,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "107276.59",
+        "#text": "107282.84",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2349,7 +2349,7 @@
     "name": "Partner Renumeration - Sahil Kumar",
     "parent": "Indirect Expenses",
     "openingBalance": 0,
-    "closingBalance": -60000,
+    "closingBalance": -90000,
     "gstin": "",
     "state": "Andhra Pradesh",
     "email": "",
@@ -2376,7 +2376,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-60000.00",
+        "#text": "-90000.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2417,7 +2417,7 @@
     "name": "Profit & Loss A/c",
     "parent": "Primary",
     "openingBalance": 0,
-    "closingBalance": 161267.59,
+    "closingBalance": 108693.14,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2440,7 +2440,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "161267.59",
+        "#text": "108693.14",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2530,7 +2530,7 @@
     "name": "Round Off -(+/-)",
     "parent": "Indirect Expenses",
     "openingBalance": 0,
-    "closingBalance": -5.45,
+    "closingBalance": -5.08,
     "gstin": "",
     "state": "Andhra Pradesh",
     "email": "",
@@ -2557,7 +2557,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-5.45",
+        "#text": "-5.08",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -3198,7 +3198,7 @@
     "name": "SRI SHARVANI TRADERS",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": -758038,
+    "closingBalance": -558038,
     "gstin": "37ARWPY2407N1ZR",
     "state": "Andhra Pradesh",
     "email": "",
@@ -3233,7 +3233,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-758038.00",
+        "#text": "-558038.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -3463,7 +3463,7 @@
     "name": "Union Bank Current A/c",
     "parent": "Bank Accounts",
     "openingBalance": 0,
-    "closingBalance": -127328.3,
+    "closingBalance": -174503.35,
     "gstin": "",
     "state": "Andhra Pradesh",
     "email": "",
@@ -3490,7 +3490,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-127328.30",
+        "#text": "-174503.35",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -3542,7 +3542,7 @@
     "name": "XPANIA FOOTCARE LLP",
     "parent": "Sundry Creditors",
     "openingBalance": 0,
-    "closingBalance": 600089,
+    "closingBalance": 400089,
     "gstin": "32AAAFX4582E1ZB",
     "state": "Kerala",
     "email": "",
@@ -3577,7 +3577,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "600089.00",
+        "#text": "400089.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
