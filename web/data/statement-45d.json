@@ -3,11 +3,11 @@
     "company": "SKIL LIFESTYLE LLP",
     "location": "Rayagada, Odisha",
     "group": "Sundry Debtors",
-    "periodStartIso": "2026-10-20",
-    "periodEndIso": "2026-12-04",
-    "periodLabel": "20/10/2026 to 04/12/2026",
+    "periodStartIso": "2026-10-21",
+    "periodEndIso": "2026-12-05",
+    "periodLabel": "21/10/2026 to 05/12/2026",
     "durationDays": 45,
-    "generatedAt": "2026-12-04T04:56:01.980Z",
+    "generatedAt": "2026-12-05T04:01:47.044Z",
     "rows": [
       {
         "partyName": "M/S.SHREE FOOTWEAR",
@@ -243,9 +243,17 @@
             "amount": 22118,
             "cartons": 4,
             "narration": "SF 4CTNS"
+          },
+          {
+            "date": "2026-12-02",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-114",
+            "amount": 91980,
+            "cartons": 13,
+            "narration": "SF 13 CTNS CUBIX"
           }
         ],
-        "billsTotal45d": 927922,
+        "billsTotal45d": 1019902,
         "payments45d": [
           {
             "date": "2026-11-17",
@@ -273,7 +281,7 @@
           }
         ],
         "paymentsTotal45d": 406434,
-        "closingBalance": 632228
+        "closingBalance": 724208
       },
       {
         "partyName": "SRI SHARVANI TRADERS",
@@ -591,6 +599,30 @@
         ],
         "paymentsTotal45d": 300000,
         "closingBalance": 261751
+      },
+      {
+        "partyName": "VENKATESWARA TRADERS - PARAMOUNT FOOTWEAR",
+        "city": "Andhra Pradesh",
+        "state": "Andhra Pradesh",
+        "gstin": "37AITPY3095L2Z1",
+        "mobile": "",
+        "openingBalance": 0,
+        "openingBills": [],
+        "openingBillsSum": 0,
+        "bills45d": [
+          {
+            "date": "2026-12-04",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-115",
+            "amount": 206785,
+            "cartons": null,
+            "narration": "PARAMOUNT 25 CB XPANIA"
+          }
+        ],
+        "billsTotal45d": 206785,
+        "payments45d": [],
+        "paymentsTotal45d": 0,
+        "closingBalance": 206785
       },
       {
         "partyName": "K G N FOOTWARE",
@@ -1190,11 +1222,11 @@
     "company": "SKIL LIFESTYLE LLP",
     "location": "Rayagada, Odisha",
     "group": "Sundry Creditors",
-    "periodStartIso": "2026-10-20",
-    "periodEndIso": "2026-12-04",
-    "periodLabel": "20/10/2026 to 04/12/2026",
+    "periodStartIso": "2026-10-21",
+    "periodEndIso": "2026-12-05",
+    "periodLabel": "21/10/2026 to 05/12/2026",
     "durationDays": 45,
-    "generatedAt": "2026-12-04T04:56:01.982Z",
+    "generatedAt": "2026-12-05T04:01:47.045Z",
     "rows": [
       {
         "partyName": "Ajanta Shoes India Pvt. Ltd.",
@@ -1759,8 +1791,17 @@
           }
         ],
         "openingBillsSum": 800089,
-        "bills45d": [],
-        "billsTotal45d": 0,
+        "bills45d": [
+          {
+            "date": "2026-12-04",
+            "voucherType": "Purchase",
+            "voucherNumber": "114",
+            "amount": 206781,
+            "cartons": null,
+            "narration": "PARAMOUNT 25 CB XPANIA"
+          }
+        ],
+        "billsTotal45d": 206781,
         "payments45d": [
           {
             "date": "2026-10-22",
@@ -1788,7 +1829,7 @@
           }
         ],
         "paymentsTotal45d": 400000,
-        "closingBalance": 400089
+        "closingBalance": 606870
       },
       {
         "partyName": "Cubix Footcare",
@@ -1831,12 +1872,20 @@
             "amount": 77156,
             "cartons": 15,
             "narration": "FAMOUS 15CTNS"
+          },
+          {
+            "date": "2026-12-02",
+            "voucherType": "Purchase",
+            "voucherNumber": "113",
+            "amount": 91654,
+            "cartons": 13,
+            "narration": "SF 13CTNS CUBIX"
           }
         ],
-        "billsTotal45d": 317327,
+        "billsTotal45d": 408981,
         "payments45d": [],
         "paymentsTotal45d": 0,
-        "closingBalance": 317327
+        "closingBalance": 408981
       }
     ]
   }

@@ -436,7 +436,7 @@
     "name": "Cubix Footcare",
     "parent": "Sundry Creditors",
     "openingBalance": 0,
-    "closingBalance": 317327,
+    "closingBalance": 408981,
     "gstin": "32AANFC7817J1Z8",
     "state": "Kerala",
     "email": "",
@@ -471,7 +471,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "317327.00",
+        "#text": "408981.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -847,7 +847,7 @@
     "name": "GST Purchase",
     "parent": "Purchase Accounts",
     "openingBalance": 0,
-    "closingBalance": -6475778.02,
+    "closingBalance": -6760001.66,
     "gstin": "",
     "state": "",
     "email": "",
@@ -870,7 +870,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-6475778.02",
+        "#text": "-6760001.66",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -904,7 +904,7 @@
     "name": "GST Sales",
     "parent": "Sales Accounts",
     "openingBalance": 0,
-    "closingBalance": 6530066.46,
+    "closingBalance": 6814604.29,
     "gstin": "",
     "state": "",
     "email": "",
@@ -927,7 +927,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "6530066.46",
+        "#text": "6814604.29",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -1079,7 +1079,7 @@
     "name": "Input IGST",
     "parent": "Current Assets",
     "openingBalance": 0,
-    "closingBalance": -304963.14,
+    "closingBalance": -319174.36,
     "gstin": "",
     "state": "",
     "email": "",
@@ -1102,7 +1102,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-304963.14",
+        "#text": "-319174.36",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -1663,7 +1663,7 @@
     "name": "M/S.SHREE FOOTWEAR",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": -632228,
+    "closingBalance": -724208,
     "gstin": "37AEBPP0086L1Z9",
     "state": "Andhra Pradesh",
     "email": "",
@@ -1698,7 +1698,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-632228.00",
+        "#text": "-724208.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2172,7 +2172,7 @@
     "name": "Output CGST",
     "parent": "Duties & Taxes",
     "openingBalance": 0,
-    "closingBalance": 95146.84,
+    "closingBalance": 102260.25,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2195,7 +2195,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "95146.84",
+        "#text": "102260.25",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2289,7 +2289,7 @@
     "name": "Output SGST",
     "parent": "Duties & Taxes",
     "openingBalance": 0,
-    "closingBalance": 107282.84,
+    "closingBalance": 114396.25,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2312,7 +2312,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "107282.84",
+        "#text": "114396.25",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2417,7 +2417,7 @@
     "name": "Profit & Loss A/c",
     "parent": "Primary",
     "openingBalance": 0,
-    "closingBalance": 108693.14,
+    "closingBalance": 109007.54,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2440,7 +2440,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "108693.14",
+        "#text": "109007.54",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2530,7 +2530,7 @@
     "name": "Round Off -(+/-)",
     "parent": "Indirect Expenses",
     "openingBalance": 0,
-    "closingBalance": -5.08,
+    "closingBalance": -4.87,
     "gstin": "",
     "state": "Andhra Pradesh",
     "email": "",
@@ -2557,7 +2557,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-5.08",
+        "#text": "-4.87",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -3538,11 +3538,99 @@
     }
   },
   {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000039e",
+    "name": "VENKATESWARA TRADERS - PARAMOUNT FOOTWEAR",
+    "parent": "Sundry Debtors",
+    "openingBalance": 0,
+    "closingBalance": -206785,
+    "gstin": "37AITPY3095L2Z1",
+    "state": "Andhra Pradesh",
+    "email": "",
+    "mobile": "",
+    "phone": "",
+    "pincode": "",
+    "address": "OPP. HANUMAN DIGITALS, SHOP NO. 1, D.NO.6-7-35, 7TH LANE 1ST CROSS, ARUNDELPET, GUNTUR, ANDHRA PRADESH - 522002",
+    "alterId": 1144,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000039e",
+        "@_TYPE": "String"
+      },
+      "PRIORSTATENAME": {
+        "#text": "Andhra Pradesh",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "Sundry Debtors",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1144",
+        "@_TYPE": "Number"
+      },
+      "CLOSINGBALANCE": {
+        "#text": "-206785.00",
+        "@_TYPE": "Amount"
+      },
+      "OPENINGBALANCE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "VENKATESWARA TRADERS - PARAMOUNT FOOTWEAR",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "LEDGSTREGDETAILS.LIST": {
+        "APPLICABLEFROM": "20260401",
+        "GSTREGISTRATIONTYPE": "Regular",
+        "TRANSPORTERID": "",
+        "STATE": "",
+        "PLACEOFSUPPLY": "Andhra Pradesh",
+        "GSTIN": "37AITPY3095L2Z1",
+        "ISOTHTERRITORYASSESSEE": "",
+        "CONSIDERPURCHASEFOREXPORT": "",
+        "ISTRANSPORTER": "",
+        "ISCOMMONPARTY": ""
+      },
+      "LEDMAILINGDETAILS.LIST": {
+        "ADDRESS.LIST": {
+          "ADDRESS": [
+            "OPP. HANUMAN DIGITALS, SHOP NO. 1",
+            "D.NO.6-7-35, 7TH LANE 1ST CROSS",
+            "ARUNDELPET, GUNTUR",
+            "ANDHRA PRADESH - 522002"
+          ],
+          "@_TYPE": "String"
+        },
+        "APPLICABLEFROM": "20260401",
+        "PINCODE": "",
+        "MAILINGNAME": "VENKATESWARA TRADERS - PARAMOUNT FOOTWEAR",
+        "STATE": "Andhra Pradesh",
+        "CITY": "",
+        "COUNTRY": "India"
+      },
+      "CONTACTDETAILS.LIST": {
+        "NAME": "Primary Mobile No.",
+        "PHONENUMBER": "",
+        "COUNTRYISDCODE": "+91",
+        "ISDEFAULTWHATSAPPNUM": "Yes"
+      },
+      "@_NAME": "VENKATESWARA TRADERS - PARAMOUNT FOOTWEAR",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000001a7",
     "name": "XPANIA FOOTCARE LLP",
     "parent": "Sundry Creditors",
     "openingBalance": 0,
-    "closingBalance": 400089,
+    "closingBalance": 606870,
     "gstin": "32AAAFX4582E1ZB",
     "state": "Kerala",
     "email": "",
@@ -3577,7 +3665,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "400089.00",
+        "#text": "606870.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {

@@ -39,11 +39,19 @@ window.skilTriggerPrint = function(jobName = 'SKIL_Master_Statement') {
   }
 };
 
-// Universal Smart PDF Opener
+// Universal Smart PDF Opener & Direct Downloader
+function buildEncodedDocPath(filePath) {
+  return String(filePath || '')
+    .replace(/^\.?\//, '')
+    .split('/')
+    .map(seg => encodeURIComponent(seg))
+    .join('/');
+}
+
 window.openPdfDocument = function(filePath, title = 'Document') {
   if (!filePath) return;
-  const cleanPath = filePath.replace(/^\.?\//, '');
-  const webUrl = `${GITHUB_RAW_BASE}/${cleanPath}`;
+  const encodedPath = buildEncodedDocPath(filePath);
+  const webUrl = `${GITHUB_RAW_BASE}/${encodedPath}`;
 
   if (window.AndroidPdf && typeof window.AndroidPdf.openPdf === 'function') {
     window.AndroidPdf.openPdf(webUrl);
@@ -51,6 +59,51 @@ window.openPdfDocument = function(filePath, title = 'Document') {
   }
   const gdriveViewerUrl = `https://docs.google.com/viewer?url=${encodeURIComponent(webUrl)}&embedded=false`;
   window.open(gdriveViewerUrl, '_blank');
+};
+
+window.downloadPdfDocument = async function(filePath, filename = '') {
+  if (!filePath) return;
+  const cleanPath = String(filePath).replace(/^\.?\//, '');
+  const encodedPath = buildEncodedDocPath(cleanPath);
+  const targetName = filename || cleanPath.split('/').pop() || 'SKIL_Document.pdf';
+  const localUrl = `./${encodedPath}`;
+  const remoteUrl = `${GITHUB_RAW_BASE}/${encodedPath}`;
+
+  const isCapacitorNative = Boolean(
+    window.Capacitor?.isNativePlatform?.() ||
+    window.location.protocol === 'capacitor:' ||
+    window.location.protocol === 'file:'
+  );
+
+  if (isCapacitorNative && window.AndroidPdf) {
+    if (typeof window.AndroidPdf.downloadPdf === 'function') {
+      window.AndroidPdf.downloadPdf(remoteUrl, targetName);
+      return;
+    }
+    if (typeof window.AndroidPdf.openPdf === 'function') {
+      window.AndroidPdf.openPdf(remoteUrl);
+      return;
+    }
+  }
+
+  for (const url of (isCapacitorNative ? [remoteUrl] : [localUrl, remoteUrl])) {
+    try {
+      const res = await fetch(url);
+      if (!res.ok) continue;
+      const blob = await res.blob();
+      const objUrl = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = objUrl;
+      a.download = targetName;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(objUrl), 2000);
+      return;
+    } catch {}
+  }
+
+  window.open(remoteUrl, '_blank');
 };
 
 // Mapped Supplier Invoices Manifest
@@ -96,33 +149,71 @@ const INVOICE_PDF_MAP = {
   ajanta_99: 'documents/ajanta/099 - 1900429263 - SVF Sompeta - 23-11-26.pdf',
   ajanta_100: 'documents/ajanta/100 - 1900429266 - Jyothi Anakapalli - 23-11-26.pdf',
   ajanta_101: 'documents/ajanta/101 - 1900429264 - Delight VZM - 23-11-26.pdf',
+  ajanta_102: 'documents/ajanta/102 - 1900429720 - SF SKLM - 25-11-26.pdf',
+  ajanta_103: 'documents/ajanta/103 - 1900429750 - SF SKLM - 25-11-26.pdf',
   ajanta_104: 'documents/ajanta/104 - 1900430187 - SF SKLM - 26-11-26.pdf',
   ajanta_105: 'documents/ajanta/105 - 1900430267 - SF SKLM - 26-11-26.pdf',
   ajanta_106: 'documents/ajanta/106 - 1900430385 - SF SKLM - 26-11-26.pdf',
   ajanta_107: 'documents/ajanta/107 - 1900429796 - SF SKLM - 25-11-26.pdf',
+  ajanta_108: 'documents/ajanta/108 - 1900431201 - SVF Sompeta - 28-11-26.pdf',
+  ajanta_109: 'documents/ajanta/109 - 1900431416 - Jyothi Anakapalli - 28-11-26.pdf',
+  ajanta_110: 'documents/ajanta/110 - 1900432232 - SF SKLM - 30-11-26.pdf',
+  ajanta_111: 'documents/ajanta/111 - 1900432196 - SF SKLM - 30-11-26.pdf',
+  ajanta_112: 'documents/ajanta/112 - 1900432212 - SF SKLM - 30-11-26.pdf',
   xpania_23: 'documents/xpania/023 - XPL-2041-26-27 - Sushila JSG - 09-09-26.pdf',
   xpania_35: 'documents/xpania/035 - XPL-2140-26-27 - Mahavir DNKL - 19-09-26.pdf',
   xpania_54: 'documents/xpania/054 - XPL-2327-26-27 - Mahavir DNKL - 08-10-26.pdf',
   xpania_55: 'documents/xpania/055 - XPL-2367-26-27 - Shree Aditya VZM - 10-10-26.pdf',
   xpania_56: 'documents/xpania/056 - XPL-2366-26-27 - Rajan Jajpur - 10-10-26.pdf',
   xpania_57: 'documents/xpania/057 - XPL-2369-26-27 - Shree Aditya VZM - 12-10-26.pdf',
+  xpania_114: 'documents/xpania/114 - XPL-2943-26-27 - Paramount GNT - 04-12-26.pdf',
   cubix_58: 'documents/cubix/058 - 2026-27-2155 - Famous VZM - 21-10-26.pdf',
   cubix_77: 'documents/cubix/077 - 2026-27-2383 - SF SKLM - 09-11-26.pdf',
   cubix_86: 'documents/cubix/086 - 2026-27-2420 - SF SKLM - 14-11-26.pdf',
-  cubix_90: 'documents/cubix/090 - 2026-27-2459 - Famous VZM - 19-11-26.pdf'
+  cubix_90: 'documents/cubix/090 - 2026-27-2459 - Famous VZM - 19-11-26.pdf',
+  cubix_113: 'documents/cubix/113 - 2026-27-2595 - SF SKLM - 02-12-26.pdf'
 };
 
-window.openInvoicePdf = function(vchNo, supplier = '') {
+function resolveInvoicePdfPath(vchNo, supplier = '') {
   const s = (supplier || '').toLowerCase();
   const sKey = s.includes('cubix') ? 'cubix' : (s.includes('xpania') ? 'xpania' : 'ajanta');
   const num = parseInt(String(vchNo).replace(/\D/g, ''), 10);
-  const path = INVOICE_PDF_MAP[`${sKey}_${num}`];
+  return INVOICE_PDF_MAP[`${sKey}_${num}`] || null;
+}
+
+window.openInvoicePdf = function(vchNo, supplier = '') {
+  const path = resolveInvoicePdfPath(vchNo, supplier);
   if (path) {
     window.openPdfDocument(path, `${supplier} Bill #${vchNo}`);
   } else {
     alert(`PDF for ${supplier || 'Supplier'} voucher #${vchNo} is not uploaded yet.`);
   }
 };
+
+window.downloadInvoicePdf = function(vchNo, supplier = '') {
+  const path = resolveInvoicePdfPath(vchNo, supplier);
+  if (path) {
+    window.downloadPdfDocument(path);
+  } else {
+    alert(`PDF for ${supplier || 'Supplier'} voucher #${vchNo} is not uploaded yet.`);
+  }
+};
+
+async function loadInvoiceManifest() {
+  const urls = [`./documents/invoice-manifest.json?v=${Date.now()}`, `${GITHUB_RAW_BASE}/documents/invoice-manifest.json?v=${Date.now()}`];
+  for (const url of urls) {
+    try {
+      const res = await fetch(url, { cache: 'no-cache' });
+      if (res.ok) {
+        const data = await res.json();
+        if (data && typeof data === 'object') {
+          Object.assign(INVOICE_PDF_MAP, data);
+          return;
+        }
+      }
+    } catch {}
+  }
+}
 
 // Formatting Helpers
 function formatINR(val, includePaisa = false) {
@@ -465,7 +556,8 @@ async function refreshAllData() {
       smartFetch('/api/data/ledgers?limit=500', 'ledgers.json'),
       smartFetch('/api/daybook/notes', 'daybook-notes.json'),
       smartFetch('/api/data/statement-45d', 'statement-45d.json'),
-      smartFetch('/api/data/ledger-data', 'ledger-data.json')
+      smartFetch('/api/data/ledger-data', 'ledger-data.json'),
+      loadInvoiceManifest()
     ]);
 
     state.status = statusRes;
@@ -2645,8 +2737,8 @@ function renderSuppliersView() {
         <td style="color:#64748B;">${escapeHtml(v.reference || '—')}</td>
         <td style="text-align:right;font-weight:800;">${formatINR(v.amount)}</td>
         <td style="max-width:220px;font-size:11.5px;color:#64748B;">${escapeHtml(v.narration || '—')}</td>
-        <td style="text-align:center;">
-          ${pdfKey ? `<button class="btn-download-sm" style="background:#0F172A;color:#fff;border:none;" onclick="openInvoicePdf('${escapeJsStr(v.voucherNumber)}', '${escapeJsStr(v.partyName)}')">PDF</button>` : '—'}
+        <td style="text-align:center;white-space:nowrap;">
+          ${pdfKey ? `<div style="display:inline-flex;gap:4px;align-items:center;"><button class="btn-download-sm" style="background:#0F172A;color:#fff;border:none;" onclick="openInvoicePdf('${escapeJsStr(v.voucherNumber)}', '${escapeJsStr(v.partyName)}')" title="View PDF">View</button><button class="btn-download-sm" style="background:#0284C7;color:#fff;border:none;" onclick="downloadInvoicePdf('${escapeJsStr(v.voucherNumber)}', '${escapeJsStr(v.partyName)}')" title="Download PDF">↓ PDF</button></div>` : '—'}
         </td>
       </tr>
     `;
@@ -2668,7 +2760,7 @@ function renderSuppliersView() {
           </div>
         </div>
         ${v.reference || v.narration ? `<div style="font-size:11.5px;color:#64748B;margin-top:6px;">${escapeHtml([v.reference, v.narration].filter(Boolean).join(' • '))}</div>` : ''}
-        ${pdfKey ? `<div style="margin-top:8px;"><button class="btn-download-sm" style="background:#0F172A;color:#fff;border:none;" onclick="openInvoicePdf('${escapeJsStr(v.voucherNumber)}', '${escapeJsStr(v.partyName)}')">View Invoice PDF</button></div>` : ''}
+        ${pdfKey ? `<div style="margin-top:8px;display:flex;gap:8px;"><button class="btn-download-sm" style="background:#0F172A;color:#fff;border:none;" onclick="openInvoicePdf('${escapeJsStr(v.voucherNumber)}', '${escapeJsStr(v.partyName)}')">View PDF</button><button class="btn-download-sm" style="background:#0284C7;color:#fff;border:none;" onclick="downloadInvoicePdf('${escapeJsStr(v.voucherNumber)}', '${escapeJsStr(v.partyName)}')">Download PDF</button></div>` : ''}
       </div>
     `;
   }).join('');

@@ -50,6 +50,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ 77120 GRAPE 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000382",
+    "name": "AJ 77120 GRAPE 05/09 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1114,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000382",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1114",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ 77120 GRAPE 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ 77120 GRAPE 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ ANOMA 02 CYAN 05/07 MRP155/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000000eb",
     "name": "AJ ANOMA 02 CYAN 05/07 MRP155/-",
@@ -25958,6 +26009,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "CB 21562 CREAM 05/09 MRP339/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000381",
+    "name": "CB 21562 CREAM 05/09 MRP339/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1113,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000381",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1113",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 21562 CREAM 05/09 MRP339/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 21562 CREAM 05/09 MRP339/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "CB 21576 BLACK 05/09 MRP329/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000002ef",
     "name": "CB 21576 BLACK 05/09 MRP329/-",
@@ -26264,6 +26366,210 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "CB 21607 CREAM 05/09 MRP359/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000380",
+    "name": "CB 21607 CREAM 05/09 MRP359/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1112,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000380",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1112",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 21607 CREAM 05/09 MRP359/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 21607 CREAM 05/09 MRP359/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 24129 GRN 04/08 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037e",
+    "name": "CB 24129 GRN 04/08 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1110,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037e",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1110",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 24129 GRN 04/08 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 24129 GRN 04/08 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 24511 GRP 04/08 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037f",
+    "name": "CB 24511 GRP 04/08 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1111,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037f",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1111",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 24511 GRP 04/08 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 24511 GRP 04/08 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 24518 BLACK 04/08 MRP461/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000387",
+    "name": "CB 24518 BLACK 04/08 MRP461/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1119,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000387",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1119",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 24518 BLACK 04/08 MRP461/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 24518 BLACK 04/08 MRP461/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "CB 24521 BISCUIT 04/08 MRP429/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000319",
     "name": "CB 24521 BISCUIT 04/08 MRP429/-",
@@ -26519,6 +26825,108 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "CB 50111 BLACK 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000384",
+    "name": "CB 50111 BLACK 05/09 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1116,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000384",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1116",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 50111 BLACK 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 50111 BLACK 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 50111 PURPLE 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000385",
+    "name": "CB 50111 PURPLE 05/09 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1117,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000385",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1117",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 50111 PURPLE 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 50111 PURPLE 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "CB 50291 BLACK 05/09 MRP359/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000271",
     "name": "CB 50291 BLACK 05/09 MRP359/-",
@@ -26669,6 +27077,57 @@
         }
       },
       "@_NAME": "CB 50433 FOSSIL 05/09 MRP349/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 55503 TAN 06/10 MRP449/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000388",
+    "name": "CB 55503 TAN 06/10 MRP449/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1120,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000388",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1120",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 55503 TAN 06/10 MRP449/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 55503 TAN 06/10 MRP449/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -27026,6 +27485,57 @@
         }
       },
       "@_NAME": "CB 69001 BROWN 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 69011 PINK 05/09 MRP369/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000389",
+    "name": "CB 69011 PINK 05/09 MRP369/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1121,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000389",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1121",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 69011 PINK 05/09 MRP369/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 69011 PINK 05/09 MRP369/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -27488,6 +27998,159 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "CB 77100 GRAPE 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000383",
+    "name": "CB 77100 GRAPE 05/09 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1115,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000383",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1115",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 77100 GRAPE 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 77100 GRAPE 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 77104 GRAPE 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000386",
+    "name": "CB 77104 GRAPE 05/09 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1118,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000386",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1118",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 77104 GRAPE 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 77104 GRAPE 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP 0807 PINK 05/09 MRP419/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000396",
+    "name": "XP 0807 PINK 05/09 MRP419/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1136,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000396",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1136",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP 0807 PINK 05/09 MRP419/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP 0807 PINK 05/09 MRP419/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "XP 12A4 PISTA 05/09 MRP479/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000266",
     "name": "XP 12A4 PISTA 05/09 MRP479/-",
@@ -27587,6 +28250,108 @@
         }
       },
       "@_NAME": "XP 1819 E BLUE 05/08 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP 1940 BEIGE 06/09 MRP389/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000395",
+    "name": "XP 1940 BEIGE 06/09 MRP389/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1135,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000395",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1135",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP 1940 BEIGE 06/09 MRP389/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP 1940 BEIGE 06/09 MRP389/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP 1940 PEACH 06/09 MRP389/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000394",
+    "name": "XP 1940 PEACH 06/09 MRP389/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1134,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000394",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1134",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP 1940 PEACH 06/09 MRP389/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP 1940 PEACH 06/09 MRP389/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -27692,6 +28457,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "XP 24031 SILVER 05/09 MRP299/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000398",
+    "name": "XP 24031 SILVER 05/09 MRP299/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1138,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000398",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1138",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP 24031 SILVER 05/09 MRP299/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP 24031 SILVER 05/09 MRP299/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "XP 3301 BLACK 06/09 MRP339/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000025f",
     "name": "XP 3301 BLACK 06/09 MRP339/-",
@@ -27791,6 +28607,108 @@
         }
       },
       "@_NAME": "XP 3302 PEACH 06/09 MRP319/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP 411 BROWN 05/09 MRP349/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000399",
+    "name": "XP 411 BROWN 05/09 MRP349/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1139,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000399",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1139",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP 411 BROWN 05/09 MRP349/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP 411 BROWN 05/09 MRP349/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP 70000 MULTY BLUE 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000038a",
+    "name": "XP 70000 MULTY BLUE 05/09 MRP399/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1122,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000038a",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1122",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP 70000 MULTY BLUE 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP 70000 MULTY BLUE 05/09 MRP399/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -27995,6 +28913,57 @@
         }
       },
       "@_NAME": "XP 80015 BLACK 05/09 MRP349/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP 80019 BLACK 10/12 MRP389/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000390",
+    "name": "XP 80019 BLACK 10/12 MRP389/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1128,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000390",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1128",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP 80019 BLACK 10/12 MRP389/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP 80019 BLACK 10/12 MRP389/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -29681,6 +30650,108 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "XP AIDA 29008 MEHANDI 02/05 MRP409/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000039c",
+    "name": "XP AIDA 29008 MEHANDI 02/05 MRP409/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1142,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000039c",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1142",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP AIDA 29008 MEHANDI 02/05 MRP409/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP AIDA 29008 MEHANDI 02/05 MRP409/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP AIDA 29008 MEHANDI 11/01 MRP389/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000039b",
+    "name": "XP AIDA 29008 MEHANDI 11/01 MRP389/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1141,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000039b",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1141",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP AIDA 29008 MEHANDI 11/01 MRP389/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP AIDA 29008 MEHANDI 11/01 MRP389/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "XP AIDA 420 CREAM 05/09 MRP399/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000261",
     "name": "XP AIDA 420 CREAM 05/09 MRP399/-",
@@ -29729,6 +30800,108 @@
         }
       },
       "@_NAME": "XP AIDA 420 CREAM 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP AIDA 424 GREEN 05/09 MRP359/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000397",
+    "name": "XP AIDA 424 GREEN 05/09 MRP359/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1137,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000397",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1137",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP AIDA 424 GREEN 05/09 MRP359/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP AIDA 424 GREEN 05/09 MRP359/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP AIDA 424 MAROON 05/09 MRP359/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000039a",
+    "name": "XP AIDA 424 MAROON 05/09 MRP359/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1140,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000039a",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1140",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP AIDA 424 MAROON 05/09 MRP359/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP AIDA 424 MAROON 05/09 MRP359/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -30089,6 +31262,108 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "XP C222 CREAM 01/04 MRP359/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000038c",
+    "name": "XP C222 CREAM 01/04 MRP359/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1124,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000038c",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1124",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP C222 CREAM 01/04 MRP359/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP C222 CREAM 01/04 MRP359/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP C222 CREAM 10/13 MRP349/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000038b",
+    "name": "XP C222 CREAM 10/13 MRP349/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1123,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000038b",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1123",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP C222 CREAM 10/13 MRP349/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP C222 CREAM 10/13 MRP349/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "XP C228 LAVENDER 05/09 MRP349/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000264",
     "name": "XP C228 LAVENDER 05/09 MRP349/-",
@@ -30341,6 +31616,108 @@
         }
       },
       "@_NAME": "XP C234 GREY 05/09 MRP349/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP C234 PISTA 01/04 MRP319/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000038d",
+    "name": "XP C234 PISTA 01/04 MRP319/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1125,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000038d",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1125",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP C234 PISTA 01/04 MRP319/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP C234 PISTA 01/04 MRP319/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP C234 PISTA 10/13 MRP309/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000039d",
+    "name": "XP C234 PISTA 10/13 MRP309/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1143,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000039d",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1143",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP C234 PISTA 10/13 MRP309/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP C234 PISTA 10/13 MRP309/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -30752,6 +32129,108 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "XP C 267 BEIGE 01/04 MRP339/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000392",
+    "name": "XP C 267 BEIGE 01/04 MRP339/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1131,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000392",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1131",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP C 267 BEIGE 01/04 MRP339/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP C 267 BEIGE 01/04 MRP339/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP C 267 BEIGE 10/13 MRP329/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000391",
+    "name": "XP C 267 BEIGE 10/13 MRP329/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1132,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000391",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1132",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP C 267 BEIGE 10/13 MRP329/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP C 267 BEIGE 10/13 MRP329/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "XP D16 BISCUIT 01/04 MRP389/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000001b3",
     "name": "XP D16 BISCUIT 01/04 MRP389/-",
@@ -31109,6 +32588,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "XP E 51 GREY 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000038e",
+    "name": "XP E 51 GREY 05/09 MRP399/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1126,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000038e",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1126",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP E 51 GREY 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP E 51 GREY 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "XP J 150 PEACH 05/09 MRP399/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000001ed",
     "name": "XP J 150 PEACH 05/09 MRP399/-",
@@ -31211,6 +32741,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "XP N C 01 BROWN 05/09 MRP339/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000038f",
+    "name": "XP N C 01 BROWN 05/09 MRP339/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1129,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000038f",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1129",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP N C 01 BROWN 05/09 MRP339/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP N C 01 BROWN 05/09 MRP339/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "XP S009 BLACK 05/08 MRP399/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000001b2",
     "name": "XP S009 BLACK 05/08 MRP399/-",
@@ -31310,6 +32891,57 @@
         }
       },
       "@_NAME": "XP W09 BROWN 10/12 MRP419/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP W11 GREY 10/12 NRP419/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000393",
+    "name": "XP W11 GREY 10/12 NRP419/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1133,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000393",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1133",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP W11 GREY 10/12 NRP419/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP W11 GREY 10/12 NRP419/-",
       "@_RESERVEDNAME": ""
     }
   },

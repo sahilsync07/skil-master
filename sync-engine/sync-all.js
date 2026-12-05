@@ -131,6 +131,27 @@ async function syncAll(options = {}) {
     console.log(`   ✓ Updated: ${path.relative(ROOT, dir)}`);
   });
 
+  // 7a. Auto-generate Supplier Invoice PDF Manifest for Web & Android App
+  const invoiceManifest = {};
+  const docsBase = path.join(ROOT, 'web', 'documents');
+  for (const brand of ['ajanta', 'xpania', 'cubix']) {
+    const brandDir = path.join(docsBase, brand);
+    if (!fs.existsSync(brandDir)) continue;
+    for (const file of fs.readdirSync(brandDir).sort()) {
+      const m = file.match(/^(\d{1,4})\s*-\s*.*\.pdf$/i);
+      if (m) {
+        invoiceManifest[`${brand}_${parseInt(m[1], 10)}`] = `documents/${brand}/${file}`;
+      }
+    }
+  }
+  const manifestJson = JSON.stringify(invoiceManifest, null, 2);
+  [
+    path.join(ROOT, 'web', 'documents', 'invoice-manifest.json'),
+    path.join(ROOT, 'android-app', 'www', 'documents', 'invoice-manifest.json'),
+    path.join(__dirname, 'public', 'documents', 'invoice-manifest.json')
+  ].forEach(p => safeWriteFile(p, manifestJson));
+  console.log(`   ✓ Updated invoice-manifest.json (${Object.keys(invoiceManifest).length} supplier PDFs mapped)`);
+
   // 7b. Regenerate Nested Party Ledger Master (ledger-data.json) & 45-Day Statement (statement-45d.json) from live Tally snapshots
   const ledgerMaster = generateLedgerData({ vouchers, ledgers, writeFiles: true });
   console.log(`   ✓ Updated ledger-data.json (${ledgerMaster.summary.totalLedgers} ledgers, ${ledgerMaster.summary.totalSalesBillsActive} active sales bills)`);
