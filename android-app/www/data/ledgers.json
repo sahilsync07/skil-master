@@ -4,7 +4,7 @@
     "name": "Ajanta Shoes India Pvt. Ltd.",
     "parent": "Sundry Creditors",
     "openingBalance": 0,
-    "closingBalance": 2296817.39,
+    "closingBalance": 2339257.39,
     "gstin": "19AAECB6793N1ZV",
     "state": "West Bengal",
     "email": "",
@@ -35,7 +35,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "2296817.39",
+        "#text": "2339257.39",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -847,7 +847,7 @@
     "name": "GST Purchase",
     "parent": "Purchase Accounts",
     "openingBalance": 0,
-    "closingBalance": -6760001.66,
+    "closingBalance": -6800420.12,
     "gstin": "",
     "state": "",
     "email": "",
@@ -870,7 +870,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-6760001.66",
+        "#text": "-6800420.12",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -904,7 +904,7 @@
     "name": "GST Sales",
     "parent": "Sales Accounts",
     "openingBalance": 0,
-    "closingBalance": 6814604.29,
+    "closingBalance": 6855235.5,
     "gstin": "",
     "state": "",
     "email": "",
@@ -927,7 +927,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "6814604.29",
+        "#text": "6855235.50",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -1079,7 +1079,7 @@
     "name": "Input IGST",
     "parent": "Current Assets",
     "openingBalance": 0,
-    "closingBalance": -319174.36,
+    "closingBalance": -321195.29,
     "gstin": "",
     "state": "",
     "email": "",
@@ -1102,7 +1102,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-319174.36",
+        "#text": "-321195.29",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -1670,8 +1670,8 @@
     "mobile": "7989536155",
     "phone": "",
     "pincode": "532001",
-    "address": "SY NO 287/7, 287/8, PEDDAPADU ROAD, PATRUNIVALASA PANCHAYAT, SRIKAKULAM",
-    "alterId": 457,
+    "address": "SY NO 287/7, 287/8, PEDDAPADU ROAD, PATRUNIVALASA PANCHAYAT, SRIKAKULAM, Contact No: 7989536155",
+    "alterId": 1149,
     "raw": {
       "GUID": {
         "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000153",
@@ -1694,7 +1694,7 @@
         "@_TYPE": "String"
       },
       "ALTERID": {
-        "#text": "457",
+        "#text": "1149",
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
@@ -1731,7 +1731,8 @@
         "ADDRESS.LIST": {
           "ADDRESS": [
             "SY NO 287/7, 287/8, PEDDAPADU ROAD",
-            "PATRUNIVALASA PANCHAYAT, SRIKAKULAM"
+            "PATRUNIVALASA PANCHAYAT, SRIKAKULAM",
+            "Contact No: 7989536155"
           ],
           "@_TYPE": "String"
         },
@@ -1757,7 +1758,7 @@
     "name": "M/s Sri Brundabana Enterprises, Rayagada",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": 39922,
+    "closingBalance": -2734,
     "gstin": "21ADKPC5405A1ZI",
     "state": "Odisha",
     "email": "",
@@ -1792,7 +1793,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "39922.00",
+        "#text": "-2734.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2172,7 +2173,7 @@
     "name": "Output CGST",
     "parent": "Duties & Taxes",
     "openingBalance": 0,
-    "closingBalance": 102260.25,
+    "closingBalance": 102260.41,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2195,7 +2196,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "102260.25",
+        "#text": "102260.41",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2232,7 +2233,7 @@
     "name": "Output IGST",
     "parent": "Duties & Taxes",
     "openingBalance": 0,
-    "closingBalance": 110588.28,
+    "closingBalance": 112619.51,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2255,7 +2256,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "110588.28",
+        "#text": "112619.51",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2289,7 +2290,7 @@
     "name": "Output SGST",
     "parent": "Duties & Taxes",
     "openingBalance": 0,
-    "closingBalance": 114396.25,
+    "closingBalance": 114396.41,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2312,7 +2313,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "114396.25",
+        "#text": "114396.41",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2417,7 +2418,7 @@
     "name": "Profit & Loss A/c",
     "parent": "Primary",
     "openingBalance": 0,
-    "closingBalance": 109007.54,
+    "closingBalance": 109218.92,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2440,7 +2441,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "109007.54",
+        "#text": "109218.92",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2530,7 +2531,7 @@
     "name": "Round Off -(+/-)",
     "parent": "Indirect Expenses",
     "openingBalance": 0,
-    "closingBalance": -4.87,
+    "closingBalance": -6.24,
     "gstin": "",
     "state": "Andhra Pradesh",
     "email": "",
@@ -2557,7 +2558,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-4.87",
+        "#text": "-6.24",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -3542,15 +3543,15 @@
     "name": "VENKATESWARA TRADERS - PARAMOUNT FOOTWEAR",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": -206785,
+    "closingBalance": -206791,
     "gstin": "37AITPY3095L2Z1",
     "state": "Andhra Pradesh",
     "email": "",
-    "mobile": "",
+    "mobile": "8328050325",
     "phone": "",
     "pincode": "",
-    "address": "OPP. HANUMAN DIGITALS, SHOP NO. 1, D.NO.6-7-35, 7TH LANE 1ST CROSS, ARUNDELPET, GUNTUR, ANDHRA PRADESH - 522002",
-    "alterId": 1144,
+    "address": "OPP. HANUMAN DIGITALS, SHOP NO. 1, D.NO.6-7-35, 7TH LANE 1ST CROSS, ARUNDELPET, GUNTUR, ANDHRA PRADESH - 522002, Contact No: 8328050325",
+    "alterId": 1145,
     "raw": {
       "GUID": {
         "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000039e",
@@ -3564,12 +3565,16 @@
         "#text": "Sundry Debtors",
         "@_TYPE": "String"
       },
+      "LEDGERMOBILE": {
+        "#text": "8328050325",
+        "@_TYPE": "String"
+      },
       "ALTERID": {
-        "#text": "1144",
+        "#text": "1145",
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-206785.00",
+        "#text": "-206791.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -3604,7 +3609,8 @@
             "OPP. HANUMAN DIGITALS, SHOP NO. 1",
             "D.NO.6-7-35, 7TH LANE 1ST CROSS",
             "ARUNDELPET, GUNTUR",
-            "ANDHRA PRADESH - 522002"
+            "ANDHRA PRADESH - 522002",
+            "Contact No: 8328050325"
           ],
           "@_TYPE": "String"
         },
@@ -3617,7 +3623,7 @@
       },
       "CONTACTDETAILS.LIST": {
         "NAME": "Primary Mobile No.",
-        "PHONENUMBER": "",
+        "PHONENUMBER": "8328050325",
         "COUNTRYISDCODE": "+91",
         "ISDEFAULTWHATSAPPNUM": "Yes"
       },

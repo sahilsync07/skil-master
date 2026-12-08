@@ -373,7 +373,7 @@
             <div class="chart-card-header">
               <div>
                 <h3 class="section-title">Monthly Sales vs Purchase</h3>
-                <div class="section-subtitle">Computed live from Tally vouchers</div>
+                <div class="section-subtitle">Net of Sales Returns &bull; Computed live from Tally</div>
               </div>
               <div class="chart-legend-pills">
                 <div class="legend-pill sales-legend"><span class="legend-dot"></span><span>Sales</span></div>
@@ -440,8 +440,8 @@
       <!-- VIEW 2: AGING & PARTIES (DUAL-MODE + DEBTOR/CREDITOR) -->
       <!-- ============================================== -->
       <section class="view-panel" id="view-payment-aging">
-        <!-- Hero Summary -->
-        <div class="hero-banner-dark">
+        <!-- Compact Hero Summary -->
+        <div class="hero-banner-dark hero-banner-compact">
           <div class="hero-banner-left">
             <div class="hero-badge-row">
               <span class="badge-pill badge-lime-solid" id="agingHeroBadge">DEBTORS AGING</span>
@@ -450,16 +450,6 @@
             <div class="hero-amount" id="valAgingTotalReceivables">₹0</div>
             <div class="hero-subtext" id="valAgingPartiesSummary">
               Across <strong id="valAgingPartiesCount">0 / 0</strong> ledgers
-            </div>
-            <div class="hero-btn-row">
-              <button type="button" class="btn-white-sm" onclick="navigateToTab('party-statement-45d')">
-                <i data-lucide="file-spreadsheet" style="width: 14px; height: 14px;"></i>
-                <span>45-Day Sheet</span>
-              </button>
-              <button type="button" class="btn-lime-outline-sm" onclick="openAndPrint45DaySheet()">
-                <i data-lucide="printer" style="width: 14px; height: 14px;"></i>
-                <span>Print 45d PDF</span>
-              </button>
             </div>
           </div>
 
@@ -477,73 +467,72 @@
           </div>
         </div>
 
-        <!-- Party Type (Debtors/Creditors) + Dual Aging Mode Switcher -->
+        <!-- Unified Toolbar -->
         <div class="card-white toolbar-card">
           <div class="toolbar-flex">
             <div class="segmented-pills">
-              <button type="button" class="segment-btn active" id="btnAgingPartyDebtor" onclick="setAgingPartyType('debtor')">Debtors (Receivables)</button>
-              <button type="button" class="segment-btn" id="btnAgingPartyCreditor" onclick="setAgingPartyType('creditor')">Creditors (Payables)</button>
+              <button type="button" class="segment-btn active" id="btnAgingPartyDebtor" onclick="setAgingPartyType('debtor')">Debtors</button>
+              <button type="button" class="segment-btn" id="btnAgingPartyCreditor" onclick="setAgingPartyType('creditor')">Creditors</button>
             </div>
 
             <div class="aging-mode-group">
-              <span class="toolbar-label">Aging Category:</span>
               <div class="segmented-pills" id="agingDisplayModePills">
-                <button type="button" class="segment-btn active" id="btnAgingModeBuckets" onclick="setAgingDisplayMode('buckets')">
-                  30 / 45 / 60 / 90+ Buckets
-                </button>
-                <button type="button" class="segment-btn" id="btnAgingModeDays" onclick="setAgingDisplayMode('days')">
-                  Exact Days Mode
-                </button>
+                <button type="button" class="segment-btn active" id="btnAgingModeBuckets" onclick="setAgingDisplayMode('buckets')">Buckets</button>
+                <button type="button" class="segment-btn" id="btnAgingModeDays" onclick="setAgingDisplayMode('days')">Exact Days</button>
               </div>
+              <button type="button" class="btn-download-sm" onclick="navigateToTab('party-statement-45d')" title="Open 45-Day Sheet">
+                <i data-lucide="file-spreadsheet" style="width: 13px; height: 13px;"></i>
+                <span>45d Sheet</span>
+              </button>
             </div>
           </div>
         </div>
 
-        <!-- 5 Interactive Aging Bucket KPI Cards (0-30, 31-45, 46-60, 61-90, 90+) -->
+        <!-- 5 Interactive Aging Bucket KPI Cards (Tap to filter) -->
         <div class="aging-buckets-grid-5">
           <div class="bucket-kpi-card" id="cardBucketUnder30" onclick="filterAgingByBucket('under30')">
             <div class="bucket-header">
-              <span class="bucket-label">0 – 30 Days</span>
+              <span class="bucket-label">0–30d</span>
               <span class="bucket-pill pill-emerald" id="pillBucket30">5% CD</span>
             </div>
             <div class="bucket-value text-emerald" id="valBucketUnder30">₹0</div>
-            <div class="bucket-subtext" id="subBucketUnder30">0 open bills</div>
+            <div class="bucket-subtext" id="subBucketUnder30">0 bills</div>
           </div>
 
           <div class="bucket-kpi-card" id="cardBucket31to45" onclick="filterAgingByBucket('31to45')">
             <div class="bucket-header">
-              <span class="bucket-label">31 – 45 Days</span>
-              <span class="bucket-pill pill-amber">Normal Due</span>
+              <span class="bucket-label">31–45d</span>
+              <span class="bucket-pill pill-amber">Normal</span>
             </div>
             <div class="bucket-value text-amber" id="valBucket31to45">₹0</div>
-            <div class="bucket-subtext" id="subBucket31to45">0 open bills</div>
+            <div class="bucket-subtext" id="subBucket31to45">0 bills</div>
           </div>
 
           <div class="bucket-kpi-card" id="cardBucket46to60" onclick="filterAgingByBucket('46to60')">
             <div class="bucket-header">
-              <span class="bucket-label">46 – 60 Days</span>
+              <span class="bucket-label">46–60d</span>
               <span class="bucket-pill pill-orange">Overdue</span>
             </div>
             <div class="bucket-value text-orange" id="valBucket46to60">₹0</div>
-            <div class="bucket-subtext" id="subBucket46to60">0 open bills</div>
+            <div class="bucket-subtext" id="subBucket46to60">0 bills</div>
           </div>
 
           <div class="bucket-kpi-card" id="cardBucket61to90" onclick="filterAgingByBucket('61to90')">
             <div class="bucket-header">
-              <span class="bucket-label">61 – 90 Days</span>
+              <span class="bucket-label">61–90d</span>
               <span class="bucket-pill pill-rose">High Risk</span>
             </div>
             <div class="bucket-value text-rose" id="valBucket61to90">₹0</div>
-            <div class="bucket-subtext" id="subBucket61to90">0 open bills</div>
+            <div class="bucket-subtext" id="subBucket61to90">0 bills</div>
           </div>
 
           <div class="bucket-kpi-card" id="cardBucketOver90" onclick="filterAgingByBucket('over90')">
             <div class="bucket-header">
-              <span class="bucket-label">90+ Days</span>
+              <span class="bucket-label">90+d</span>
               <span class="bucket-pill pill-red">Critical</span>
             </div>
             <div class="bucket-value text-red" id="valBucketOver90">₹0</div>
-            <div class="bucket-subtext" id="subBucketOver90">0 open bills</div>
+            <div class="bucket-subtext" id="subBucketOver90">0 bills</div>
           </div>
         </div>
 
@@ -552,9 +541,14 @@
           <div class="section-header-row" style="margin-bottom: 12px;">
             <div>
               <h2 class="section-title" id="agingTableTitle">Party Aging &amp; Settlement</h2>
-              <div class="section-subtitle" id="agingTableSubtitle">Tap any party row to inspect individual bills and exact days elapsed.</div>
+              <div class="section-subtitle" id="agingTableSubtitle">Tap any party to inspect bills, or tap Share PDF.</div>
             </div>
             <div class="filter-controls-wrap">
+              <div class="segmented-pills filter-strip">
+                <button class="segment-btn active" data-aging-filter="all" id="btnAgingFilterAll">All</button>
+                <button class="segment-btn" data-aging-filter="due" id="btnAgingFilterDue">Dues Only</button>
+                <button class="segment-btn" data-aging-filter="cleared" id="btnAgingFilterCleared">Cleared</button>
+              </div>
               <input type="text" class="filter-pill-dropdown search-sm" id="agingPartySearchInput" placeholder="Search party / city...">
               <select class="filter-pill-dropdown" id="agingSortSelect" onchange="renderPaymentAgingView()">
                 <option value="balance">Sort: Highest Balance</option>
@@ -562,17 +556,6 @@
                 <option value="name">Sort: Name A–Z</option>
               </select>
             </div>
-          </div>
-
-          <div class="segmented-pills filter-strip" style="margin-bottom: 14px;">
-            <button class="segment-btn active" data-aging-filter="all" id="btnAgingFilterAll">All</button>
-            <button class="segment-btn" data-aging-filter="due" id="btnAgingFilterDue">Dues Only</button>
-            <button class="segment-btn" data-aging-filter="under30" id="btnAgingFilterUnder30">0–30d</button>
-            <button class="segment-btn" data-aging-filter="31to45" id="btnAgingFilter31to45">31–45d</button>
-            <button class="segment-btn" data-aging-filter="46to60" id="btnAgingFilter46to60">46–60d</button>
-            <button class="segment-btn" data-aging-filter="61to90" id="btnAgingFilter61to90">61–90d</button>
-            <button class="segment-btn" data-aging-filter="over90" id="btnAgingFilterOver90">90+d</button>
-            <button class="segment-btn" data-aging-filter="cleared" id="btnAgingFilterCleared">Cleared</button>
           </div>
 
           <div class="table-responsive party-aging-desktop-wrap">
@@ -1207,17 +1190,6 @@
           </button>
         </div>
 
-        <div id="settleOverdueBanner" class="settlement-overdue-banner">
-          <div>
-            <span style="font-size: 11px; font-weight: 700; color: #1E40AF; text-transform: uppercase;">Overdue (&gt;45 Days):</span>
-            <div style="font-size: 17px; font-weight: 800; color: #DC2626;" id="bannerOverdueAbove45Amt">₹0</div>
-          </div>
-          <div style="font-size: 11.5px; color: #475569; text-align: right;">
-            Current (&le;45d): <strong id="bannerCurrentUnder45Amt">₹0</strong><br>
-            Selected Total: <strong id="bannerTotalLedgerAmt">₹0</strong>
-          </div>
-        </div>
-
         <div class="settlement-dual-grid">
           <div class="settlement-col-left">
             <div class="settlement-config-box">
@@ -1229,29 +1201,32 @@
               <div class="settlement-bills-checklist" id="settleBillsChecklist"></div>
 
               <div class="settlement-cd-box">
-                <label style="display: flex; align-items: flex-start; gap: 8px; font-size: 12.5px; color: #1E293B; cursor: pointer; margin-bottom: 10px;">
+                <label style="display: flex; align-items: flex-start; gap: 8px; font-size: 12.5px; color: #1E293B; cursor: pointer;">
                   <input type="checkbox" id="chkApply5Cd" checked style="margin-top: 3px; accent-color: #16A34A;">
                   <span>Apply <strong>5% Cash Discount (CD)</strong> on Taxable Value</span>
                 </label>
 
-                <div class="settlement-adj-row">
-                  <label class="adj-lbl">Less: Part Payment Received:</label>
-                  <div class="adj-input-pill">
-                    <span>-₹</span>
-                    <input type="number" id="txtPartPaymentAmt" placeholder="0">
-                  </div>
-                </div>
-
-                <div class="settlement-adj-row">
-                  <label class="adj-lbl">Add: Old Prior Balance (Net):</label>
-                  <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-                    <input type="text" id="txtOldBalanceMonth" placeholder="e.g. August" class="adj-month-input">
+                <details class="settlement-adv-details" id="settleAdvDetails">
+                  <summary>Adjustments (Part Payment / Prior Balance)</summary>
+                  <div class="settlement-adj-row">
+                    <label class="adj-lbl">Less: Part Payment Received:</label>
                     <div class="adj-input-pill">
-                      <span>+₹</span>
-                      <input type="number" id="txtOldBalanceAmt" placeholder="0">
+                      <span>-₹</span>
+                      <input type="number" id="txtPartPaymentAmt" placeholder="0">
                     </div>
                   </div>
-                </div>
+
+                  <div class="settlement-adj-row">
+                    <label class="adj-lbl">Add: Old Prior Balance (Net):</label>
+                    <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+                      <input type="text" id="txtOldBalanceMonth" placeholder="e.g. August" class="adj-month-input">
+                      <div class="adj-input-pill">
+                        <span>+₹</span>
+                        <input type="number" id="txtOldBalanceAmt" placeholder="0">
+                      </div>
+                    </div>
+                  </div>
+                </details>
               </div>
             </div>
 
@@ -1315,6 +1290,65 @@
             </div>
             <div class="copy-toast" id="copyToast" style="display: none;">Copied WhatsApp settlement text!</div>
           </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AGING PDF COLUMN PICKER MODAL -->
+  <div class="modal-backdrop" id="agingPdfColumnsModal" style="display: none; z-index: 1080;">
+    <div class="modal-box pdf-col-modal-box">
+      <div class="modal-header settlement-modal-header">
+        <div class="modal-title-wrap">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span class="badge-pill" style="background: #A3E635; color: #0F172A; font-weight: 800; font-size: 10px;">AGING PDF</span>
+            <h3 style="font-size: 16px; font-weight: 800; color: #FFFFFF; margin: 0;">Choose PDF Columns</h3>
+          </div>
+          <p style="margin: 3px 0 0 0; font-size: 11.5px; color: #94A3B8;" id="pdfColModalPartyName">Select columns to include in PDF</p>
+        </div>
+        <button class="modal-close-btn" id="btnClosePdfColumnsModal" style="color: #CBD5E1;">
+          <i data-lucide="x" style="width: 18px; height: 18px;"></i>
+        </button>
+      </div>
+      <div class="modal-body" style="gap: 12px;">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;">
+          <span style="font-size: 12px; color: #475569; font-weight: 600;">Total Balance is always included in the PDF.</span>
+          <button type="button" id="btnResetPdfColsDefault" class="btn-text-action" style="background: none; border: none; font-size: 11.5px; font-weight: 700; color: #0284C7; cursor: pointer;">Reset Defaults</button>
+        </div>
+
+        <div class="pdf-col-section-title">Table Columns</div>
+        <div class="pdf-col-grid">
+          <label class="pdf-col-chip"><input type="checkbox" id="pdfColDate" checked><span>Date</span></label>
+          <label class="pdf-col-chip"><input type="checkbox" id="pdfColInvoiceNo" checked><span>Invoice No.</span></label>
+          <label class="pdf-col-chip"><input type="checkbox" id="pdfColAmount" checked><span>Amount (₹)</span></label>
+          <label class="pdf-col-chip"><input type="checkbox" id="pdfColAging" checked><span>Aging (Days)</span></label>
+          <label class="pdf-col-chip"><input type="checkbox" id="pdfColDueDate"><span>Due Date</span></label>
+          <label class="pdf-col-chip"><input type="checkbox" id="pdfColGross"><span>Original Bill Amt</span></label>
+          <label class="pdf-col-chip"><input type="checkbox" id="pdfColPaid"><span>Paid Amt</span></label>
+          <label class="pdf-col-chip"><input type="checkbox" id="pdfColStatus"><span>Bucket / Status</span></label>
+        </div>
+
+        <div class="pdf-col-section-title">Optional Sections</div>
+        <div class="pdf-col-grid">
+          <label class="pdf-col-chip"><input type="checkbox" id="pdfOptCdBox"><span>5% CD Summary</span></label>
+          <label class="pdf-col-chip"><input type="checkbox" id="pdfOptBank"><span>Bank Details Footer</span></label>
+        </div>
+
+        <div id="pdfColStatusMsg" style="display: none; font-size: 12px; font-weight: 700; color: #0284C7; text-align: center;">Generating PDF...</div>
+
+        <div class="pdf-col-actions">
+          <button type="button" class="btn-settle-action btn-share-pdf" id="btnConfirmSharePdf">
+            <i data-lucide="share-2" style="width: 15px; height: 15px;"></i>
+            <span>Share PDF</span>
+          </button>
+          <button type="button" class="btn-settle-action btn-dl-pdf" id="btnConfirmDownloadPdf">
+            <i data-lucide="download" style="width: 15px; height: 15px;"></i>
+            <span>Download PDF</span>
+          </button>
+          <button type="button" class="btn-settle-action btn-print-pdf" id="btnConfirmPrintPdf" style="grid-column: span 2;">
+            <i data-lucide="printer" style="width: 14px; height: 14px;"></i>
+            <span>Print Statement</span>
+          </button>
         </div>
       </div>
     </div>

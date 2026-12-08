@@ -2605,6 +2605,54 @@
     "voucherType": "Sales",
     "date": "20261204",
     "partyName": "VENKATESWARA TRADERS - PARAMOUNT FOOTWEAR",
-    "amount": 206785
+    "amount": 206791
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000015f",
+    "voucherNumber": "115",
+    "voucherType": "Purchase",
+    "date": "20261207",
+    "partyName": "Ajanta Shoes India Pvt. Ltd.",
+    "amount": 18769
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000160",
+    "voucherNumber": "116",
+    "voucherType": "Purchase",
+    "date": "20261207",
+    "partyName": "Ajanta Shoes India Pvt. Ltd.",
+    "amount": 17689
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000161",
+    "voucherNumber": "117",
+    "voucherType": "Purchase",
+    "date": "20261207",
+    "partyName": "Ajanta Shoes India Pvt. Ltd.",
+    "amount": 5982
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000162",
+    "voucherNumber": "SKIL-116",
+    "voucherType": "Sales",
+    "date": "20261207",
+    "partyName": "M/s Sri Brundabana Enterprises, Rayagada",
+    "amount": 18727
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000163",
+    "voucherNumber": "SKIL-117",
+    "voucherType": "Sales",
+    "date": "20261207",
+    "partyName": "M/s Sri Brundabana Enterprises, Rayagada",
+    "amount": 17948
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000164",
+    "voucherNumber": "SKIL-118",
+    "voucherType": "Sales",
+    "date": "20261207",
+    "partyName": "M/s Sri Brundabana Enterprises, Rayagada",
+    "amount": 5981
   }
 ]

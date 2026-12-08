@@ -1,23 +1,23 @@
 {
   "tallyOnline": true,
   "activeCompany": "SKIL LIFESTYLE LLP",
-  "lastSyncTimestamp": "2026-12-05T04:01:45.688Z",
+  "lastSyncTimestamp": "2026-12-08T12:17:43.850Z",
   "counts": {
-    "vouchers": 326,
+    "vouchers": 332,
     "ledgers": 48,
-    "stockItems": 648
+    "stockItems": 651
   },
   "outstandings": {
-    "debtorsTotal": 3493815,
-    "creditorsTotal": 3312668.39
+    "debtorsTotal": 3496555,
+    "creditorsTotal": 3355108.39
   },
   "stats": {
     "activeCompany": "SKIL LIFESTYLE LLP",
-    "lastSyncTimestamp": "2026-12-05T04:01:45.688Z",
+    "lastSyncTimestamp": "2026-12-08T12:17:43.850Z",
     "counts": {
-      "vouchers": 326,
+      "vouchers": 332,
       "ledgers": 48,
-      "stockItems": 648
+      "stockItems": 651
     }
   }
 }

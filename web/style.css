@@ -726,8 +726,8 @@ select.filter-pill-dropdown {
 .bucket-kpi-card {
   background: #FFFFFF;
   border: 1.5px solid #E2E8F0;
-  border-radius: 14px;
-  padding: 14px 16px;
+  border-radius: 12px;
+  padding: 11px 13px;
   cursor: pointer;
   transition: all 0.18s ease;
   box-shadow: var(--shadow-sm);
@@ -740,18 +740,21 @@ select.filter-pill-dropdown {
   box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14) !important;
 }
 
+.hero-banner-compact { padding: 18px 22px; }
+.hero-banner-compact .hero-amount { font-size: 28px; margin-bottom: 2px; }
+
 .bucket-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 6px;
-  margin-bottom: 8px;
+  margin-bottom: 5px;
 }
-.bucket-label { font-size: 12.5px; font-weight: 700; color: #475569; }
+.bucket-label { font-size: 12px; font-weight: 700; color: #475569; }
 .bucket-pill {
-  font-size: 9.5px;
+  font-size: 9px;
   font-weight: 800;
-  padding: 2px 7px;
+  padding: 2px 6px;
   border-radius: 6px;
   text-transform: uppercase;
 }
@@ -762,10 +765,10 @@ select.filter-pill-dropdown {
 .pill-red { background: #FEE2E2; color: #991B1B; }
 .pill-slate { background: #F1F5F9; color: #475569; }
 
-.bucket-value { font-size: 20px; font-weight: 800; letter-spacing: -0.01em; margin-bottom: 3px; }
+.bucket-value { font-size: 18px; font-weight: 800; letter-spacing: -0.01em; margin-bottom: 2px; }
 .bucket-subtext { font-size: 11px; color: #64748B; font-weight: 500; }
 
-.toolbar-card { padding: 12px 16px; }
+.toolbar-card { padding: 10px 14px; }
 .toolbar-flex {
   display: flex;
   align-items: center;
@@ -1176,6 +1179,44 @@ select.filter-pill-dropdown {
 .btn-dl-pdf { background: #0F172A; }
 .btn-print-pdf { grid-column: span 2; background: #F8FAFC; color: #334155; border: 1px solid #CBD5E1; }
 .copy-toast { background: #0F172A; color: #A3E635; padding: 8px 14px; border-radius: 6px; font-size: 12px; font-weight: 700; text-align: center; margin-top: 8px; }
+
+.settlement-adv-details {
+  margin-top: 8px;
+  border-top: 1px dashed #CBD5E1;
+  padding-top: 8px;
+}
+.settlement-adv-details > summary {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #475569;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* PDF Column Picker Modal */
+.pdf-col-modal-box { max-width: 460px !important; }
+.pdf-col-section-title { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #64748B; margin-top: 2px; }
+.pdf-col-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pdf-col-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #F8FAFC;
+  border: 1.5px solid #E2E8F0;
+  border-radius: 10px;
+  padding: 9px 11px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #0F172A;
+  cursor: pointer;
+  user-select: none;
+}
+.pdf-col-chip:has(input:checked) {
+  background: #F0FDF4;
+  border-color: #86EFAC;
+}
+.pdf-col-chip input { accent-color: #16A34A; width: 15px; height: 15px; margin: 0; }
+.pdf-col-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 4px; }
 
 /* Agreement Modal */
 .agreement-compact-box { max-width: 640px !important; }

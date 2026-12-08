@@ -160,6 +160,9 @@ const INVOICE_PDF_MAP = {
   ajanta_110: 'documents/ajanta/110 - 1900432232 - SF SKLM - 30-11-26.pdf',
   ajanta_111: 'documents/ajanta/111 - 1900432196 - SF SKLM - 30-11-26.pdf',
   ajanta_112: 'documents/ajanta/112 - 1900432212 - SF SKLM - 30-11-26.pdf',
+  ajanta_115: 'documents/ajanta/115 - 1900433445 - SBE RGDA - 07-12-26.pdf',
+  ajanta_116: 'documents/ajanta/116 - 1900433494 - SBE RGDA - 07-12-26.pdf',
+  ajanta_117: 'documents/ajanta/117 - 1900433465 - SBE RGDA - 07-12-26.pdf',
   xpania_23: 'documents/xpania/023 - XPL-2041-26-27 - Sushila JSG - 09-09-26.pdf',
   xpania_35: 'documents/xpania/035 - XPL-2140-26-27 - Mahavir DNKL - 19-09-26.pdf',
   xpania_54: 'documents/xpania/054 - XPL-2327-26-27 - Mahavir DNKL - 08-10-26.pdf',
@@ -286,6 +289,69 @@ function triggerBlobDownload(content, mimeType, filename) {
   document.body.removeChild(a);
   setTimeout(() => URL.revokeObjectURL(url), 1200);
 }
+
+// Universal Off-Screen PDF Renderer + Native Android Share / Download Dispatcher
+window.renderHtmlToPdfAndDispatch = async function({ html, filename, mode = 'share', shareTitle = 'SKIL Master PDF', shareText = '' }) {
+  const safeName = (filename || 'SKIL_Document.pdf').replace(/[^a-zA-Z0-9._-]/g, '_');
+  const printArea = document.getElementById('printStatementContainer');
+
+  if (mode === 'print') {
+    if (printArea) printArea.innerHTML = html;
+    window.skilTriggerPrint(safeName.replace(/\.pdf$/i, ''));
+    return;
+  }
+
+  if (!window.html2pdf) {
+    if (printArea) printArea.innerHTML = html;
+    window.skilTriggerPrint(safeName.replace(/\.pdf$/i, ''));
+    return;
+  }
+
+  const hostWrap = document.createElement('div');
+  hostWrap.style.cssText = 'position:fixed;left:-12000px;top:0;width:760px;background:#FFFFFF;color:#0F172A;z-index:-1;pointer-events:none;opacity:1;';
+  hostWrap.innerHTML = html;
+  document.body.appendChild(hostWrap);
+
+  const renderElem = hostWrap.firstElementChild || hostWrap;
+  const opt = {
+    margin: [8, 8, 8, 8],
+    filename: safeName,
+    image: { type: 'jpeg', quality: 0.98 },
+    html2canvas: { scale: 2, useCORS: true, backgroundColor: '#FFFFFF' },
+    jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+  };
+
+  try {
+    const worker = window.html2pdf().set(opt).from(renderElem);
+
+    if (mode === 'share' && window.AndroidPdf && typeof window.AndroidPdf.sharePdfBase64 === 'function') {
+      const dataUri = await worker.outputPdf('datauristring');
+      window.AndroidPdf.sharePdfBase64(dataUri, safeName, shareTitle, shareText || '');
+      return;
+    }
+
+    if (mode === 'download' && window.AndroidPdf && typeof window.AndroidPdf.savePdfBase64 === 'function') {
+      const dataUri = await worker.outputPdf('datauristring');
+      window.AndroidPdf.savePdfBase64(dataUri, safeName);
+      return;
+    }
+
+    if (mode === 'share') {
+      const pdfBlob = await worker.outputPdf('blob');
+      const pdfFile = new File([pdfBlob], safeName, { type: 'application/pdf' });
+      if (navigator.canShare && navigator.canShare({ files: [pdfFile] })) {
+        await navigator.share({ title: shareTitle, text: shareText || '', files: [pdfFile] });
+      } else {
+        await worker.save(safeName);
+      }
+      return;
+    }
+
+    await worker.save(safeName);
+  } finally {
+    if (hostWrap.parentNode) hostWrap.parentNode.removeChild(hostWrap);
+  }
+};
 
 function csvEscapeCell(val) {
   const s = String(val === null || val === undefined ? '' : val);
@@ -626,23 +692,47 @@ function getMonthlyStatsFromVouchers() {
         label: `${monthNames[mIdx] || raw.slice(4, 6)} ${raw.slice(0, 4)}`,
         shortLabel: `${monthNames[mIdx] || raw.slice(4, 6)} ${raw.slice(2, 4)}`,
         sales: 0,
+        grossSales: 0,
+        salesReturns: 0,
         purchase: 0,
+        grossPurchase: 0,
+        purchaseReturns: 0,
         salesCount: 0,
+        salesReturnCount: 0,
         purchaseCount: 0
       });
     }
     const bucket = map.get(key);
     const amt = Math.abs(Number(v.amount) || 0);
     if (v.voucherType === 'Sales') {
+      bucket.grossSales += amt;
       bucket.sales += amt;
       bucket.salesCount++;
     } else if (v.voucherType === 'Purchase') {
+      bucket.grossPurchase += amt;
       bucket.purchase += amt;
       bucket.purchaseCount++;
+    } else if (v.voucherType === 'Credit Note') {
+      const isSalesReturn = (v.ledgerEntries || []).some(le =>
+        (le.ledgerName || '').toLowerCase().includes('gst sales')
+      );
+      if (isSalesReturn) {
+        bucket.salesReturns += amt;
+        bucket.sales -= amt;
+        bucket.salesReturnCount++;
+      }
+    } else if (v.voucherType === 'Debit Note') {
+      const isPurchaseReturn = (v.ledgerEntries || []).some(le =>
+        (le.ledgerName || '').toLowerCase().includes('gst purchase')
+      );
+      if (isPurchaseReturn) {
+        bucket.purchaseReturns += amt;
+        bucket.purchase -= amt;
+      }
     }
   });
   return Array.from(map.values())
-    .filter(m => m.sales > 0 || m.purchase > 0)
+    .filter(m => m.grossSales > 0 || m.grossPurchase > 0)
     .sort((a, b) => a.key.localeCompare(b.key));
 }
 
@@ -905,7 +995,7 @@ function renderIncomeExpenseChart(monthlyList) {
           pointBackgroundColor: '#8B5CF6'
         },
         {
-          label: 'Sales',
+          label: 'Net Sales',
           data: salesData,
           borderColor: '#84CC16',
           borderWidth: 3,
@@ -920,9 +1010,27 @@ function renderIncomeExpenseChart(monthlyList) {
     options: {
       responsive: true,
       maintainAspectRatio: false,
+      interaction: { mode: 'index', intersect: false },
       plugins: {
         legend: { display: false },
-        tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${formatINR(c.raw)}` } }
+        tooltip: {
+          callbacks: {
+            label: (c) => {
+              const m = monthlyList[c.dataIndex];
+              if (c.dataset.label === 'Net Sales' && m?.salesReturns > 0) {
+                return ` Net Sales: ${formatINR(c.raw)} (Gross ${formatINR(m.grossSales)} - Return ${formatINR(m.salesReturns)})`;
+              }
+              return ` ${c.dataset.label}: ${formatINR(c.raw)}`;
+            },
+            footer: (items) => {
+              const idx = items?.[0]?.dataIndex;
+              if (idx === undefined || !monthlyList[idx]) return '';
+              const m = monthlyList[idx];
+              const gap = Math.round(m.sales - m.purchase);
+              return `Gap (Sales - Purchase): ${gap >= 0 ? '+' : ''}${formatINR(gap)}`;
+            }
+          }
+        }
       },
       scales: {
         x: { grid: { display: false }, ticks: { color: '#94A3B8', font: { size: 11, weight: '600' } } },
@@ -1159,6 +1267,11 @@ function renderPaymentAgingView() {
 
     const actionsHtml = `
       <div style="display:inline-flex;align-items:center;gap:5px;">
+        ${!isCleared ? `
+          <button class="btn-download-sm" style="background:#0284C7;color:#fff;border:none;" onclick="event.stopPropagation(); openAgingPdfForParty('${escapeJsStr(p.partyName)}', ${isDebtor})" title="Choose columns & Share Aging PDF">
+            <i data-lucide="share-2" style="width:12px;height:12px;"></i> PDF
+          </button>
+        ` : ''}
         ${isDebtor && !isCleared ? `
           <button class="btn-download-sm" style="background:#16A34A;color:#fff;border:none;" onclick="event.stopPropagation(); openCustomerSettlementModal('${escapeJsStr(p.partyName)}')">
             <i data-lucide="message-circle" style="width:12px;height:12px;"></i> Settle
@@ -1292,7 +1405,12 @@ function renderPaymentAgingView() {
           </div>
         `}
 
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          ${!isCleared ? `
+            <button class="btn-download-sm" style="flex:1;justify-content:center;background:#0284C7;color:#fff;border:none;padding:8px;" onclick="openAgingPdfForParty('${escapeJsStr(p.partyName)}', ${isDebtor})">
+              <i data-lucide="share-2" style="width:13px;height:13px;"></i> Share PDF
+            </button>
+          ` : ''}
           ${isDebtor && !isCleared ? `
             <button class="btn-download-sm" style="flex:1;justify-content:center;background:#16A34A;color:#fff;border:none;padding:8px;" onclick="openCustomerSettlementModal('${escapeJsStr(p.partyName)}')">
               <i data-lucide="message-circle" style="width:13px;height:13px;"></i> Settle
@@ -1324,6 +1442,7 @@ function renderPaymentAgingView() {
       </div>
     `;
   }).join('');
+  if (window.lucide) lucide.createIcons();
 }
 
 window.togglePartyDrilldown = function(rowId, drillId) {
@@ -1396,6 +1515,8 @@ window.openCustomerSettlementModal = function(partyName) {
   if (txtOldMonth) txtOldMonth.value = initialOldMonth;
   if (txtOldAmt) txtOldAmt.value = initialOldAmt > 0 ? initialOldAmt : '';
   if (txtPartPayment) txtPartPayment.value = autoPartPayment > 0 ? autoPartPayment : '';
+  const advDetails = document.getElementById('settleAdvDetails');
+  if (advDetails) advDetails.open = (initialOldAmt > 0 || autoPartPayment > 0);
 
   const badgeContainer = document.getElementById('settleSessionBadges');
   if (badgeContainer) {
@@ -1610,94 +1731,256 @@ function recalculateSettlement() {
   };
 }
 
-window.generateAndShareStatementPdf = async function(mode = 'share') {
+const AGING_PDF_COLS_STORAGE_KEY = 'skil_aging_pdf_cols_v1';
+const DEFAULT_AGING_PDF_COLS = {
+  date: true,
+  invoiceNo: true,
+  amount: true,
+  aging: true,
+  dueDate: false,
+  gross: false,
+  paid: false,
+  status: false,
+  cdBox: false,
+  bankFooter: false
+};
+
+function getAgingPdfColsFromStorage() {
+  try {
+    const raw = localStorage.getItem(AGING_PDF_COLS_STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      return { ...DEFAULT_AGING_PDF_COLS, ...parsed };
+    }
+  } catch {}
+  return { ...DEFAULT_AGING_PDF_COLS };
+}
+
+function applyAgingPdfColsToModal(cols) {
+  const setChk = (id, val) => { const el = document.getElementById(id); if (el) el.checked = Boolean(val); };
+  setChk('pdfColDate', cols.date);
+  setChk('pdfColInvoiceNo', cols.invoiceNo);
+  setChk('pdfColAmount', cols.amount);
+  setChk('pdfColAging', cols.aging);
+  setChk('pdfColDueDate', cols.dueDate);
+  setChk('pdfColGross', cols.gross);
+  setChk('pdfColPaid', cols.paid);
+  setChk('pdfColStatus', cols.status);
+  setChk('pdfOptCdBox', cols.cdBox);
+  setChk('pdfOptBank', cols.bankFooter);
+}
+
+function readAgingPdfColsFromModal() {
+  const isChk = (id) => Boolean(document.getElementById(id)?.checked);
+  const cols = {
+    date: isChk('pdfColDate'),
+    invoiceNo: isChk('pdfColInvoiceNo'),
+    amount: isChk('pdfColAmount'),
+    aging: isChk('pdfColAging'),
+    dueDate: isChk('pdfColDueDate'),
+    gross: isChk('pdfColGross'),
+    paid: isChk('pdfColPaid'),
+    status: isChk('pdfColStatus'),
+    cdBox: isChk('pdfOptCdBox'),
+    bankFooter: isChk('pdfOptBank')
+  };
+  try { localStorage.setItem(AGING_PDF_COLS_STORAGE_KEY, JSON.stringify(cols)); } catch {}
+  return cols;
+}
+
+function openAgingPdfColumnsModalWithContext(ctx) {
+  window.activeAgingPdfContext = ctx;
+  const modal = document.getElementById('agingPdfColumnsModal');
+  if (!modal) return;
+  const partyLbl = document.getElementById('pdfColModalPartyName');
+  if (partyLbl) partyLbl.innerText = `${ctx.partyName} • ${ctx.bills.length} bill(s) • Total: ${formatINR(ctx.totalBalance)}`;
+  const statusEl = document.getElementById('pdfColStatusMsg');
+  if (statusEl) statusEl.style.display = 'none';
+  applyAgingPdfColsToModal(getAgingPdfColsFromStorage());
+  modal.style.display = 'flex';
+  if (window.lucide) lucide.createIcons();
+}
+
+window.openAgingPdfForParty = function(partyName, isDebtor = true) {
+  const parties = (isDebtor ? state.aging?.debtors?.parties : state.aging?.creditors?.parties) || [];
+  const p = parties.find(x => x.partyName === partyName);
+  if (!p) return;
+  const allBills = p.bills || [];
+  const openBills = allBills.filter(b => (b.unpaidAmount !== undefined ? b.unpaidAmount : b.amount) > 0);
+  const bills = openBills.length > 0 ? openBills : allBills;
+  const totalBalance = bills.reduce((sum, b) => sum + Number(b.unpaidAmount !== undefined ? b.unpaidAmount : b.amount || 0), 0);
+  const taxableSubtotal = bills.reduce((sum, b) => sum + Number(b.taxableAmount || Math.round(((b.amount || 0) / 1.05) * 100) / 100), 0);
+  const cdDeduction = Math.round(taxableSubtotal * 0.05 * 100) / 100;
+  const netBills = Math.round((totalBalance - cdDeduction) * 100) / 100;
+
+  openAgingPdfColumnsModalWithContext({
+    partyName: p.partyName,
+    party: p,
+    bills,
+    totalBalance,
+    taxableSubtotal,
+    cdDeduction,
+    netBills,
+    shareText: `Aging Statement for ${p.partyName} — Total Balance: ${formatINR(totalBalance)}`
+  });
+};
+
+window.openAgingPdfFromSettlement = function() {
   if (!window.currentSettlement?.calculated) return;
   const { partyName, party } = window.currentSettlement;
-  const { grossSubtotal, taxableSubtotal, cdDeduction, netBills, overdueAmountAbove45, currentAmountUnder45, waText } = window.currentSettlement.calculated;
+  const { taxableSubtotal, cdDeduction, netBills, waText } = window.currentSettlement.calculated;
   const selectedBills = (window.currentSettlement.bills || []).filter(b => b.checked);
-  const container = document.getElementById('printStatementContainer');
-  if (!container) return;
-
-  const todayStr = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
-  const cleanParty = (partyName || 'Customer').replace(/[^a-zA-Z0-9_-]/g, '_');
-  const pdfFileName = `Statement_${cleanParty}_${todayStr.replace(/\s+/g, '_')}.pdf`;
-
-  container.innerHTML = `
-    <div id="pdfStatementRenderArea" style="font-family:'Segoe UI',Arial,sans-serif;color:#1E293B;background:#FFFFFF;max-width:780px;margin:0 auto;padding:24px;">
-      <div style="font-size:13px;line-height:1.5;color:#334155;margin-bottom:18px;">
-        ${overdueAmountAbove45 > 0
-          ? `Hello! Your account balance of <b>₹${Number(overdueAmountAbove45).toLocaleString('en-IN')}</b> was overdue (&gt;45 days) as of <b>${todayStr}</b> (Total pending: <b>₹${Number(grossSubtotal).toLocaleString('en-IN')}</b>).`
-          : `Hello! Statement of account as of <b>${todayStr}</b>. Current pending balance: <b>₹${Number(grossSubtotal).toLocaleString('en-IN')}</b>.`}
-      </div>
-      <div style="text-align:center;font-size:18px;font-weight:800;color:#0F172A;margin-bottom:4px;">SKIL LIFESTYLE LLP</div>
-      <div style="text-align:center;margin-bottom:16px;">
-        <div style="font-size:15px;font-weight:700;">${escapeHtml(partyName)}</div>
-        <div style="font-size:11.5px;color:#475569;">${party.gstin ? 'GSTIN: ' + party.gstin : ''} ${party.state || ''}</div>
-      </div>
-      <table style="width:100%;border-collapse:collapse;margin-bottom:18px;font-size:12px;">
-        <thead>
-          <tr style="background:#F1F5F9;color:#0F172A;">
-            <th style="border:1px solid #94A3B8;padding:7px;text-align:center;">Date</th>
-            <th style="border:1px solid #94A3B8;padding:7px;text-align:center;">Ref. No.</th>
-            <th style="border:1px solid #94A3B8;padding:7px;text-align:right;">Pending (₹)</th>
-            <th style="border:1px solid #94A3B8;padding:7px;text-align:center;">Due on</th>
-            <th style="border:1px solid #94A3B8;padding:7px;text-align:center;">Age (Days)</th>
-          </tr>
-        </thead>
-        <tbody>
-          ${selectedBills.map(b => `
-            <tr>
-              <td style="border:1px solid #CBD5E1;padding:6px;text-align:center;">${b.formattedDate || b.date}</td>
-              <td style="border:1px solid #CBD5E1;padding:6px;text-align:center;font-weight:700;">#${escapeHtml(b.voucherNumber)}</td>
-              <td style="border:1px solid #CBD5E1;padding:6px;text-align:right;">₹${Number(b.unpaidAmount !== undefined ? b.unpaidAmount : b.gross).toLocaleString('en-IN')}</td>
-              <td style="border:1px solid #CBD5E1;padding:6px;text-align:center;">${b.formattedDueDate || b.dueDate || '—'}</td>
-              <td style="border:1px solid #CBD5E1;padding:6px;text-align:center;font-weight:700;color:${(b.daysElapsed || 0) > 45 ? '#DC2626' : '#16A34A'};">${b.daysElapsed || 0}</td>
-            </tr>
-          `).join('')}
-        </tbody>
-      </table>
-      <div style="background:#F0FDF4;border:1px solid #BBF7D0;border-radius:6px;padding:12px 16px;margin-bottom:18px;font-size:12px;">
-        <div>Total Pending: <b>₹${Number(grossSubtotal).toLocaleString('en-IN')}</b></div>
-        <div>Less 5% CD on Taxable (₹${Number(taxableSubtotal).toLocaleString('en-IN')}): <b>-₹${Number(cdDeduction).toLocaleString('en-IN')}</b></div>
-        <div style="font-size:13.5px;font-weight:800;color:#15803D;margin-top:6px;">NET PAYABLE TO TRANSFER: ₹${Number(netBills).toLocaleString('en-IN')}</div>
-      </div>
-      <div style="font-size:11px;color:#475569;border-top:1px solid #E2E8F0;padding-top:12px;">
-        <b>SKIL LIFESTYLE LLP</b> &bull; GSTIN: 37AFZFS2777J1ZV &bull; Mob: 9348343310<br>
-        <b>Bank:</b> Union Bank of India | Rayagada &bull; <b>A/c:</b> 348621010000129 &bull; <b>IFSC:</b> UBIN0934861
-      </div>
-    </div>
-  `;
-
-  const renderElem = document.getElementById('pdfStatementRenderArea');
-  if (!window.html2pdf || !renderElem) {
-    window.skilTriggerPrint(`SKIL_Statement_${cleanParty}`);
+  if (selectedBills.length === 0) {
+    alert('Please select at least one invoice first.');
     return;
   }
-  const opt = {
-    margin: [8, 8, 8, 8],
-    filename: pdfFileName,
-    image: { type: 'jpeg', quality: 0.98 },
-    html2canvas: { scale: 2, useCORS: true },
-    jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
-  };
-  try {
-    if (mode === 'share') {
-      const pdfWorker = html2pdf().set(opt).from(renderElem);
-      const pdfBlob = await pdfWorker.outputPdf('blob');
-      const pdfFile = new File([pdfBlob], pdfFileName, { type: 'application/pdf' });
-      if (navigator.canShare && navigator.canShare({ files: [pdfFile] })) {
-        await navigator.share({ title: `Statement - ${partyName}`, text: waText, files: [pdfFile] });
-      } else {
-        await pdfWorker.save(pdfFileName);
-      }
-    } else if (mode === 'download') {
-      await html2pdf().set(opt).from(renderElem).save(pdfFileName);
-    } else {
-      window.skilTriggerPrint(`SKIL_Statement_${cleanParty}`);
+  const totalBalance = selectedBills.reduce((sum, b) => sum + Number(b.unpaidAmount !== undefined ? b.unpaidAmount : b.gross || 0), 0);
+  openAgingPdfColumnsModalWithContext({
+    partyName,
+    party,
+    bills: selectedBills,
+    totalBalance,
+    taxableSubtotal,
+    cdDeduction,
+    netBills,
+    shareText: waText
+  });
+};
+
+function buildAgingStatementPdfHtml(ctx, cols) {
+  const { partyName, party, bills, totalBalance, taxableSubtotal, cdDeduction, netBills } = ctx;
+  const todayStr = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+  const headers = [];
+  if (cols.date) headers.push('<th style="border:1px solid #334155;padding:7px 8px;text-align:left;">Date</th>');
+  if (cols.invoiceNo) headers.push('<th style="border:1px solid #334155;padding:7px 8px;text-align:left;">Invoice No.</th>');
+  if (cols.gross) headers.push('<th style="border:1px solid #334155;padding:7px 8px;text-align:right;">Bill Amt (₹)</th>');
+  if (cols.paid) headers.push('<th style="border:1px solid #334155;padding:7px 8px;text-align:right;">Paid (₹)</th>');
+  if (cols.amount) headers.push('<th style="border:1px solid #334155;padding:7px 8px;text-align:right;">Amount (₹)</th>');
+  if (cols.dueDate) headers.push('<th style="border:1px solid #334155;padding:7px 8px;text-align:center;">Due Date</th>');
+  if (cols.aging) headers.push('<th style="border:1px solid #334155;padding:7px 8px;text-align:center;">Aging</th>');
+  if (cols.status) headers.push('<th style="border:1px solid #334155;padding:7px 8px;text-align:center;">Status</th>');
+
+  const colCount = headers.length;
+  const rowsHtml = bills.map((b, idx) => {
+    const unpaid = Number(b.unpaidAmount !== undefined ? b.unpaidAmount : (b.gross !== undefined ? b.gross : b.amount) || 0);
+    const grossAmt = Number(b.gross !== undefined ? b.gross : b.amount || 0);
+    const paidAmt = Number(b.settledAmount || Math.max(0, grossAmt - unpaid));
+    const days = Number(b.daysElapsed || 0);
+    const bg = idx % 2 === 1 ? '#F8FAFC' : '#FFFFFF';
+    const cells = [];
+    if (cols.date) cells.push(`<td style="border:1px solid #CBD5E1;padding:6px 8px;text-align:left;white-space:nowrap;">${escapeHtml(b.formattedDate || b.date || '—')}</td>`);
+    if (cols.invoiceNo) cells.push(`<td style="border:1px solid #CBD5E1;padding:6px 8px;text-align:left;font-weight:700;color:#0F172A;">#${escapeHtml(b.voucherNumber || '—')}</td>`);
+    if (cols.gross) cells.push(`<td style="border:1px solid #CBD5E1;padding:6px 8px;text-align:right;">${formatINR(grossAmt)}</td>`);
+    if (cols.paid) cells.push(`<td style="border:1px solid #CBD5E1;padding:6px 8px;text-align:right;color:#15803D;">${paidAmt > 0 ? formatINR(paidAmt) : '—'}</td>`);
+    if (cols.amount) cells.push(`<td style="border:1px solid #CBD5E1;padding:6px 8px;text-align:right;font-weight:700;color:#0F172A;">${formatINR(unpaid)}</td>`);
+    if (cols.dueDate) cells.push(`<td style="border:1px solid #CBD5E1;padding:6px 8px;text-align:center;white-space:nowrap;">${escapeHtml(b.formattedDueDate || b.dueDate || '—')}</td>`);
+    if (cols.aging) cells.push(`<td style="border:1px solid #CBD5E1;padding:6px 8px;text-align:center;font-weight:700;color:${days > 45 ? '#DC2626' : '#0F172A'};">${days}d</td>`);
+    if (cols.status) {
+      const tag = unpaid <= 0 ? 'PAID' : (days > 90 ? '90+d' : days > 60 ? '61-90d' : days > 45 ? '46-60d' : days > 30 ? '31-45d' : '0-30d');
+      cells.push(`<td style="border:1px solid #CBD5E1;padding:6px 8px;text-align:center;font-size:10.5px;font-weight:700;">${tag}</td>`);
     }
-  } catch {
-    window.skilTriggerPrint(`SKIL_Statement_${cleanParty}`);
+    return `<tr style="background:${bg};">${cells.join('')}</tr>`;
+  }).join('');
+
+  return `
+    <div id="pdfStatementRenderArea" style="font-family:'Segoe UI',Arial,sans-serif;color:#0F172A;background:#FFFFFF;width:720px;margin:0 auto;padding:20px;">
+      <div style="border-bottom:2px solid #1E293B;padding-bottom:10px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:flex-end;">
+        <div>
+          <div style="font-size:17px;font-weight:800;color:#0F172A;letter-spacing:-0.2px;">SKIL LIFESTYLE LLP</div>
+          <div style="font-size:10.5px;color:#475569;margin-top:2px;">GSTIN: 37AFZFS2777J1ZV &bull; Visakhapatnam</div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:12px;font-weight:800;color:#1E293B;text-transform:uppercase;">Aging Statement</div>
+          <div style="font-size:10.5px;color:#475569;">As of ${todayStr}</div>
+        </div>
+      </div>
+
+      <div style="background:#F8FAFC;border:1px solid #CBD5E1;border-radius:6px;padding:10px 12px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <div style="font-size:10px;font-weight:700;color:#64748B;text-transform:uppercase;">Party</div>
+          <div style="font-size:13.5px;font-weight:800;color:#0F172A;">${escapeHtml(partyName)}</div>
+          ${party?.gstin || party?.state ? `<div style="font-size:10.5px;color:#475569;margin-top:1px;">${party.gstin ? 'GSTIN: ' + escapeHtml(party.gstin) : ''} ${party.state ? '• ' + escapeHtml(party.state) : ''}</div>` : ''}
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:10px;font-weight:700;color:#64748B;text-transform:uppercase;">Total Balance (${bills.length} Bills)</div>
+          <div style="font-size:16px;font-weight:800;color:#0F172A;">${formatINR(totalBalance)}</div>
+        </div>
+      </div>
+
+      <table style="width:100%;border-collapse:collapse;margin-bottom:14px;font-size:11.5px;">
+        <thead>
+          <tr style="background:#1E293B;color:#FFFFFF;">${headers.join('')}</tr>
+        </thead>
+        <tbody>${rowsHtml}</tbody>
+        <tfoot>
+          <tr style="background:#E2E8F0;font-weight:800;color:#0F172A;">
+            <td colspan="${Math.max(1, colCount)}" style="border:1px solid #334155;padding:8px 10px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span>TOTAL BALANCE (${bills.length} Bill${bills.length === 1 ? '' : 's'})</span>
+                <span style="font-size:13.5px;">${formatINR(totalBalance)}</span>
+              </div>
+            </td>
+          </tr>
+        </tfoot>
+      </table>
+
+      ${cols.cdBox ? `
+        <div style="background:#F0FDF4;border:1px solid #BBF7D0;border-radius:6px;padding:10px 14px;margin-bottom:12px;font-size:11.5px;">
+          <div>Total Balance: <b>${formatINR(totalBalance)}</b></div>
+          <div>Less 5% CD on Taxable (${formatINR(taxableSubtotal)}): <b>-${formatINR(cdDeduction)}</b></div>
+          <div style="font-size:13px;font-weight:800;color:#15803D;margin-top:4px;">NET PAYABLE (WITH 5% CD): ${formatINR(netBills)}</div>
+        </div>
+      ` : ''}
+
+      ${cols.bankFooter ? `
+        <div style="font-size:10.5px;color:#475569;border-top:1px solid #CBD5E1;padding-top:10px;">
+          <b>Bank Details:</b> SKIL LIFESTYLE LLP &bull; Union Bank of India | Rayagada &bull; <b>A/c:</b> 348621010000129 &bull; <b>IFSC:</b> UBIN0934861
+        </div>
+      ` : ''}
+    </div>
+  `;
+}
+
+window.executeAgingPdfExport = async function(mode = 'share') {
+  const ctx = window.activeAgingPdfContext;
+  if (!ctx) return;
+  const cols = readAgingPdfColsFromModal();
+  const hasTableCol = cols.date || cols.invoiceNo || cols.amount || cols.aging || cols.dueDate || cols.gross || cols.paid || cols.status;
+  if (!hasTableCol) {
+    alert('Please select at least one table column to include in the PDF.');
+    return;
   }
+
+  const statusEl = document.getElementById('pdfColStatusMsg');
+  if (statusEl) {
+    statusEl.innerText = mode === 'share' ? 'Preparing PDF to share...' : (mode === 'download' ? 'Saving PDF...' : 'Preparing print...');
+    statusEl.style.display = 'block';
+  }
+
+  const todayTag = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }).replace(/\s+/g, '_');
+  const cleanParty = safeFilePart(ctx.partyName || 'Party');
+  const pdfFileName = `Aging_${cleanParty}_${todayTag}.pdf`;
+  const html = buildAgingStatementPdfHtml(ctx, cols);
+
+  try {
+    await window.renderHtmlToPdfAndDispatch({
+      html,
+      filename: pdfFileName,
+      mode,
+      shareTitle: `Aging Statement - ${ctx.partyName}`,
+      shareText: ctx.shareText || ''
+    });
+    const modal = document.getElementById('agingPdfColumnsModal');
+    if (modal) modal.style.display = 'none';
+  } catch (err) {
+    alert('Could not generate PDF: ' + (err?.message || err));
+  } finally {
+    if (statusEl) statusEl.style.display = 'none';
+  }
+};
+
+window.generateAndShareStatementPdf = async function(mode = 'share') {
+  window.openAgingPdfFromSettlement(mode);
 };
 
 // ==========================================================================
@@ -2596,22 +2879,18 @@ function getActiveLedgerReport() {
 window.downloadPartyLedgerPdf = async function() {
   const report = getActiveLedgerReport();
   if (!report) return;
-  const container = document.getElementById('printStatementContainer');
-  if (!container) return;
-  container.innerHTML = buildPartyLedgerPrintHtml(report, false);
+  const html = buildPartyLedgerPrintHtml(report, false);
   const fileBase = `SKIL_Ledger_${safeFilePart(report.partyName)}_as_of_${report.asOfDate}`;
-  const renderElem = document.getElementById('pdfPartyLedgerRenderArea');
-  if (window.html2pdf && renderElem) {
-    try {
-      await window.html2pdf().set({
-        margin: [8, 8, 8, 8], filename: `${fileBase}.pdf`,
-        image: { type: 'jpeg', quality: 0.98 }, html2canvas: { scale: 2, useCORS: true },
-        jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
-      }).from(renderElem).save();
-      return;
-    } catch {}
+  try {
+    await window.renderHtmlToPdfAndDispatch({
+      html,
+      filename: `${fileBase}.pdf`,
+      mode: 'download',
+      shareTitle: `Ledger Statement - ${report.partyName}`
+    });
+  } catch {
+    window.skilTriggerPrint(fileBase);
   }
-  window.skilTriggerPrint(fileBase);
 };
 
 window.downloadPartyLedgerHtml = function() {
@@ -3045,9 +3324,20 @@ function setupModalEvents() {
     if (text) window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
   });
 
-  document.getElementById('btnShareStatementPdf')?.addEventListener('click', () => generateAndShareStatementPdf('share'));
-  document.getElementById('btnDownloadStatementPdf')?.addEventListener('click', () => generateAndShareStatementPdf('download'));
-  document.getElementById('btnPrintStatementPdf')?.addEventListener('click', () => generateAndShareStatementPdf('print'));
+  document.getElementById('btnShareStatementPdf')?.addEventListener('click', () => openAgingPdfFromSettlement('share'));
+  document.getElementById('btnDownloadStatementPdf')?.addEventListener('click', () => openAgingPdfFromSettlement('download'));
+  document.getElementById('btnPrintStatementPdf')?.addEventListener('click', () => openAgingPdfFromSettlement('print'));
+
+  const pdfColModal = document.getElementById('agingPdfColumnsModal');
+  document.getElementById('btnClosePdfColumnsModal')?.addEventListener('click', () => { if (pdfColModal) pdfColModal.style.display = 'none'; });
+  if (pdfColModal) pdfColModal.addEventListener('click', (e) => { if (e.target === pdfColModal) pdfColModal.style.display = 'none'; });
+  document.getElementById('btnResetPdfColsDefault')?.addEventListener('click', () => {
+    try { localStorage.setItem(AGING_PDF_COLS_STORAGE_KEY, JSON.stringify(DEFAULT_AGING_PDF_COLS)); } catch {}
+    applyAgingPdfColsToModal(DEFAULT_AGING_PDF_COLS);
+  });
+  document.getElementById('btnConfirmSharePdf')?.addEventListener('click', () => executeAgingPdfExport('share'));
+  document.getElementById('btnConfirmDownloadPdf')?.addEventListener('click', () => executeAgingPdfExport('download'));
+  document.getElementById('btnConfirmPrintPdf')?.addEventListener('click', () => executeAgingPdfExport('print'));
 }
 
 function setupFilterEvents() {

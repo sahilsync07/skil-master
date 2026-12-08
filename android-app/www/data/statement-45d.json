@@ -3,11 +3,11 @@
     "company": "SKIL LIFESTYLE LLP",
     "location": "Rayagada, Odisha",
     "group": "Sundry Debtors",
-    "periodStartIso": "2026-10-21",
-    "periodEndIso": "2026-12-05",
-    "periodLabel": "21/10/2026 to 05/12/2026",
+    "periodStartIso": "2026-10-24",
+    "periodEndIso": "2026-12-08",
+    "periodLabel": "24/10/2026 to 08/12/2026",
     "durationDays": 45,
-    "generatedAt": "2026-12-05T04:01:47.044Z",
+    "generatedAt": "2026-12-08T12:17:44.694Z",
     "rows": [
       {
         "partyName": "M/S.SHREE FOOTWEAR",
@@ -605,7 +605,7 @@
         "city": "Andhra Pradesh",
         "state": "Andhra Pradesh",
         "gstin": "37AITPY3095L2Z1",
-        "mobile": "",
+        "mobile": "8328050325",
         "openingBalance": 0,
         "openingBills": [],
         "openingBillsSum": 0,
@@ -614,15 +614,15 @@
             "date": "2026-12-04",
             "voucherType": "Sales",
             "voucherNumber": "SKIL-115",
-            "amount": 206785,
+            "amount": 206791,
             "cartons": null,
             "narration": "PARAMOUNT 25 CB XPANIA"
           }
         ],
-        "billsTotal45d": 206785,
+        "billsTotal45d": 206791,
         "payments45d": [],
         "paymentsTotal45d": 0,
-        "closingBalance": 206785
+        "closingBalance": 206791
       },
       {
         "partyName": "K G N FOOTWARE",
@@ -809,18 +809,19 @@
         "state": "Andhra Pradesh",
         "gstin": "37BKVPC0433M1ZV",
         "mobile": "8608709708",
-        "openingBalance": 0,
-        "openingBills": [],
-        "openingBillsSum": 0,
-        "bills45d": [
+        "openingBalance": 65029,
+        "openingBills": [
           {
             "date": "2026-10-21",
             "voucherType": "Sales",
             "voucherNumber": "SKIL-058",
-            "amount": 65029,
-            "cartons": 9,
-            "narration": "FAMOUS 9CTN"
-          },
+            "originalAmount": 65029,
+            "remainingAmount": 65029,
+            "cartons": 9
+          }
+        ],
+        "openingBillsSum": 65029,
+        "bills45d": [
           {
             "date": "2026-11-19",
             "voucherType": "Sales",
@@ -830,7 +831,7 @@
             "narration": "FAMOUS 15CTNS"
           }
         ],
-        "billsTotal45d": 171776,
+        "billsTotal45d": 106747,
         "payments45d": [
           {
             "date": "2026-11-21",
@@ -1036,29 +1037,21 @@
         "state": "Odisha",
         "gstin": "21AZKPP2729C1ZN",
         "mobile": "",
-        "openingBalance": 170306,
+        "openingBalance": 70306,
         "openingBills": [
           {
             "date": "2026-09-09",
             "voucherType": "Sales",
             "voucherNumber": "SKIL-023",
             "originalAmount": 170306,
-            "remainingAmount": 170306,
+            "remainingAmount": 70306,
             "cartons": 20
           }
         ],
-        "openingBillsSum": 170306,
+        "openingBillsSum": 70306,
         "bills45d": [],
         "billsTotal45d": 0,
         "payments45d": [
-          {
-            "date": "2026-10-22",
-            "voucherType": "Receipt",
-            "voucherNumber": "15",
-            "amount": 100000,
-            "modeHint": "Bank",
-            "narration": ""
-          },
           {
             "date": "2026-11-17",
             "voucherType": "Receipt",
@@ -1068,72 +1061,8 @@
             "narration": ""
           }
         ],
-        "paymentsTotal45d": 150000,
+        "paymentsTotal45d": 50000,
         "closingBalance": 20306
-      },
-      {
-        "partyName": "MAHAVIR SHOE HOUSE",
-        "city": "Dhenkanal",
-        "state": "Odisha",
-        "gstin": "21BGYPB6336B1ZO",
-        "mobile": "",
-        "openingBalance": 408993,
-        "openingBills": [
-          {
-            "date": "2026-09-19",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-035",
-            "originalAmount": 267292,
-            "remainingAmount": 267292,
-            "cartons": 31
-          },
-          {
-            "date": "2026-10-08",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-054",
-            "originalAmount": 141701,
-            "remainingAmount": 141701,
-            "cartons": 17
-          }
-        ],
-        "openingBillsSum": 408993,
-        "bills45d": [],
-        "billsTotal45d": 0,
-        "payments45d": [
-          {
-            "date": "2026-10-23",
-            "voucherType": "Receipt",
-            "voucherNumber": "14",
-            "amount": 389518,
-            "modeHint": "Bank",
-            "narration": ""
-          },
-          {
-            "date": "2026-10-23",
-            "voucherType": "Credit Note",
-            "voucherNumber": "7",
-            "amount": 19475,
-            "modeHint": "5% CD",
-            "narration": "Being Credit Note issued to MAHAVIR SHOE HOUSE towards 5% Cash Discount on total value of sales invoices (SKIL-035 dt. 19-09-2026 & SKIL-054 dt. 08-10-2026) amounting to Rs. 4,08,993.00."
-          }
-        ],
-        "paymentsTotal45d": 408993,
-        "closingBalance": 0
-      },
-      {
-        "partyName": "SALIM KHAN KGN, RAJAM",
-        "city": "Rajam",
-        "state": "Andhra Pradesh",
-        "gstin": "",
-        "mobile": "",
-        "openingBalance": 0,
-        "openingBills": [],
-        "openingBillsSum": 0,
-        "bills45d": [],
-        "billsTotal45d": 0,
-        "payments45d": [],
-        "paymentsTotal45d": 0,
-        "closingBalance": 0
       },
       {
         "partyName": "M/s Sri Brundabana Enterprises, Rayagada",
@@ -1200,9 +1129,33 @@
             "amount": 197849,
             "cartons": 26,
             "narration": "SBE 26CTNS"
+          },
+          {
+            "date": "2026-12-07",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-116",
+            "amount": 18727,
+            "cartons": 4,
+            "narration": "SBE 4 CTNS"
+          },
+          {
+            "date": "2026-12-07",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-117",
+            "amount": 17948,
+            "cartons": 3,
+            "narration": "SBE 3CTNS"
+          },
+          {
+            "date": "2026-12-07",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-118",
+            "amount": 5981,
+            "cartons": 1,
+            "narration": "SBE 1CTN"
           }
         ],
-        "billsTotal45d": 735760,
+        "billsTotal45d": 778416,
         "payments45d": [
           {
             "date": "2026-11-17",
@@ -1214,7 +1167,37 @@
           }
         ],
         "paymentsTotal45d": 4974,
-        "closingBalance": -39922
+        "closingBalance": 2734
+      },
+      {
+        "partyName": "MAHAVIR SHOE HOUSE",
+        "city": "Dhenkanal",
+        "state": "Odisha",
+        "gstin": "21BGYPB6336B1ZO",
+        "mobile": "",
+        "openingBalance": 0,
+        "openingBills": [],
+        "openingBillsSum": 0,
+        "bills45d": [],
+        "billsTotal45d": 0,
+        "payments45d": [],
+        "paymentsTotal45d": 0,
+        "closingBalance": 0
+      },
+      {
+        "partyName": "SALIM KHAN KGN, RAJAM",
+        "city": "Rajam",
+        "state": "Andhra Pradesh",
+        "gstin": "",
+        "mobile": "",
+        "openingBalance": 0,
+        "openingBills": [],
+        "openingBillsSum": 0,
+        "bills45d": [],
+        "billsTotal45d": 0,
+        "payments45d": [],
+        "paymentsTotal45d": 0,
+        "closingBalance": 0
       }
     ]
   },
@@ -1222,11 +1205,11 @@
     "company": "SKIL LIFESTYLE LLP",
     "location": "Rayagada, Odisha",
     "group": "Sundry Creditors",
-    "periodStartIso": "2026-10-21",
-    "periodEndIso": "2026-12-05",
-    "periodLabel": "21/10/2026 to 05/12/2026",
+    "periodStartIso": "2026-10-24",
+    "periodEndIso": "2026-12-08",
+    "periodLabel": "24/10/2026 to 08/12/2026",
     "durationDays": 45,
-    "generatedAt": "2026-12-05T04:01:47.045Z",
+    "generatedAt": "2026-12-08T12:17:44.694Z",
     "rows": [
       {
         "partyName": "Ajanta Shoes India Pvt. Ltd.",
@@ -1653,9 +1636,33 @@
             "amount": 22117,
             "cartons": 4,
             "narration": "SF 4CTNS"
+          },
+          {
+            "date": "2026-12-07",
+            "voucherType": "Purchase",
+            "voucherNumber": "115",
+            "amount": 18769,
+            "cartons": 4,
+            "narration": "SBE 4 CTNS"
+          },
+          {
+            "date": "2026-12-07",
+            "voucherType": "Purchase",
+            "voucherNumber": "116",
+            "amount": 17689,
+            "cartons": 3,
+            "narration": "SBE 3CTNS"
+          },
+          {
+            "date": "2026-12-07",
+            "voucherType": "Purchase",
+            "voucherNumber": "117",
+            "amount": 5982,
+            "cartons": 1,
+            "narration": "SBE 1CTN"
           }
         ],
-        "billsTotal45d": 3383227,
+        "billsTotal45d": 3425667,
         "payments45d": [
           {
             "date": "2026-10-31",
@@ -1739,7 +1746,7 @@
           }
         ],
         "paymentsTotal45d": 945137.38,
-        "closingBalance": 2296817.39
+        "closingBalance": 2339257.39
       },
       {
         "partyName": "XPANIA FOOTCARE LLP",
@@ -1747,14 +1754,14 @@
         "state": "Kerala",
         "gstin": "32AAAFX4582E1ZB",
         "mobile": "9961388877",
-        "openingBalance": 800089,
+        "openingBalance": 700089,
         "openingBills": [
           {
             "date": "2026-09-09",
             "voucherType": "Purchase",
             "voucherNumber": "23",
             "originalAmount": 170306,
-            "remainingAmount": 170306,
+            "remainingAmount": 70306,
             "cartons": 20
           },
           {
@@ -1790,7 +1797,7 @@
             "cartons": 13
           }
         ],
-        "openingBillsSum": 800089,
+        "openingBillsSum": 700089,
         "bills45d": [
           {
             "date": "2026-12-04",
@@ -1803,14 +1810,6 @@
         ],
         "billsTotal45d": 206781,
         "payments45d": [
-          {
-            "date": "2026-10-22",
-            "voucherType": "Payment",
-            "voucherNumber": "22",
-            "amount": 100000,
-            "modeHint": "Bank",
-            "narration": ""
-          },
           {
             "date": "2026-11-04",
             "voucherType": "Payment",
@@ -1828,7 +1827,7 @@
             "narration": ""
           }
         ],
-        "paymentsTotal45d": 400000,
+        "paymentsTotal45d": 300000,
         "closingBalance": 606870
       },
       {
@@ -1837,18 +1836,19 @@
         "state": "Kerala",
         "gstin": "32AANFC7817J1Z8",
         "mobile": "9388475777",
-        "openingBalance": 0,
-        "openingBills": [],
-        "openingBillsSum": 0,
-        "bills45d": [
+        "openingBalance": 65029,
+        "openingBills": [
           {
             "date": "2026-10-21",
             "voucherType": "Purchase",
             "voucherNumber": "58",
-            "amount": 65029,
-            "cartons": 9,
-            "narration": "FAMOUS 9CTN"
-          },
+            "originalAmount": 65029,
+            "remainingAmount": 65029,
+            "cartons": 9
+          }
+        ],
+        "openingBillsSum": 65029,
+        "bills45d": [
           {
             "date": "2026-11-09",
             "voucherType": "Purchase",
@@ -1882,7 +1882,7 @@
             "narration": "SF 13CTNS CUBIX"
           }
         ],
-        "billsTotal45d": 408981,
+        "billsTotal45d": 343952,
         "payments45d": [],
         "paymentsTotal45d": 0,
         "closingBalance": 408981
