@@ -2804,6 +2804,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ CARINA/2 04 MRP128/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e3",
+    "name": "AJ CARINA/2 04 MRP128/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1218,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e3",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1218",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CARINA/2 04 MRP128/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CARINA/2 04 MRP128/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ CARINA/2 05/08 MRP128/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000002a6",
     "name": "AJ CARINA/2 05/08 MRP128/-",
@@ -2852,6 +2903,312 @@
         }
       },
       "@_NAME": "AJ CARINA/2 05/08 MRP128/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CARINA/2 05 MRP128/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e4",
+    "name": "AJ CARINA/2 05 MRP128/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1219,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e4",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1219",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CARINA/2 05 MRP128/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CARINA/2 05 MRP128/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CARINA/2 06 MRP128/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e5",
+    "name": "AJ CARINA/2 06 MRP128/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1220,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e5",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1220",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CARINA/2 06 MRP128/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CARINA/2 06 MRP128/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CARINA/2 07 MRP128/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e6",
+    "name": "AJ CARINA/2 07 MRP128/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1221,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e6",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1221",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CARINA/2 07 MRP128/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CARINA/2 07 MRP128/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CARINA/2 08 MRP128/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e7",
+    "name": "AJ CARINA/2 08 MRP128/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1222,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e7",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1222",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CARINA/2 08 MRP128/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CARINA/2 08 MRP128/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CARINA/2 PINK 04/07 MRP131/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ee",
+    "name": "AJ CARINA/2 PINK 04/07 MRP131/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1231,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ee",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1231",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CARINA/2 PINK 04/07 MRP131/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CARINA/2 PINK 04/07 MRP131/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CARINA/2 SKY 04/07 MRP131/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ef",
+    "name": "AJ CARINA/2 SKY 04/07 MRP131/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1232,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ef",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1232",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CARINA/2 SKY 04/07 MRP131/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CARINA/2 SKY 04/07 MRP131/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -3974,6 +4331,57 @@
         }
       },
       "@_NAME": "AJ CEL 1023 S.GRN 04/07 MRP120/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CEL 1023 S.GRN 05/07 MRP123/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003da",
+    "name": "AJ CEL 1023 S.GRN 05/07 MRP123/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1210,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003da",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1210",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CEL 1023 S.GRN 05/07 MRP123/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CEL 1023 S.GRN 05/07 MRP123/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -5558,6 +5966,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ CG 37 AQUA 06/10 MRP321/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003dc",
+    "name": "AJ CG 37 AQUA 06/10 MRP321/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1212,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003dc",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1212",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CG 37 AQUA 06/10 MRP321/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CG 37 AQUA 06/10 MRP321/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ CG 37 AQUA 07/10 MRP319/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000002e2",
     "name": "AJ CG 37 AQUA 07/10 MRP319/-",
@@ -5759,6 +6218,57 @@
         }
       },
       "@_NAME": "AJ CG 37 BEIGE 07/10 MRP319/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CG 37 BLACK 06/10 MRP319/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003db",
+    "name": "AJ CG 37 BLACK 06/10 MRP319/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1211,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003db",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1211",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CG 37 BLACK 06/10 MRP319/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CG 37 BLACK 06/10 MRP319/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -7802,6 +8312,159 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ CG 48 N.BLUE/RED 07/10 MRP319/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d5",
+    "name": "AJ CG 48 N.BLUE/RED 07/10 MRP319/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1204,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d5",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1204",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CG 48 N.BLUE/RED 07/10 MRP319/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CG 48 N.BLUE/RED 07/10 MRP319/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CG 48 N.BLUE/SKY 06/10 MRP319/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003dd",
+    "name": "AJ CG 48 N.BLUE/SKY 06/10 MRP319/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1213,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003dd",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1213",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CG 48 N.BLUE/SKY 06/10 MRP319/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CG 48 N.BLUE/SKY 06/10 MRP319/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CG 48 N.BLUE/SKY 07/10 MRP319/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003de",
+    "name": "AJ CG 48 N.BLUE/SKY 07/10 MRP319/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1214,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003de",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1214",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CG 48 N.BLUE/SKY 07/10 MRP319/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CG 48 N.BLUE/SKY 07/10 MRP319/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ CG 49 BROWN 06/09 MRP319/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000001d2",
     "name": "AJ CG 49 BROWN 06/09 MRP319/-",
@@ -8309,6 +8972,108 @@
         }
       },
       "@_NAME": "AJ CG 57 N.BLUE 06/10 MRP319/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CG 62 BLACK 06/10 MRP319/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003df",
+    "name": "AJ CG 62 BLACK 06/10 MRP319/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1215,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003df",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1215",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CG 62 BLACK 06/10 MRP319/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CG 62 BLACK 06/10 MRP319/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CG 62 F.GREEN 06/10 MRP319/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e0",
+    "name": "AJ CG 62 F.GREEN 06/10 MRP319/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1216,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e0",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1216",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CG 62 F.GREEN 06/10 MRP319/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CG 62 F.GREEN 06/10 MRP319/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -9587,57 +10352,6 @@
       "@_RESERVEDNAME": ""
     }
   },
-  "AJ CUSHION 024 06/09 MRP146/-": {
-    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000114",
-    "name": "AJ CUSHION 024 06/09 MRP146/-",
-    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
-    "baseUnit": "Pairs",
-    "additionalUnit": "Box",
-    "openingBalance": "",
-    "openingValue": 0,
-    "alterId": 414,
-    "raw": {
-      "GUID": {
-        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000114",
-        "@_TYPE": "String"
-      },
-      "PARENT": {
-        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
-        "@_TYPE": "String"
-      },
-      "BASEUNITS": {
-        "#text": "Pairs",
-        "@_TYPE": "String"
-      },
-      "ADDITIONALUNITS": {
-        "#text": "Box",
-        "@_TYPE": "String"
-      },
-      "ALTERID": {
-        "#text": "414",
-        "@_TYPE": "Number"
-      },
-      "OPENINGBALANCE": {
-        "@_TYPE": "Quantity"
-      },
-      "OPENINGVALUE": {
-        "#text": "0.00",
-        "@_TYPE": "Amount"
-      },
-      "LANGUAGENAME.LIST": {
-        "NAME.LIST": {
-          "NAME": "AJ CUSHION 024 06/09 MRP146/-",
-          "@_TYPE": "String"
-        },
-        "LANGUAGEID": {
-          "#text": "1033",
-          "@_TYPE": "Number"
-        }
-      },
-      "@_NAME": "AJ CUSHION 024 06/09 MRP146/-",
-      "@_RESERVEDNAME": ""
-    }
-  },
   "AJ CUSHION 024 06 MRP146/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000020f",
     "name": "AJ CUSHION 024 06 MRP146/-",
@@ -9944,6 +10658,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ CUSHION 024 BEIGE 06/10 MRP146/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d9",
+    "name": "AJ CUSHION 024 BEIGE 06/10 MRP146/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1208,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d9",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1208",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CUSHION 024 BEIGE 06/10 MRP146/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CUSHION 024 BEIGE 06/10 MRP146/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ CUSHION 024 BLB 02/05 MRP137/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000035d",
     "name": "AJ CUSHION 024 BLB 02/05 MRP137/-",
@@ -10046,6 +10811,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ CUSHION 024 BLB 05 MRP137/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e9",
+    "name": "AJ CUSHION 024 BLB 05 MRP137/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1227,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e9",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1227",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CUSHION 024 BLB 05 MRP137/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CUSHION 024 BLB 05 MRP137/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ CUSHION 024 BLB 06/09 MRP146/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000002ff",
     "name": "AJ CUSHION 024 BLB 06/09 MRP146/-",
@@ -10145,6 +10961,57 @@
         }
       },
       "@_NAME": "AJ CUSHION 024 BLB 06/10 MRP146/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CUSHION 024 BLB 10 MRP146/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e8",
+    "name": "AJ CUSHION 024 BLB 10 MRP146/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1224,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003e8",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1224",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CUSHION 024 BLB 10 MRP146/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CUSHION 024 BLB 10 MRP146/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -10301,6 +11168,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ CUSHION 024 BLUE 04 MRP137/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ea",
+    "name": "AJ CUSHION 024 BLUE 04 MRP137/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1226,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ea",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1226",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CUSHION 024 BLUE 04 MRP137/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CUSHION 024 BLUE 04 MRP137/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ CUSHION 024 BLUE 05 MRP137/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000020e",
     "name": "AJ CUSHION 024 BLUE 05 MRP137/-",
@@ -10352,6 +11270,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ CUSHION 024 BLUE 06/09 MRP146/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000114",
+    "name": "AJ CUSHION 024 BLUE 06/09 MRP146/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1209,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000114",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1209",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CUSHION 024 BLUE 06/09 MRP146/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CUSHION 024 BLUE 06/09 MRP146/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ CUSHION 024 BLUE 06/10 MRP146/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000000ea",
     "name": "AJ CUSHION 024 BLUE 06/10 MRP146/-",
@@ -10400,6 +11369,159 @@
         }
       },
       "@_NAME": "AJ CUSHION 024 BLUE 06/10 MRP146/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CUSHION 024 BLUE 06 MRP146/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003eb",
+    "name": "AJ CUSHION 024 BLUE 06 MRP146/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1228,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003eb",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1228",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CUSHION 024 BLUE 06 MRP146/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CUSHION 024 BLUE 06 MRP146/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CUSHION 024 BLUE 07 MRP146/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ec",
+    "name": "AJ CUSHION 024 BLUE 07 MRP146/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1229,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ec",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1229",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CUSHION 024 BLUE 07 MRP146/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CUSHION 024 BLUE 07 MRP146/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ CUSHION 024 BLUE 08 MRP146/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ed",
+    "name": "AJ CUSHION 024 BLUE 08 MRP146/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1230,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ed",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1230",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ CUSHION 024 BLUE 08 MRP146/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ CUSHION 024 BLUE 08 MRP146/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -20603,6 +21725,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "AJ PUG 8483/1 06/09 MRP329/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d7",
+    "name": "AJ PUG 8483/1 06/09 MRP329/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1206,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d7",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1206",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ PUG 8483/1 06/09 MRP329/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ PUG 8483/1 06/09 MRP329/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "AJ PUG 8483/1 BLK 06/10 MRP329/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000175",
     "name": "AJ PUG 8483/1 BLK 06/10 MRP329/-",
@@ -21314,6 +22487,57 @@
         }
       },
       "@_NAME": "AJ PUG 8511/1 06/10 MRP299/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ PUG 8511/1 07/10 MRP299/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d8",
+    "name": "AJ PUG 8511/1 07/10 MRP299/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1207,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d8",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1207",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ PUG 8511/1 07/10 MRP299/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ PUG 8511/1 07/10 MRP299/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -23405,6 +24629,57 @@
         }
       },
       "@_NAME": "AJ PUL 9343/80 05/08 MRP339/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "AJ PUL 9353/9 04/07 MRP289/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d6",
+    "name": "AJ PUL 9353/9 04/07 MRP289/-",
+    "stockGroup": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1205,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d6",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "AJANTA SHOES (INDIA) PRIVATE LIMITED",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1205",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "AJ PUL 9353/9 04/07 MRP289/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "AJ PUL 9353/9 04/07 MRP289/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -25958,6 +27233,108 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "CB 10276 IVORY 06/10 MRP559/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a8",
+    "name": "CB 10276 IVORY 06/10 MRP559/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1159,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a8",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1159",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 10276 IVORY 06/10 MRP559/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 10276 IVORY 06/10 MRP559/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 20086 GRN 10/12 MRP359/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c7",
+    "name": "CB 20086 GRN 10/12 MRP359/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1190,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c7",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1190",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 20086 GRN 10/12 MRP359/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 20086 GRN 10/12 MRP359/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "CB 21521 BLACK 05/09 MRP318/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000002f0",
     "name": "CB 21521 BLACK 05/09 MRP318/-",
@@ -26006,6 +27383,159 @@
         }
       },
       "@_NAME": "CB 21521 BLACK 05/09 MRP318/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 21521 MAROON 05/09 MRP318/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c5",
+    "name": "CB 21521 MAROON 05/09 MRP318/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1188,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c5",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1188",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 21521 MAROON 05/09 MRP318/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 21521 MAROON 05/09 MRP318/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 21521 WHITE 05/09 MRP318/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c0",
+    "name": "CB 21521 WHITE 05/09 MRP318/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1183,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c0",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1183",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 21521 WHITE 05/09 MRP318/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 21521 WHITE 05/09 MRP318/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 21535 LAV 01/04 MRP290/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ca",
+    "name": "CB 21535 LAV 01/04 MRP290/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1193,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ca",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1193",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 21535 LAV 01/04 MRP290/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 21535 LAV 01/04 MRP290/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -26162,6 +27692,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "CB 21576 BISCUIT 05/09 MRP329/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c4",
+    "name": "CB 21576 BISCUIT 05/09 MRP329/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1187,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c4",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1187",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 21576 BISCUIT 05/09 MRP329/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 21576 BISCUIT 05/09 MRP329/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "CB 21576 BLACK 05/09 MRP329/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000002ef",
     "name": "CB 21576 BLACK 05/09 MRP329/-",
@@ -26261,6 +27842,57 @@
         }
       },
       "@_NAME": "CB 21577 WINE 05/09 MRP319/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 21584 SILVER 01/04 MRP296/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003be",
+    "name": "CB 21584 SILVER 01/04 MRP296/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1181,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003be",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1181",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 21584 SILVER 01/04 MRP296/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 21584 SILVER 01/04 MRP296/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -26468,6 +28100,108 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "CB 21603 BLACK 05/09 MRP299/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a9",
+    "name": "CB 21603 BLACK 05/09 MRP299/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1160,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a9",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1160",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 21603 BLACK 05/09 MRP299/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 21603 BLACK 05/09 MRP299/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 21603 CREAM 05/09 MRP299/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ac",
+    "name": "CB 21603 CREAM 05/09 MRP299/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1163,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ac",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1163",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 21603 CREAM 05/09 MRP299/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 21603 CREAM 05/09 MRP299/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "CB 21607 CREAM 05/09 MRP359/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000380",
     "name": "CB 21607 CREAM 05/09 MRP359/-",
@@ -26519,6 +28253,312 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "CB 21610 BLACK 05/09 MRP339/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003aa",
+    "name": "CB 21610 BLACK 05/09 MRP339/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1161,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003aa",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1161",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 21610 BLACK 05/09 MRP339/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 21610 BLACK 05/09 MRP339/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 21610 CREAM 05/09 MRP339/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a4",
+    "name": "CB 21610 CREAM 05/09 MRP339/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1155,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a4",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1155",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 21610 CREAM 05/09 MRP339/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 21610 CREAM 05/09 MRP339/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 21612 CREAM 05/09 MRP339/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003bf",
+    "name": "CB 21612 CREAM 05/09 MRP339/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1182,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003bf",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1182",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 21612 CREAM 05/09 MRP339/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 21612 CREAM 05/09 MRP339/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 24078 BLK 04/08 MRP367/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c9",
+    "name": "CB 24078 BLK 04/08 MRP367/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1192,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c9",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1192",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 24078 BLK 04/08 MRP367/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 24078 BLK 04/08 MRP367/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 24112 BISCUIT 04/08 MRP379/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c6",
+    "name": "CB 24112 BISCUIT 04/08 MRP379/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1189,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c6",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1189",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 24112 BISCUIT 04/08 MRP379/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 24112 BISCUIT 04/08 MRP379/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 24112 BLK 04/08 MRP379/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c8",
+    "name": "CB 24112 BLK 04/08 MRP379/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1191,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c8",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1191",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 24112 BLK 04/08 MRP379/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 24112 BLK 04/08 MRP379/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "CB 24129 GRN 04/08 MRP399/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-0000037e",
     "name": "CB 24129 GRN 04/08 MRP399/-",
@@ -26567,6 +28607,108 @@
         }
       },
       "@_NAME": "CB 24129 GRN 04/08 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 24140 GRP 04/08 MRP359/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003cb",
+    "name": "CB 24140 GRP 04/08 MRP359/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1194,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003cb",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1194",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 24140 GRP 04/08 MRP359/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 24140 GRP 04/08 MRP359/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 24506 BRN 05/09 MRP433/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c1",
+    "name": "CB 24506 BRN 05/09 MRP433/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1184,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c1",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1184",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 24506 BRN 05/09 MRP433/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 24506 BRN 05/09 MRP433/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -26672,6 +28814,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "CB 24520 BLK 04/08 MRP429/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c2",
+    "name": "CB 24520 BLK 04/08 MRP429/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1185,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c2",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1185",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 24520 BLK 04/08 MRP429/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 24520 BLK 04/08 MRP429/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "CB 24521 BISCUIT 04/08 MRP429/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000319",
     "name": "CB 24521 BISCUIT 04/08 MRP429/-",
@@ -26771,6 +28964,57 @@
         }
       },
       "@_NAME": "CB 24523 GREEN 05/09 MRP459/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 24530 BLACK 04/08 MRP469/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ab",
+    "name": "CB 24530 BLACK 04/08 MRP469/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1162,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ab",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1162",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 24530 BLACK 04/08 MRP469/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 24530 BLACK 04/08 MRP469/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -26924,6 +29168,108 @@
         }
       },
       "@_NAME": "CB 29507 MAROON 04/09 MRP389/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 29521 BLACK 04/09 MRP379/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a3",
+    "name": "CB 29521 BLACK 04/09 MRP379/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1154,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a3",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1154",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 29521 BLACK 04/09 MRP379/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 29521 BLACK 04/09 MRP379/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 38800 GRN 06/10 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d4",
+    "name": "CB 38800 GRN 06/10 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1203,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d4",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1203",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 38800 GRN 06/10 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 38800 GRN 06/10 MRP399/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -27179,6 +29525,108 @@
         }
       },
       "@_NAME": "CB 50433 FOSSIL 05/09 MRP349/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 50522 OLV 05/09 MRP389/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b0",
+    "name": "CB 50522 OLV 05/09 MRP389/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1167,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b0",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1167",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 50522 OLV 05/09 MRP389/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 50522 OLV 05/09 MRP389/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 50522 PPL 05/09 MRP389/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003af",
+    "name": "CB 50522 PPL 05/09 MRP389/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1166,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003af",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1166",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 50522 PPL 05/09 MRP389/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 50522 PPL 05/09 MRP389/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -27947,6 +30395,108 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "CB 74020 GOLD 01/04 MRP329/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ae",
+    "name": "CB 74020 GOLD 01/04 MRP329/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1165,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ae",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1165",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 74020 GOLD 01/04 MRP329/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 74020 GOLD 01/04 MRP329/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 74020 SILVER 01/04 MRP329/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ad",
+    "name": "CB 74020 SILVER 01/04 MRP329/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1164,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ad",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1164",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 74020 SILVER 01/04 MRP329/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 74020 SILVER 01/04 MRP329/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "CB 74532 BLACK 05/09 MRP349/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000002eb",
     "name": "CB 74532 BLACK 05/09 MRP349/-",
@@ -27998,6 +30548,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "CB 74532 LAV 05/09 MRP349/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c3",
+    "name": "CB 74532 LAV 05/09 MRP349/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1186,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003c3",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1186",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 74532 LAV 05/09 MRP349/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 74532 LAV 05/09 MRP349/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "CB 74559 BEIGE 05/09 MRP349/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000002ed",
     "name": "CB 74559 BEIGE 05/09 MRP349/-",
@@ -28046,6 +30647,159 @@
         }
       },
       "@_NAME": "CB 74559 BEIGE 05/09 MRP349/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 74563 GREY 05/09 MRP359/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a7",
+    "name": "CB 74563 GREY 05/09 MRP359/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1158,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a7",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1158",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 74563 GREY 05/09 MRP359/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 74563 GREY 05/09 MRP359/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 74563 PINK 05/09 MRP359/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a6",
+    "name": "CB 74563 PINK 05/09 MRP359/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1157,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a6",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1157",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 74563 PINK 05/09 MRP359/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 74563 PINK 05/09 MRP359/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 76532 LAV 05/09 MRP369/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a5",
+    "name": "CB 76532 LAV 05/09 MRP369/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1156,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003a5",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1156",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 76532 LAV 05/09 MRP369/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 76532 LAV 05/09 MRP369/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -28253,6 +31007,414 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "CB 81000 GRP 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d2",
+    "name": "CB 81000 GRP 05/09 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1201,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d2",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1201",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 81000 GRP 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 81000 GRP 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 81004 BLK 05/09 MRP389/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d1",
+    "name": "CB 81004 BLK 05/09 MRP389/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1200,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d1",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1200",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 81004 BLK 05/09 MRP389/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 81004 BLK 05/09 MRP389/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 81008 BRN 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003cf",
+    "name": "CB 81008 BRN 05/09 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1198,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003cf",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1198",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 81008 BRN 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 81008 BRN 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 81008 CRM 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d0",
+    "name": "CB 81008 CRM 05/09 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1199,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d0",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1199",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 81008 CRM 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 81008 CRM 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 83006 BRN 05/09 MRP419/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ce",
+    "name": "CB 83006 BRN 05/09 MRP419/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1197,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ce",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1197",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 83006 BRN 05/09 MRP419/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 83006 BRN 05/09 MRP419/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 87005 BRN 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003cd",
+    "name": "CB 87005 BRN 05/09 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1196,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003cd",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1196",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 87005 BRN 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 87005 BRN 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 87014 BRN 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003cc",
+    "name": "CB 87014 BRN 05/09 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1195,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003cc",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1195",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 87014 BRN 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 87014 BRN 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "CB 87017 BRN 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d3",
+    "name": "CB 87017 BRN 05/09 MRP399/-",
+    "stockGroup": "CUBIX FOOTCARE",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1202,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003d3",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "CUBIX FOOTCARE",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1202",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "CB 87017 BRN 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "CB 87017 BRN 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "XP 0807 PINK 05/09 MRP419/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000396",
     "name": "XP 0807 PINK 05/09 MRP419/-",
@@ -28304,15 +31466,66 @@
       "@_RESERVEDNAME": ""
     }
   },
-  "XP 12A4 PISTA 05/09 MRP479/-": {
-    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000266",
-    "name": "XP 12A4 PISTA 05/09 MRP479/-",
+  "XP 1103 BLK 05/09 MRP389/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003bc",
+    "name": "XP 1103 BLK 05/09 MRP389/-",
     "stockGroup": "XPANIA FOOTCARE LLP",
     "baseUnit": "Pairs",
     "additionalUnit": "Box",
     "openingBalance": "",
     "openingValue": 0,
-    "alterId": 791,
+    "alterId": 1179,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003bc",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1179",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP 1103 BLK 05/09 MRP389/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP 1103 BLK 05/09 MRP389/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP 12A4 PISTA 05/09 MRP389/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000266",
+    "name": "XP 12A4 PISTA 05/09 MRP389/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1223,
     "raw": {
       "GUID": {
         "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000266",
@@ -28331,7 +31544,7 @@
         "@_TYPE": "String"
       },
       "ALTERID": {
-        "#text": "791",
+        "#text": "1223",
         "@_TYPE": "Number"
       },
       "OPENINGBALANCE": {
@@ -28343,7 +31556,7 @@
       },
       "LANGUAGENAME.LIST": {
         "NAME.LIST": {
-          "NAME": "XP 12A4 PISTA 05/09 MRP479/-",
+          "NAME": "XP 12A4 PISTA 05/09 MRP389/-",
           "@_TYPE": "String"
         },
         "LANGUAGEID": {
@@ -28351,7 +31564,7 @@
           "@_TYPE": "Number"
         }
       },
-      "@_NAME": "XP 12A4 PISTA 05/09 MRP479/-",
+      "@_NAME": "XP 12A4 PISTA 05/09 MRP389/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -28607,6 +31820,57 @@
         }
       },
       "@_NAME": "XP 2203 BLACK 05/09 MRP349/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP 2205 PEACH 05/09 MRP359/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003bb",
+    "name": "XP 2205 PEACH 05/09 MRP359/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1178,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003bb",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1178",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP 2205 PEACH 05/09 MRP359/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP 2205 PEACH 05/09 MRP359/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -29273,6 +32537,57 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "XP 90043 BLK 05/09 MRP339/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ba",
+    "name": "XP 90043 BLK 05/09 MRP339/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1177,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003ba",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1177",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP 90043 BLK 05/09 MRP339/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP 90043 BLK 05/09 MRP339/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "XP A25 PINK 05/08 MRP430/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000001b5",
     "name": "XP A25 PINK 05/08 MRP430/-",
@@ -29678,6 +32993,57 @@
         }
       },
       "@_NAME": "XP A 75 BLACK 05/08 MRP439/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP A 77 PEACH 05/08 MRP439/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b4",
+    "name": "XP A 77 PEACH 05/08 MRP439/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1171,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b4",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1171",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP A 77 PEACH 05/08 MRP439/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP A 77 PEACH 05/08 MRP439/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -30239,6 +33605,57 @@
         }
       },
       "@_NAME": "XP AIDA 13A6 PEACOCK 05/09 MRP449/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP AIDA 13A6 SULTHAN 05/09 MRP449/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003bd",
+    "name": "XP AIDA 13A6 SULTHAN 05/09 MRP449/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1180,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003bd",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1180",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP AIDA 13A6 SULTHAN 05/09 MRP449/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP AIDA 13A6 SULTHAN 05/09 MRP449/-",
       "@_RESERVEDNAME": ""
     }
   },
@@ -32282,6 +35699,210 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "XP C 253 LAV 05/09 MRP349/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b1",
+    "name": "XP C 253 LAV 05/09 MRP349/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1168,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b1",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1168",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP C 253 LAV 05/09 MRP349/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP C 253 LAV 05/09 MRP349/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP C 265 BRN 05/09 MRP359/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b7",
+    "name": "XP C 265 BRN 05/09 MRP359/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1174,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b7",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1174",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP C 265 BRN 05/09 MRP359/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP C 265 BRN 05/09 MRP359/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP C 266 PEACH 01/04 MRP339/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b9",
+    "name": "XP C 266 PEACH 01/04 MRP339/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1176,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b9",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1176",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP C 266 PEACH 01/04 MRP339/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP C 266 PEACH 01/04 MRP339/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP C 266 PEACH 10/13 MRP329/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b8",
+    "name": "XP C 266 PEACH 10/13 MRP329/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1175,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b8",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1175",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP C 266 PEACH 10/13 MRP329/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP C 266 PEACH 10/13 MRP329/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "XP C 267 BEIGE 01/04 MRP339/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-00000392",
     "name": "XP C 267 BEIGE 01/04 MRP339/-",
@@ -32792,6 +36413,108 @@
       "@_RESERVEDNAME": ""
     }
   },
+  "XP E 76 BEIGE 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b6",
+    "name": "XP E 76 BEIGE 05/09 MRP399/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1173,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b6",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1173",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP E 76 BEIGE 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP E 76 BEIGE 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP E 86 GREY 05/09 MRP399/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b2",
+    "name": "XP E 86 GREY 05/09 MRP399/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1169,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b2",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1169",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP E 86 GREY 05/09 MRP399/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP E 86 GREY 05/09 MRP399/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
   "XP J 150 PEACH 05/09 MRP399/-": {
     "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000001ed",
     "name": "XP J 150 PEACH 05/09 MRP399/-",
@@ -33146,6 +36869,108 @@
         }
       },
       "@_NAME": "XP W14 BISCUIT 10/12 MRP419/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP W17 BEIGE 10/12 MRP419/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b3",
+    "name": "XP W17 BEIGE 10/12 MRP419/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1170,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b3",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1170",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP W17 BEIGE 10/12 MRP419/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP W17 BEIGE 10/12 MRP419/-",
+      "@_RESERVEDNAME": ""
+    }
+  },
+  "XP Z 30 GEORGIE 05/09 MRP449/-": {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b5",
+    "name": "XP Z 30 GEORGIE 05/09 MRP449/-",
+    "stockGroup": "XPANIA FOOTCARE LLP",
+    "baseUnit": "Pairs",
+    "additionalUnit": "Box",
+    "openingBalance": "",
+    "openingValue": 0,
+    "alterId": 1172,
+    "raw": {
+      "GUID": {
+        "#text": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000003b5",
+        "@_TYPE": "String"
+      },
+      "PARENT": {
+        "#text": "XPANIA FOOTCARE LLP",
+        "@_TYPE": "String"
+      },
+      "BASEUNITS": {
+        "#text": "Pairs",
+        "@_TYPE": "String"
+      },
+      "ADDITIONALUNITS": {
+        "#text": "Box",
+        "@_TYPE": "String"
+      },
+      "ALTERID": {
+        "#text": "1172",
+        "@_TYPE": "Number"
+      },
+      "OPENINGBALANCE": {
+        "@_TYPE": "Quantity"
+      },
+      "OPENINGVALUE": {
+        "#text": "0.00",
+        "@_TYPE": "Amount"
+      },
+      "LANGUAGENAME.LIST": {
+        "NAME.LIST": {
+          "NAME": "XP Z 30 GEORGIE 05/09 MRP449/-",
+          "@_TYPE": "String"
+        },
+        "LANGUAGEID": {
+          "#text": "1033",
+          "@_TYPE": "Number"
+        }
+      },
+      "@_NAME": "XP Z 30 GEORGIE 05/09 MRP449/-",
       "@_RESERVEDNAME": ""
     }
   },

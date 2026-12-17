@@ -47,8 +47,8 @@ jobs:
             echo "Changed files in commit:"
             echo "$CHANGED_FILES"
             
-            # Check if web code, android native code, or workflow itself was modified
-            if echo "$CHANGED_FILES" | grep -qE '^(web/(index\.html|app\.js|style\.css|tracking-ui\.js|manifest\.json)|android-app/|\.github/workflows/)'; then
+            # Check if web UI code, android native code, or workflow itself was modified (ignore data/documents JSONs)
+            if echo "$CHANGED_FILES" | grep -qE '^(web/(index\.html|app\.js|style\.css|tracking-ui\.js|manifest\.json)|android-app/(android/|capacitor\.config\.json|package\.json|www/(index\.html|app\.js|style\.css|tracking-ui\.js|manifest\.json))|\.github/workflows/)'; then
               echo "IS_FULL_BUILD=true" >> "$GITHUB_ENV"
               echo ">> Code/UI files changed: Triggering full Android Release build"
             else

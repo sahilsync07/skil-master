@@ -235,6 +235,7 @@ class FolderUpdater {
     // 2. User Document Subfolders
     const userDocsPrefixes = [
       'Purchases',
+      'Supplier Bills Monthly',
       'Bank',
       'Official Documentation',
       'Vendor Ledgers',
@@ -273,6 +274,7 @@ class FolderUpdater {
     // User Docs
     const userDocsPrefixes = [
       'Purchases',
+      'Supplier Bills Monthly',
       'Bank',
       'Official Documentation',
       'Vendor Ledgers',

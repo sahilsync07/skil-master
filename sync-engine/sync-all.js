@@ -7,6 +7,7 @@ const { generateAllOpenDebtorPdfs } = require('./generate-pdf-statement');
 const { generateLedgerData } = require('./generate-ledger-data');
 const { generateStatement45Files } = require('./statement45-service');
 const { pushAllToSupabase } = require('./supabase-sync');
+const { syncGoogleSheet } = require('./gsheet-sync');
 const { execSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
@@ -178,6 +179,17 @@ async function syncAll(options = {}) {
     console.log('   ✅ Directory timestamps aligned.\n');
   } catch (fErr) {
     console.warn('   ⚠️ Folder updater notice:', fErr.message, '\n');
+  }
+
+  // 9a. Sync new Sales bills & Party Name dropdown validation to Google Sheet (SKIL Master)
+  if (options.skipSheets !== true) {
+    console.log('📊 Syncing new bills & party list to Google Sheets (SKIL Master)...');
+    try {
+      const sheetRes = await syncGoogleSheet({ vouchers, ledgers });
+      console.log(`   ✅ Google Sheet: +${sheetRes.addedRows} new rows | ${sheetRes.totalDataRows} total bills | ${sheetRes.partyDropdownCount} dropdown parties\n`);
+    } catch (gsErr) {
+      console.warn('   ⚠️ Google Sheet sync warning:', gsErr.message, '\n');
+    }
   }
 
   // 9b. Push Live Snapshots, Ledgers & Vouchers to Supabase Cloud

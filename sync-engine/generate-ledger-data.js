@@ -387,6 +387,28 @@ function detectSettlementMode(v, targetLedger) {
   return v.voucherType;
 }
 
+function formatBillRangeLabel(billNumbers) {
+  if (!billNumbers || billNumbers.length === 0) return '';
+  if (billNumbers.length === 1) return billNumbers[0];
+  const nums = billNumbers.map(no => {
+    const m = String(no).match(/(\d+)$/);
+    return { raw: no, num: m ? parseInt(m[1], 10) : NaN };
+  });
+  if (nums.some(x => isNaN(x.num))) return billNumbers.join(', ');
+  nums.sort((a, b) => a.num - b.num);
+  const parts = [];
+  let runStart = nums[0], runPrev = nums[0];
+  for (let i = 1; i < nums.length; i++) {
+    if (nums[i].num === runPrev.num + 1) runPrev = nums[i];
+    else {
+      parts.push(runStart.num === runPrev.num ? runStart.raw : `${runStart.raw} to ${runPrev.raw}`);
+      runStart = nums[i]; runPrev = nums[i];
+    }
+  }
+  parts.push(runStart.num === runPrev.num ? runStart.raw : `${runStart.raw} to ${runPrev.raw}`);
+  return parts.join(', ');
+}
+
 function buildCdAllocations(vouchers) {
   const cdByInvoice = new Map();
   const salesByNo = new Map();
@@ -416,8 +438,17 @@ function buildCdAllocations(vouchers) {
         bills[ranked[k].i].floor -= 1;
       }
     }
+    const rangeLabel = formatBillRangeLabel(invList);
     for (const b of bills) {
-      cdByInvoice.set(b.no, { cdAmount: b.floor, cdCreditNoteNo: `CN-${cn.voucherNumber}`, cdCreditNoteDate: cnDate });
+      cdByInvoice.set(b.no, {
+        cdAmount: b.floor,
+        cdCreditNoteNo: `CN-${cn.voucherNumber}`,
+        cnDisplayNo: `CN #${cn.voucherNumber}`,
+        cdCreditNoteDate: cnDate,
+        cnTotalAmount: cnAmt,
+        billNumbers: invList,
+        rangeLabel
+      });
     }
   }
   return cdByInvoice;
@@ -585,6 +616,18 @@ function generateLedgerData(options = {}) {
           cdCreditNoteNo,
           cdCreditNoteDate,
           netAfterCd: round2(gross - cdAmount),
+          cnApplied: (isDebtor && cdInfo && !isCancelled) ? round2(cdInfo.cdAmount) : (isCancelled ? gross : 0),
+          cashApplied: 0,
+          cnRefs: (isDebtor && cdInfo && !isCancelled) ? [{
+            id: cdInfo.cdCreditNoteNo,
+            no: cdInfo.cnDisplayNo,
+            date: formatDmy(cdInfo.cdCreditNoteDate),
+            amount: round2(cdInfo.cdAmount),
+            totalAmount: round2(cdInfo.cnTotalAmount),
+            billNumbers: cdInfo.billNumbers,
+            rangeLabel: cdInfo.rangeLabel
+          }] : [],
+          paymentRefs: [],
           settledAmount: isCancelled ? gross : 0,
           unpaidAmount: isCancelled ? 0 : gross,
           status: isCancelled ? 'CANCELLED' : 'OPEN',
@@ -609,15 +652,26 @@ function generateLedgerData(options = {}) {
       }
     }
 
-    // FIFO allocation of settlements against active non-cancelled bills
-    // Notice: For DELIGHT FOOT WEAR, CN #8 (59971) specifically cancelled SKIL-071 (59971), so exclude both from active FIFO pool
+    // Step 1: Tagged CNs are already on bills (cnApplied/cnRefs).
+    // Step 2: Allocate remaining cash payments & untagged notes in strict chronological FIFO (earlier bill first!)
     if (isDebtor || isCreditor) {
-      let fifoPool = 0;
+      const taggedCnIds = new Set();
+      bills.forEach(b => (b.cnRefs || []).forEach(r => taggedCnIds.add(r.id)));
+
+      const cashSources = [];
+      let refundToDeduct = 0;
       for (const s of settlements) {
-        if (isDebtor && pName === 'DELIGHT FOOT WEAR' && s.voucherType === 'Credit Note' && s.voucherNumber === '8') {
-          continue; // cancels SKIL-071 specifically
-        }
-        fifoPool = round2(fifoPool + s.amount);
+        if (isDebtor && pName === 'DELIGHT FOOT WEAR' && s.voucherType === 'Credit Note' && s.voucherNumber === '8') continue;
+        if (s.voucherType === 'Credit Note' && taggedCnIds.has(`CN-${s.voucherNumber}`)) continue;
+        if (s.amount < 0) refundToDeduct = round2(refundToDeduct + Math.abs(s.amount));
+        else if (s.amount > 0) cashSources.push({ ...s, remaining: s.amount });
+      }
+
+      for (const src of cashSources) {
+        if (refundToDeduct <= 0.005) break;
+        const cut = round2(Math.min(src.remaining, refundToDeduct));
+        src.remaining = round2(src.remaining - cut);
+        refundToDeduct = round2(refundToDeduct - cut);
       }
 
       const chronBills = [...bills]
@@ -625,12 +679,25 @@ function generateLedgerData(options = {}) {
         .sort((a, b) => a.billingDate.localeCompare(b.billingDate) || a.voucherNumber.localeCompare(b.voucherNumber, undefined, { numeric: true }));
 
       for (const b of chronBills) {
-        if (fifoPool <= 0.005) break;
-        const alloc = round2(Math.min(b.grossAmount, fifoPool));
-        b.settledAmount = alloc;
-        b.unpaidAmount = round2(b.grossAmount - alloc);
-        fifoPool = round2(fifoPool - alloc);
-        b.status = b.unpaidAmount <= 0.5 ? 'PAID' : (alloc > 0 ? 'PARTIAL' : 'OPEN');
+        let needCash = round2(Math.max(0, b.grossAmount - (b.cnApplied || 0)));
+        for (const src of cashSources) {
+          if (needCash <= 0.005) break;
+          if (src.remaining <= 0.005) continue;
+          const alloc = round2(Math.min(needCash, src.remaining));
+          src.remaining = round2(src.remaining - alloc);
+          needCash = round2(needCash - alloc);
+          b.cashApplied = round2((b.cashApplied || 0) + alloc);
+          const lbl = src.voucherType === 'Receipt' ? 'Rcpt' : (src.voucherType === 'Payment' ? 'Pay' : (src.voucherType === 'Debit Note' ? 'DN' : 'CN'));
+          b.paymentRefs.push({
+            no: `${lbl} #${src.voucherNumber}`,
+            date: src.formattedDate,
+            amount: alloc,
+            totalVoucherAmount: src.amount
+          });
+        }
+        b.settledAmount = round2((b.cnApplied || 0) + (b.cashApplied || 0));
+        b.unpaidAmount = round2(Math.max(0, b.grossAmount - b.settledAmount));
+        b.status = b.unpaidAmount <= 0.5 ? 'PAID' : (b.settledAmount > 0.5 ? 'PARTIAL' : 'OPEN');
       }
     }
 
