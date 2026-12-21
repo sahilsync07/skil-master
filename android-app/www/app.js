@@ -1,6 +1,6 @@
 /**
- * SKIL Master v4.0 — Clean, Fast, Mobile-First Business App
- * 4 Focused Views: Aging — Days, Aging — Category, Ledger, Supplier Bills
+ * SKIL Master v5.0 — Clean, Fast, Mobile-First Business App
+ * 3 Core Tabs: Suppliers, Customers, Compliances & Almanac
  */
 
 const SUPABASE_URL = 'https://psykhsowmqtdffqcsbxf.supabase.co';
@@ -18,29 +18,46 @@ function isCapacitorNative() {
 }
 
 const state = {
-  activeTab: 'aging-days',
+  activeTab: 'customers',     // 'suppliers' | 'customers' | 'almanac'
   dataSource: 'local',
   status: null,
   aging: null,
   ledgers: [],
   ledgerData: null,
+  statement45d: null,
+  daybookNotes: [],
 
-  // Aging — Days state
-  daysGroup: 'debtor',       // 'debtor' | 'creditor'
-  daysFilter: 'due',         // 'due' | 'overdue45' | 'all' | 'cleared'
+  // Tab sub-navigation
+  supplierSubTab: 'bills',    // 'bills' | 'sheet45' | 'ledger'
+  customerSubTab: 'days',     // 'days' | 'category' | 'sheet45' | 'ledger'
+  almanacSubTab: 'directory', // 'directory' | 'journal' | 'credit-notes' | 'debit-notes' | 'agreements' | 'compliances'
 
-  // Aging — Category state
-  catGroup: 'debtor',        // 'debtor' | 'creditor'
-  catBucketFilter: 'all',    // 'all' | 'under30' | '31to45' | '46to60' | '61to90' | 'over90'
+  // Aging — Days state (Customers = Debtors)
+  daysGroup: 'debtor',
+  daysFilter: 'due',
+
+  // Aging — Category state (Customers = Debtors)
+  catGroup: 'debtor',
+  catBucketFilter: 'all',
 
   // Ledger state
   selectedLedger: '',
-  ledgerSubTab: 'statement', // 'statement' | 'bills'
+  ledgerSubTab: 'statement',
   currentLedgerReport: null,
 
   // Supplier Bills state
-  supplierFilter: 'all',     // 'all' | 'ajanta' | 'xpania' | 'cubix'
-  supplierViewMode: 'bills', // 'bills' | 'open' | 'payments'
+  supplierFilter: 'all',
+  supplierViewMode: 'bills',
+
+  // Almanac filter states
+  dirFilter: 'all',           // 'all' | 'debtor' | 'creditor'
+  dirSearch: '',
+  journalMode: 'vouchers',    // 'vouchers' | 'diary'
+  journalType: 'all',
+  journalMonth: 'all',
+  journalSearch: '',
+  cnSearch: '',
+  dnSearch: '',
 
   // Settlement modal state
   statementStyle: 'biz'
@@ -276,7 +293,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   setupSyncButton();
   setupModalEvents();
 
-  document.getElementById('btnRefreshApp')?.addEventListener('click', () => refreshAllData());
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible' && Date.now() - (window._lastRefreshAt || 0) > 60000) {
       refreshAllData();
@@ -287,10 +303,9 @@ document.addEventListener('DOMContentLoaded', async () => {
 
 function setupNavigation() {
   const titleMap = {
-    'aging-days': 'Aging — Days',
-    'aging-category': 'Aging — Category',
-    'ledger': 'Ledger',
-    'supplier-bills': 'Supplier Bills'
+    'suppliers': 'Suppliers',
+    'customers': 'Customers',
+    'almanac': 'Compliances & Almanac'
   };
 
   const sidebarBtns = document.querySelectorAll('.sidebar-nav .nav-link');
@@ -298,6 +313,11 @@ function setupNavigation() {
 
   window.navigateToTab = function(tab) {
     if (!tab) return;
+    // Backward compatibility aliases
+    if (tab === 'aging-days') { state.customerSubTab = 'days'; tab = 'customers'; }
+    else if (tab === 'aging-category') { state.customerSubTab = 'category'; tab = 'customers'; }
+    else if (tab === 'ledger') { state.customerSubTab = 'ledger'; tab = 'customers'; }
+    else if (tab === 'supplier-bills') { state.supplierSubTab = 'bills'; tab = 'suppliers'; }
     state.activeTab = tab;
 
     sidebarBtns.forEach(b => b.classList.toggle('active', b.getAttribute('data-tab') === tab));
@@ -316,6 +336,69 @@ function setupNavigation() {
   sidebarBtns.forEach(btn => btn.addEventListener('click', () => window.navigateToTab(btn.getAttribute('data-tab'))));
   bottomBtns.forEach(btn => btn.addEventListener('click', () => window.navigateToTab(btn.getAttribute('data-tab'))));
 }
+
+function mountSharedLedger(targetId) {
+  const panel = document.getElementById('sharedLedgerPanel');
+  const target = document.getElementById(targetId);
+  if (panel && target && panel.parentElement !== target) {
+    target.appendChild(panel);
+  }
+}
+
+window.setSupplierSubTab = function(sub) {
+  state.supplierSubTab = sub || 'bills';
+  document.querySelectorAll('[data-supp-sub]').forEach(b => b.classList.toggle('active', b.getAttribute('data-supp-sub') === state.supplierSubTab));
+  const pBills = document.getElementById('suppPanelBills');
+  const p45 = document.getElementById('suppPanelSheet45');
+  const pLed = document.getElementById('suppPanelLedger');
+  if (pBills) pBills.style.display = state.supplierSubTab === 'bills' ? 'flex' : 'none';
+  if (p45) p45.style.display = state.supplierSubTab === 'sheet45' ? 'flex' : 'none';
+  if (pLed) pLed.style.display = state.supplierSubTab === 'ledger' ? 'flex' : 'none';
+  if (state.supplierSubTab === 'bills') renderSupplierBillsView();
+  else if (state.supplierSubTab === 'sheet45') render45DaySheet('creditor', 'supp45Container');
+  else if (state.supplierSubTab === 'ledger') {
+    mountSharedLedger('suppLedgerMount');
+    if (!state.selectedLedger || !/ajanta|xpania|cubix/i.test(state.selectedLedger)) {
+      const creds = (state.ledgerData?.parties || []).filter(p => p.category === 'creditor');
+      if (creds[0]) state.selectedLedger = creds[0].partyName;
+    }
+    renderLedgerView();
+  }
+  if (window.lucide) lucide.createIcons();
+};
+
+window.setCustomerSubTab = function(sub) {
+  state.customerSubTab = sub || 'days';
+  document.querySelectorAll('[data-cust-sub]').forEach(b => b.classList.toggle('active', b.getAttribute('data-cust-sub') === state.customerSubTab));
+  const pDays = document.getElementById('custPanelDays');
+  const pCat = document.getElementById('custPanelCategory');
+  const p45 = document.getElementById('custPanelSheet45');
+  const pLed = document.getElementById('custPanelLedger');
+  if (pDays) pDays.style.display = state.customerSubTab === 'days' ? 'flex' : 'none';
+  if (pCat) pCat.style.display = state.customerSubTab === 'category' ? 'flex' : 'none';
+  if (p45) p45.style.display = state.customerSubTab === 'sheet45' ? 'flex' : 'none';
+  if (pLed) pLed.style.display = state.customerSubTab === 'ledger' ? 'flex' : 'none';
+  if (state.customerSubTab === 'days') renderAgingDaysView();
+  else if (state.customerSubTab === 'category') renderAgingCategoryView();
+  else if (state.customerSubTab === 'sheet45') render45DaySheet('debtor', 'cust45Container');
+  else if (state.customerSubTab === 'ledger') {
+    mountSharedLedger('custLedgerMount');
+    renderLedgerView();
+  }
+  if (window.lucide) lucide.createIcons();
+};
+
+window.setAlmanacSubTab = function(sub) {
+  state.almanacSubTab = sub || 'directory';
+  document.querySelectorAll('[data-alm-sub]').forEach(b => b.classList.toggle('active', b.getAttribute('data-alm-sub') === state.almanacSubTab));
+  renderAlmanacView();
+  if (window.lucide) lucide.createIcons();
+};
+
+window.openAgreementsSection = function() {
+  state.almanacSubTab = 'agreements';
+  window.navigateToTab('almanac');
+};
 
 // ==========================================================================
 // FAST LIVE DATA FETCHING (PC SERVER -> FRESHEST CLOUD [SUPABASE/GITHUB] -> IDB CACHE -> LOCAL)
@@ -546,11 +629,13 @@ async function refreshAllData() {
       window._cloudSourceOrder = cloudInfo.sourceOrder;
     }
 
-    const [statusRes, agingRes, ledgersRes, ledgerDataRes] = await Promise.all([
+    const [statusRes, agingRes, ledgersRes, ledgerDataRes, stmt45Res, diaryRes] = await Promise.all([
       cloudInfo.status ? Promise.resolve(cloudInfo.status) : smartFetch('/api/status', 'status.json'),
       smartFetch('/api/data/aging', 'aging.json'),
       smartFetch('/api/data/ledgers?limit=500', 'ledgers.json'),
       smartFetch('/api/data/ledger-data', 'ledger-data.json'),
+      smartFetch('/api/data/statement-45d', 'statement-45d.json'),
+      smartFetch('/api/data/daybook-notes', 'daybook-notes.json'),
       loadInvoiceManifest()
     ]);
 
@@ -563,6 +648,8 @@ async function refreshAllData() {
     state.aging = agingRes;
     state.ledgers = Array.isArray(ledgersRes) ? ledgersRes : (ledgersRes?.items || Object.values(ledgersRes || {}));
     state.ledgerData = ledgerDataRes || null;
+    state.statement45d = stmt45Res || null;
+    state.daybookNotes = Array.isArray(diaryRes) ? diaryRes : [];
 
     updateTopSyncPill();
     renderCurrentView();
@@ -580,22 +667,20 @@ function updateTopSyncPill() {
   if (ts) {
     const dt = new Date(ts);
     const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-    timeStr = `${dt.getDate()} ${months[dt.getMonth()]} ${String(dt.getHours()).padStart(2, '0')}:${String(dt.getMinutes()).padStart(2, '0')}`;
+    timeStr = `${dt.getDate()} ${months[dt.getMonth()]}, ${String(dt.getHours()).padStart(2, '0')}:${String(dt.getMinutes()).padStart(2, '0')}`;
   }
   const tag = state.dataSource === 'supabase' ? 'Live'
     : (state.dataSource === 'github' || state.dataSource === 'github-pages' ? 'Cloud'
     : (state.dataSource === 'server' ? 'PC'
-    : (state.dataSource === 'cache' ? 'Cached' : 'Synced')));
-  el.innerText = `${tag}: ${timeStr}`;
+    : (state.dataSource === 'cache' ? 'Cache' : 'Sync')));
+  el.innerText = `${tag} · ${timeStr}`;
 }
 
 function renderCurrentView() {
-  switch (state.activeTab) {
-    case 'aging-days': renderAgingDaysView(); break;
-    case 'aging-category': renderAgingCategoryView(); break;
-    case 'ledger': renderLedgerView(); break;
-    case 'supplier-bills': renderSupplierBillsView(); break;
-  }
+  if (state.activeTab === 'suppliers') window.setSupplierSubTab(state.supplierSubTab);
+  else if (state.activeTab === 'customers') window.setCustomerSubTab(state.customerSubTab);
+  else if (state.activeTab === 'almanac') window.setAlmanacSubTab(state.almanacSubTab);
+  else window.setCustomerSubTab('days');
 }
 
 // ==========================================================================
@@ -1584,7 +1669,15 @@ window.setLedgerSubTab = function(tab) {
 
 window.openPartyLedgerInBook = function(partyName) {
   state.selectedLedger = partyName;
-  window.navigateToTab('ledger');
+  const pLower = String(partyName || '').trim().toLowerCase();
+  const match = (state.ledgerData?.parties || []).find(p => (p.partyName || '').trim().toLowerCase() === pLower);
+  if (match && match.category === 'creditor') {
+    state.supplierSubTab = 'ledger';
+    window.navigateToTab('suppliers');
+  } else {
+    state.customerSubTab = 'ledger';
+    window.navigateToTab('customers');
+  }
 };
 
 window.openSettlementFromLedger = function() {
@@ -2108,8 +2201,11 @@ window.setSupplierViewMode = function(mode) {
 window.openSelectedSupplierLedger = function() {
   const creditors = (state.ledgerData?.parties || []).filter(p => p.category === 'creditor');
   const match = creditors.find(c => matchSupplierKey(c.partyName, state.supplierFilter)) || creditors[0];
-  if (match) window.openPartyLedgerInBook(match.partyName);
-  else window.navigateToTab('ledger');
+  if (match) {
+    state.selectedLedger = match.partyName;
+  }
+  state.supplierSubTab = 'ledger';
+  window.navigateToTab('suppliers');
 };
 
 async function renderSupplierBillsView() {
@@ -2790,7 +2886,6 @@ function setupModalEvents() {
     m?.addEventListener('click', (e) => { if (e.target === m) m.style.display = 'none'; });
   };
 
-  bindModalClose('ajantaAgreementModal', 'btnCloseAgreementModal');
   bindModalClose('customerSettlementModal', 'btnCloseSettlementModal');
   bindModalClose('agingPdfColumnsModal', 'btnClosePdfColumnsModal');
   bindModalClose('ledgerShareModal', 'btnCloseLedgerShareModal');
@@ -2804,11 +2899,6 @@ function setupModalEvents() {
   document.getElementById('btnLedgerWhatsApp')?.addEventListener('click', () => window.shareLedgerWhatsApp());
   document.getElementById('btnLedgerCsv')?.addEventListener('click', () => window.downloadPartyLedgerCsv());
   document.getElementById('btnLedgerPrint')?.addEventListener('click', () => window.executeLedgerPdfExport('print'));
-
-  document.getElementById('btnOpenAjantaAgreement')?.addEventListener('click', () => {
-    const m = document.getElementById('ajantaAgreementModal');
-    if (m) m.style.display = 'flex';
-  });
 
   document.getElementById('chkApply5Cd')?.addEventListener('change', recalculateSettlement);
   document.getElementById('txtOldBalanceMonth')?.addEventListener('input', recalculateSettlement);
@@ -2871,8 +2961,6 @@ function setupAppSecurityLock() {
 
   if (setupDone && (savedPin || bio)) showQuickUnlockView();
   else showPasswordView();
-
-  document.getElementById('btnLockAppManual')?.addEventListener('click', () => window.lockApp());
 
   const pwdInput = document.getElementById('lockPasswordInput');
   const btnToggle = document.getElementById('btnToggleLockPwd');
@@ -3064,4 +3152,952 @@ async function authenticateBiometrics() {
     });
     return !!assertion;
   } catch { return false; }
+}
+
+
+// ==========================================================================
+// V5.0: 45-DAY SHEET (LIVE FROM statement-45d.json) + PRINT / PDF EXPORT
+// ==========================================================================
+function format45dOpeningLabel(row) {
+  const op = Number(row.openingBalance || 0);
+  if (Math.abs(op) < 0.5) return '₹0';
+  return op > 0 ? `${formatINR(op)} Dr` : `${formatINR(Math.abs(op))} Cr`;
+}
+
+function get45dSheetObj(group) {
+  const s = state.statement45d;
+  if (!s) return null;
+  return group === 'creditor' ? s.creditors : s.debtors;
+}
+
+window.export45DaySheet = async function(group, mode = 'print') {
+  const sheet = get45dSheetObj(group);
+  if (!sheet || !Array.isArray(sheet.rows)) {
+    alert('45-Day statement data is not loaded yet.');
+    return;
+  }
+  const html = build45DayPrintHtml(sheet, group === 'creditor');
+  const title = group === 'creditor' ? '45_Day_Creditors_Sheet' : '45_Day_Debtors_Sheet';
+  const fname = `SKIL_${title}_${sheet.periodEndIso || getLocalIsoDate()}.pdf`;
+  try {
+    await window.renderHtmlToPdfAndDispatch({
+      html,
+      filename: fname,
+      mode,
+      shareTitle: `${group === 'creditor' ? 'Suppliers' : 'Customers'} 45-Day Statement`,
+      shareText: `SKIL LIFESTYLE LLP — 45-Day Statement (${sheet.periodLabel})`
+    });
+  } catch (err) {
+    alert('Could not export 45-Day Sheet: ' + (err?.message || err));
+  }
+};
+
+function build45DayPrintHtml(sheet, isCreditor) {
+  const rows = (sheet.rows || []).filter(r =>
+    Math.abs(Number(r.openingBalance || 0)) > 0.5 ||
+    (r.bills45d || []).length > 0 ||
+    (r.payments45d || []).length > 0 ||
+    Math.abs(Number(r.closingBalance || 0)) > 0.5
+  );
+  const totOpen = rows.reduce((s, r) => s + Number(r.openingBalance || 0), 0);
+  const totBills = rows.reduce((s, r) => s + Number(r.billsTotal45d || 0), 0);
+  const totPay = rows.reduce((s, r) => s + Number(r.paymentsTotal45d || 0), 0);
+  const totClose = rows.reduce((s, r) => s + Number(r.closingBalance || 0), 0);
+
+  const bodyHtml = rows.map(r => {
+    const billsTxt = (r.bills45d || []).map(b =>
+      `<div>#${escapeHtml(b.voucherNumber || b.reference || '')} (${escapeHtml(b.formattedDate || fmtDmyDash(b.date))}): <b>${formatINR(b.amount)}</b></div>`
+    ).join('') || '—';
+    const paysTxt = (r.payments45d || []).map(p =>
+      `<div>${escapeHtml(p.voucherType === 'Receipt' ? 'Rcpt' : (p.voucherType === 'Payment' ? 'Pay' : (p.voucherType === 'Debit Note' ? 'DN' : 'CN')))} #${escapeHtml(p.voucherNumber || '')} (${escapeHtml(p.formattedDate || fmtDmyDash(p.date))}): <b>${formatINR(Math.abs(p.amount))}</b></div>`
+    ).join('') || '—';
+    return `
+      <tr>
+        <td style="border:1px solid #CBD5E1;padding:6px 7px;vertical-align:top;">
+          <div style="font-weight:700;color:#0F172A;">${escapeHtml(r.partyName)}</div>
+          <div style="font-size:9px;color:#64748B;">${escapeHtml([r.city, r.state].filter(Boolean).join(', '))}</div>
+        </td>
+        <td style="border:1px solid #CBD5E1;padding:6px 7px;text-align:right;vertical-align:top;white-space:nowrap;">${formatINR(Math.abs(r.openingBalance || 0))}</td>
+        <td style="border:1px solid #CBD5E1;padding:6px 7px;font-size:9.5px;vertical-align:top;">${billsTxt}<div style="margin-top:2px;font-weight:700;color:#0F172A;">Sum: ${formatINR(r.billsTotal45d || 0)}</div></td>
+        <td style="border:1px solid #CBD5E1;padding:6px 7px;font-size:9.5px;vertical-align:top;">${paysTxt}<div style="margin-top:2px;font-weight:700;color:#059669;">Sum: ${formatINR(r.paymentsTotal45d || 0)}</div></td>
+        <td style="border:1px solid #CBD5E1;padding:6px 7px;text-align:right;font-weight:800;vertical-align:top;white-space:nowrap;">${formatINR(Math.abs(r.closingBalance || 0))}${Number(r.closingBalance || 0) < -0.5 ? ' Cr' : ''}</td>
+      </tr>
+    `;
+  }).join('');
+
+  return `
+    <div style="font-family:Arial,Helvetica,sans-serif;color:#0F172A;background:#FFFFFF;padding:12px;width:100%;max-width:760px;margin:0 auto;box-sizing:border-box;">
+      <div style="border-bottom:2px solid #0F172A;padding-bottom:8px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:flex-end;">
+        <div>
+          <div style="font-size:16px;font-weight:800;">SKIL LIFESTYLE LLP</div>
+          <div style="font-size:10px;color:#475569;">GSTIN: 37AFZFS2777J1ZV &bull; Visakhapatnam / Rayagada</div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:12px;font-weight:800;text-transform:uppercase;">45-Day ${isCreditor ? 'Suppliers (Creditors)' : 'Customers (Debtors)'} Sheet</div>
+          <div style="font-size:10px;color:#475569;">Period: ${escapeHtml(sheet.periodLabel || '')}</div>
+        </div>
+      </div>
+      <table style="width:100%;border-collapse:collapse;font-size:10px;">
+        <thead>
+          <tr style="background:#1E293B;color:#FFFFFF;">
+            <th style="border:1px solid #1E293B;padding:6px 7px;text-align:left;">Party</th>
+            <th style="border:1px solid #1E293B;padding:6px 7px;text-align:right;">Opening</th>
+            <th style="border:1px solid #1E293B;padding:6px 7px;text-align:left;">Bills (45d)</th>
+            <th style="border:1px solid #1E293B;padding:6px 7px;text-align:left;">${isCreditor ? 'Payments & DNs (45d)' : 'Receipts & CNs (45d)'}</th>
+            <th style="border:1px solid #1E293B;padding:6px 7px;text-align:right;">Closing</th>
+          </tr>
+        </thead>
+        <tbody>${bodyHtml}</tbody>
+        <tfoot>
+          <tr style="background:#F1F5F9;font-weight:800;">
+            <td style="border:1px solid #334155;padding:7px;">TOTAL (${rows.length} Parties)</td>
+            <td style="border:1px solid #334155;padding:7px;text-align:right;">${formatINR(Math.abs(totOpen))}</td>
+            <td style="border:1px solid #334155;padding:7px;text-align:right;">${formatINR(totBills)}</td>
+            <td style="border:1px solid #334155;padding:7px;text-align:right;color:#059669;">${formatINR(totPay)}</td>
+            <td style="border:1px solid #334155;padding:7px;text-align:right;">${formatINR(Math.abs(totClose))}</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  `;
+}
+
+async function render45DaySheet(group, containerId) {
+  const el = document.getElementById(containerId);
+  if (!el) return;
+  if (!state.statement45d) {
+    state.statement45d = await smartFetch('/api/data/statement-45d', 'statement-45d.json');
+  }
+  const sheet = get45dSheetObj(group);
+  if (!sheet || !Array.isArray(sheet.rows)) {
+    el.innerHTML = '<div class="card" style="text-align:center;color:#94A3B8;padding:28px;">45-Day Statement data not available. Tap Sync to refresh.</div>';
+    return;
+  }
+  const isCreditor = group === 'creditor';
+  const rows = sheet.rows.filter(r =>
+    Math.abs(Number(r.openingBalance || 0)) > 0.5 ||
+    (r.bills45d || []).length > 0 ||
+    (r.payments45d || []).length > 0 ||
+    Math.abs(Number(r.closingBalance || 0)) > 0.5
+  );
+  const totOpen = rows.reduce((s, r) => s + Number(r.openingBalance || 0), 0);
+  const totBills = rows.reduce((s, r) => s + Number(r.billsTotal45d || 0), 0);
+  const totPay = rows.reduce((s, r) => s + Number(r.paymentsTotal45d || 0), 0);
+  const totClose = rows.reduce((s, r) => s + Number(r.closingBalance || 0), 0);
+
+  el.innerHTML = `
+    <div class="card">
+      <div class="sheet45-head">
+        <div>
+          <h2 class="card-title">45-Day ${isCreditor ? 'Suppliers' : 'Customers'} Statement</h2>
+          <div class="card-sub">Period: <strong>${escapeHtml(sheet.periodLabel || '')}</strong> &bull; ${rows.length} active ${isCreditor ? 'suppliers' : 'customers'}</div>
+        </div>
+        <div class="ledger-quick-actions">
+          <button type="button" class="btn-outline-sm" onclick="export45DaySheet('${group}', 'print')"><i data-lucide="printer"></i><span>Print A4</span></button>
+          <button type="button" class="btn-dark-sm" onclick="export45DaySheet('${group}', 'download')"><i data-lucide="download"></i><span>Download PDF</span></button>
+          <button type="button" class="btn-share-primary" onclick="export45DaySheet('${group}', 'share')"><i data-lucide="share-2"></i><span>Share PDF</span></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="kpi-grid-4">
+      <div class="mini-kpi">
+        <span class="mini-kpi-lbl">Opening (${escapeHtml(fmtDmyDash(sheet.periodStartIso))})</span>
+        <strong class="mini-kpi-val">${formatINR(Math.abs(totOpen))}</strong>
+      </div>
+      <div class="mini-kpi">
+        <span class="mini-kpi-lbl">${isCreditor ? 'Purchases' : 'Sales'} (45d)</span>
+        <strong class="mini-kpi-val">${formatINR(totBills)}</strong>
+      </div>
+      <div class="mini-kpi">
+        <span class="mini-kpi-lbl">${isCreditor ? 'Payments & DNs' : 'Receipts & CNs'}</span>
+        <strong class="mini-kpi-val text-emerald">${formatINR(totPay)}</strong>
+      </div>
+      <div class="mini-kpi mini-kpi-dark">
+        <span class="mini-kpi-lbl">Closing Balance</span>
+        <strong class="mini-kpi-val ${isCreditor ? 'text-coral' : 'text-sky'}">${formatINR(Math.abs(totClose))}</strong>
+      </div>
+    </div>
+
+    <div class="card table-card desktop-only">
+      <div class="table-responsive">
+        <table class="data-table sheet45-table">
+          <thead>
+            <tr>
+              <th>Party</th>
+              <th class="num">Opening</th>
+              <th>Bills in 45 Days</th>
+              <th>${isCreditor ? 'Payments & DNs' : 'Receipts & CNs'} (45d)</th>
+              <th class="num">Closing</th>
+              <th class="ctr">Ledger</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map(r => {
+              const billsHtml = (r.bills45d || []).map(b =>
+                `<div class="sheet45-sub-item">#${escapeHtml(b.voucherNumber || '')} <span style="color:#64748B;">(${escapeHtml(fmtDmyDash(b.date))})</span> <strong>${formatINR(b.amount)}</strong></div>`
+              ).join('') + ((r.bills45d || []).length ? `<div class="sheet45-sub-item" style="margin-top:3px;font-weight:800;">Total: ${formatINR(r.billsTotal45d || 0)}</div>` : '<span style="color:#CBD5E1;">—</span>');
+              const paysHtml = (r.payments45d || []).map(p => {
+                const lbl = p.voucherType === 'Receipt' ? 'Rcpt' : (p.voucherType === 'Payment' ? 'Pay' : (p.voucherType === 'Debit Note' ? 'DN' : 'CN'));
+                return `<div class="sheet45-sub-item">${lbl} #${escapeHtml(p.voucherNumber || '')} <span style="color:#64748B;">(${escapeHtml(fmtDmyDash(p.date))})</span> <strong class="text-emerald">${formatINR(Math.abs(p.amount))}</strong></div>`;
+              }).join('') + ((r.payments45d || []).length ? `<div class="sheet45-sub-item" style="margin-top:3px;font-weight:800;color:#059669;">Total: ${formatINR(r.paymentsTotal45d || 0)}</div>` : '<span style="color:#CBD5E1;">—</span>');
+              const closeVal = Number(r.closingBalance || 0);
+              return `
+                <tr>
+                  <td>
+                    <div style="font-weight:800;">${escapeHtml(r.partyName)}</div>
+                    <div style="font-size:11px;color:#64748B;">${escapeHtml([r.city, r.state].filter(Boolean).join(', '))}</div>
+                  </td>
+                  <td class="num">${format45dOpeningLabel(r)}</td>
+                  <td>${billsHtml}</td>
+                  <td>${paysHtml}</td>
+                  <td class="num" style="font-weight:800;color:${closeVal < -0.5 ? '#059669' : '#0F172A'};">${formatINR(Math.abs(closeVal))}${closeVal < -0.5 ? ' Adv' : ''}</td>
+                  <td class="ctr"><button type="button" class="btn-act btn-act-dark" onclick="openPartyLedgerInBook('${escapeJsStr(r.partyName)}')">Open</button></td>
+                </tr>
+              `;
+            }).join('')}
+          </tbody>
+          <tfoot>
+            <tr class="sheet45-total-row">
+              <td>TOTAL (${rows.length})</td>
+              <td class="num">${formatINR(Math.abs(totOpen))}</td>
+              <td class="num">${formatINR(totBills)}</td>
+              <td class="num text-emerald">${formatINR(totPay)}</td>
+              <td class="num">${formatINR(Math.abs(totClose))}</td>
+              <td></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+
+    <div class="cards-stack mobile-only">
+      ${rows.map(r => {
+        const closeVal = Number(r.closingBalance || 0);
+        return `
+          <article class="entity-card">
+            <div class="entity-card-head">
+              <div style="min-width:0;">
+                <div class="entity-name">${escapeHtml(r.partyName)}</div>
+                <div class="entity-meta">${escapeHtml([r.city, r.state].filter(Boolean).join(', '))}</div>
+              </div>
+              <div class="entity-amt-box">
+                <div class="entity-amt" style="color:${closeVal < -0.5 ? '#059669' : '#0F172A'};">${formatINR(Math.abs(closeVal))}${closeVal < -0.5 ? ' Adv' : ''}</div>
+                <div class="entity-meta">Closing</div>
+              </div>
+            </div>
+            <div class="cat-chip-grid">
+              <div class="cat-chip-row"><span>Opening:</span><strong>${format45dOpeningLabel(r)}</strong></div>
+              <div class="cat-chip-row"><span>Bills (45d):</span><strong>${formatINR(r.billsTotal45d || 0)}</strong></div>
+              <div class="cat-chip-row span-2"><span>${isCreditor ? 'Paid / DNs' : 'Rcpt / CNs'} (45d):</span><strong class="text-emerald">${formatINR(r.paymentsTotal45d || 0)}</strong></div>
+            </div>
+            <div class="card-actions-row">
+              <button type="button" class="btn-act btn-act-dark" onclick="openPartyLedgerInBook('${escapeJsStr(r.partyName)}')"><i data-lucide="book-open"></i>Open Ledger</button>
+            </div>
+          </article>
+        `;
+      }).join('')}
+    </div>
+  `;
+  if (window.lucide) lucide.createIcons();
+}
+
+// ==========================================================================
+// V5.0: COMPLIANCES & ALMANAC HUB (6 FOCUSED SECTIONS)
+// ==========================================================================
+function reconstructAllVouchers() {
+  const parties = state.ledgerData?.parties || [];
+  // Prefer debtor/creditor rows first, then Bank, then others so primary party is preserved
+  const rank = (p) => p.category === 'debtor' ? 1 : (p.category === 'creditor' ? 2 : (/bank/i.test(p.partyName) ? 3 : 4));
+  const sorted = [...parties].sort((a, b) => rank(a) - rank(b));
+  const map = new Map();
+  for (const p of sorted) {
+    for (const t of (p.transactions || [])) {
+      const k = `${t.voucherType}|${t.voucherNumber}|${t.date}`;
+      if (map.has(k)) continue;
+      map.set(k, {
+        date: t.date,
+        formattedDate: t.formattedDate || fmtDmyDash(t.date),
+        voucherType: t.voucherType,
+        voucherNumber: t.voucherNumber,
+        partyName: p.partyName,
+        partyCategory: p.category,
+        reference: t.reference || '',
+        narration: cleanTallyNarration(t.narration || ''),
+        counterLedgers: t.counterLedgers || [],
+        debit: Number(t.debit || 0),
+        credit: Number(t.credit || 0),
+        amount: Math.max(Number(t.debit || 0), Number(t.credit || 0)),
+        cartons: t.cartons,
+        pairs: t.pairs
+      });
+    }
+  }
+  return Array.from(map.values()).sort((a, b) =>
+    (b.date || '').localeCompare(a.date || '') ||
+    String(b.voucherNumber || '').localeCompare(String(a.voucherNumber || ''), undefined, { numeric: true })
+  );
+}
+
+window.copyTextChip = function(txt, el) {
+  if (!txt) return;
+  navigator.clipboard?.writeText(txt).then(() => {
+    if (el) {
+      const prev = el.innerHTML;
+      el.innerHTML = 'Copied ✓';
+      setTimeout(() => { el.innerHTML = prev; if (window.lucide) lucide.createIcons(); }, 1200);
+    }
+  }).catch(() => {});
+};
+
+async function renderAlmanacView() {
+  await ensureLedgerDataLoaded();
+  const root = document.getElementById('almanacContent');
+  if (!root) return;
+  document.querySelectorAll('[data-alm-sub]').forEach(b => b.classList.toggle('active', b.getAttribute('data-alm-sub') === state.almanacSubTab));
+
+  if (state.almanacSubTab === 'directory') renderAlmanacDirectory(root);
+  else if (state.almanacSubTab === 'journal') await renderAlmanacJournal(root);
+  else if (state.almanacSubTab === 'credit-notes') renderAlmanacCreditNotes(root);
+  else if (state.almanacSubTab === 'debit-notes') renderAlmanacDebitNotes(root);
+  else if (state.almanacSubTab === 'agreements') renderAlmanacAgreements(root);
+  else if (state.almanacSubTab === 'compliances') renderAlmanacCompliances(root);
+  if (window.lucide) lucide.createIcons();
+}
+
+// 1. PARTIES & SUPPLIERS DIRECTORY
+window.setDirFilter = function(f) { state.dirFilter = f; renderAlmanacView(); };
+window.setDirSearch = function(q) { state.dirSearch = q; renderAlmanacDirectory(document.getElementById('almanacContent')); if (window.lucide) lucide.createIcons(); };
+
+function renderAlmanacDirectory(root) {
+  if (!root) return;
+  const ledgerMap = new Map((state.ledgers || []).map(l => [(l.name || '').trim().toLowerCase(), l]));
+  const parties = (state.ledgerData?.parties || [])
+    .filter(p => p.category === 'debtor' || p.category === 'creditor')
+    .map(p => {
+      const meta = ledgerMap.get((p.partyName || '').trim().toLowerCase()) || {};
+      return {
+        ...p,
+        address: p.address || meta.address || '',
+        pincode: meta.pincode || '',
+        mobile: p.mobile || meta.mobile || meta.phone || '',
+        email: meta.email || '',
+        gstin: p.gstin || meta.gstin || ''
+      };
+    });
+
+  const q = (state.dirSearch || '').toLowerCase().trim();
+  const list = parties.filter(p => {
+    if (state.dirFilter !== 'all' && p.category !== state.dirFilter) return false;
+    if (!q) return true;
+    return (p.partyName || '').toLowerCase().includes(q) ||
+      (p.gstin || '').toLowerCase().includes(q) ||
+      (p.city || '').toLowerCase().includes(q) ||
+      (p.state || '').toLowerCase().includes(q) ||
+      (p.mobile || '').toLowerCase().includes(q);
+  }).sort((a, b) => (a.category === b.category ? (a.partyName || '').localeCompare(b.partyName || '') : (a.category === 'creditor' ? -1 : 1)));
+
+  const debCnt = parties.filter(p => p.category === 'debtor').length;
+  const credCnt = parties.filter(p => p.category === 'creditor').length;
+
+  root.innerHTML = `
+    <div class="card toolbar-card">
+      <div class="toolbar-row">
+        <div class="segmented-pills wrap-pills">
+          <button type="button" class="segment-btn ${state.dirFilter === 'all' ? 'active' : ''}" onclick="setDirFilter('all')">All (${parties.length})</button>
+          <button type="button" class="segment-btn ${state.dirFilter === 'creditor' ? 'active' : ''}" onclick="setDirFilter('creditor')">Suppliers (${credCnt})</button>
+          <button type="button" class="segment-btn ${state.dirFilter === 'debtor' ? 'active' : ''}" onclick="setDirFilter('debtor')">Customers (${debCnt})</button>
+        </div>
+        <div class="input-icon-wrap flex-1">
+          <i data-lucide="search"></i>
+          <input type="search" value="${escapeHtml(state.dirSearch)}" placeholder="Search name, GSTIN, city, phone..." oninput="setDirSearch(this.value)">
+        </div>
+      </div>
+    </div>
+
+    <div class="almanac-grid-2">
+      ${list.map(p => {
+        const isSupp = p.category === 'creditor';
+        const phoneClean = String(p.mobile || '').replace(/\D/g, '').slice(-10);
+        const balStr = p.closingBalance > 0.5 ? `${formatINR(p.closingBalance)} ${p.balanceType}` : '₹0 Settled';
+        return `
+          <article class="dir-card">
+            <div class="dir-card-head">
+              <div style="min-width:0;">
+                <div class="dir-meta-row" style="margin-bottom:4px;">
+                  <span class="badge-pill ${isSupp ? 'badge-neutral' : 'badge-sky'}">${isSupp ? 'SUPPLIER' : 'CUSTOMER'}</span>
+                  ${p.partyName.toLowerCase().includes('ajanta') ? '<span class="badge-pill badge-emerald">Code 93081</span>' : ''}
+                </div>
+                <div class="dir-name">${escapeHtml(p.partyName)}</div>
+              </div>
+              <div class="entity-amt-box">
+                <div style="font-size:14px;font-weight:800;color:${p.closingBalance > 0.5 ? (isSupp ? '#DC2626' : '#0F172A') : '#059669'};">${balStr}</div>
+                <div class="entity-meta">${isSupp ? (p.billCount || 0) + ' purchases' : (p.activeBillCount || 0) + ' sales'}</div>
+              </div>
+            </div>
+            <div class="dir-meta-row">
+              ${p.gstin ? `<button type="button" class="gst-chip" title="Copy GSTIN" onclick="copyTextChip('${escapeJsStr(p.gstin)}', this)">${escapeHtml(p.gstin)} <i data-lucide="copy"></i></button>` : '<span class="entity-meta">GSTIN: —</span>'}
+              ${p.state ? `<span class="entity-meta">&bull; ${escapeHtml([p.city, p.state, p.pincode].filter(Boolean).join(', '))}</span>` : ''}
+            </div>
+            ${p.address ? `<div class="dir-addr">${escapeHtml(p.address)}</div>` : ''}
+            <div class="dir-actions">
+              <button type="button" class="btn-act btn-act-dark" onclick="openPartyLedgerInBook('${escapeJsStr(p.partyName)}')"><i data-lucide="book-open"></i>Ledger</button>
+              ${phoneClean.length === 10 ? `<a href="tel:+91${phoneClean}" class="btn-act btn-act-sky" style="text-decoration:none;"><i data-lucide="phone"></i>${phoneClean}</a>` : ''}
+              ${phoneClean.length === 10 ? `<a href="https://wa.me/91${phoneClean}" target="_blank" rel="noopener" class="btn-act btn-act-green" style="text-decoration:none;"><i data-lucide="message-circle"></i>WhatsApp</a>` : ''}
+              ${isSupp ? `<button type="button" class="btn-act btn-act-ghost" style="width:auto;padding:0 10px;" onclick="setAlmanacSubTab('agreements')"><i data-lucide="handshake"></i>Terms</button>` : (p.closingBalance > 0.5 && p.balanceType === 'Dr' ? `<button type="button" class="btn-act btn-act-green" onclick="openCustomerSettlementModal('${escapeJsStr(p.partyName)}')"><i data-lucide="send"></i>Settle</button>` : '')}
+            </div>
+          </article>
+        `;
+      }).join('') || '<div class="card" style="grid-column:1/-1;text-align:center;color:#94A3B8;padding:24px;">No matching parties.</div>'}
+    </div>
+  `;
+}
+
+// 2. JOURNAL & DIARY
+window.setJournalMode = function(m) { state.journalMode = m; renderAlmanacView(); };
+window.setJournalType = function(t) { state.journalType = t; renderAlmanacView(); };
+window.setJournalMonth = function(ym) { state.journalMonth = ym; renderAlmanacView(); };
+window.setJournalSearch = function(q) { state.journalSearch = q; renderAlmanacJournalBody(); };
+
+function formatDiaryText(raw) {
+  const lines = String(raw || '').split(/\r?\n/).filter(l => l.trim());
+  const out = [];
+  let inUl = false;
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (trimmed.startsWith('#')) {
+      if (inUl) { out.push('</ul>'); inUl = false; }
+      out.push(`<div style="font-weight:800;color:#0F172A;margin-bottom:3px;">${escapeHtml(trimmed.replace(/^#+\s*/, ''))}</div>`);
+    } else if (trimmed.startsWith('- ')) {
+      if (!inUl) { out.push('<ul>'); inUl = true; }
+      out.push(`<li>${escapeHtml(trimmed.slice(2))}</li>`);
+    } else {
+      if (inUl) { out.push('</ul>'); inUl = false; }
+      out.push(`<p style="margin:3px 0;">${escapeHtml(trimmed)}</p>`);
+    }
+  }
+  if (inUl) out.push('</ul>');
+  return out.join('');
+}
+
+async function renderAlmanacJournal(root) {
+  if (!state.daybookNotes.length) {
+    const dn = await smartFetch('/api/data/daybook-notes', 'daybook-notes.json');
+    if (Array.isArray(dn)) state.daybookNotes = dn;
+  }
+  const allVchs = reconstructAllVouchers();
+  const months = [...new Set(allVchs.map(v => (v.date || '').slice(0, 7)).filter(Boolean))].sort().reverse();
+
+  root.innerHTML = `
+    <div class="card toolbar-card">
+      <div class="toolbar-row">
+        <div class="segmented-pills">
+          <button type="button" class="segment-btn ${state.journalMode === 'vouchers' ? 'active' : ''}" onclick="setJournalMode('vouchers')">Daybook / Vouchers (${allVchs.length})</button>
+          <button type="button" class="segment-btn ${state.journalMode === 'diary' ? 'active' : ''}" onclick="setJournalMode('diary')">Business Diary (${state.daybookNotes.length})</button>
+        </div>
+      </div>
+      ${state.journalMode === 'vouchers' ? `
+        <div class="toolbar-row">
+          <div class="segmented-pills wrap-pills">
+            ${['all', 'Sales', 'Purchase', 'Receipt', 'Payment', 'Credit Note', 'Debit Note'].map(tp =>
+              `<button type="button" class="segment-btn ${state.journalType === tp ? 'active' : ''}" onclick="setJournalType('${tp}')">${tp === 'all' ? 'All' : tp}</button>`
+            ).join('')}
+          </div>
+        </div>
+        <div class="toolbar-row">
+          <div class="input-icon-wrap flex-1">
+            <i data-lucide="search"></i>
+            <input type="search" value="${escapeHtml(state.journalSearch)}" placeholder="Search party, vch #, ref, narration..." oninput="setJournalSearch(this.value)">
+          </div>
+          <select class="select-pill" onchange="setJournalMonth(this.value)">
+            <option value="all" ${state.journalMonth === 'all' ? 'selected' : ''}>All Months</option>
+            ${months.map(m => `<option value="${m}" ${state.journalMonth === m ? 'selected' : ''}>${m}</option>`).join('')}
+          </select>
+        </div>
+      ` : ''}
+    </div>
+    <div id="journalDynamicBody" class="subtab-panel"></div>
+  `;
+  renderAlmanacJournalBody();
+}
+
+function renderAlmanacJournalBody() {
+  const host = document.getElementById('journalDynamicBody');
+  if (!host) return;
+  if (state.journalMode === 'diary') {
+    host.innerHTML = (state.daybookNotes || []).map(n => `
+      <div class="diary-card">
+        <div class="diary-date">${escapeHtml(fmtDmyDash(n.date))}</div>
+        <div class="diary-body">${formatDiaryText(n.remarks)}</div>
+      </div>
+    `).join('') || '<div class="card" style="text-align:center;color:#94A3B8;padding:24px;">No diary notes recorded yet.</div>';
+    return;
+  }
+
+  const allVchs = reconstructAllVouchers();
+  const q = (state.journalSearch || '').toLowerCase().trim();
+  const filtered = allVchs.filter(v => {
+    if (state.journalType !== 'all' && v.voucherType !== state.journalType) return false;
+    if (state.journalMonth !== 'all' && !(v.date || '').startsWith(state.journalMonth)) return false;
+    if (!q) return true;
+    return (v.partyName || '').toLowerCase().includes(q) ||
+      (v.voucherNumber || '').toLowerCase().includes(q) ||
+      (v.reference || '').toLowerCase().includes(q) ||
+      (v.narration || '').toLowerCase().includes(q) ||
+      (v.counterLedgers || []).join(' ').toLowerCase().includes(q);
+  });
+
+  const typeBadge = (t) => {
+    if (t === 'Sales') return 'badge-sky';
+    if (t === 'Purchase') return 'badge-neutral';
+    if (t === 'Receipt') return 'badge-emerald';
+    if (t === 'Payment') return 'badge-amber';
+    if (t === 'Credit Note') return 'badge-rose';
+    return 'badge-orange';
+  };
+
+  host.innerHTML = `
+    <div class="card table-card desktop-only">
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr><th>Date</th><th>Type</th><th>Vch #</th><th>Party</th><th>Ref / Counter / Narration</th><th class="num">Amount</th></tr>
+          </thead>
+          <tbody>
+            ${filtered.slice(0, 200).map(v => `
+              <tr style="cursor:pointer;" onclick="openPartyLedgerInBook('${escapeJsStr(v.partyName)}')">
+                <td style="white-space:nowrap;">${escapeHtml(v.formattedDate)}</td>
+                <td><span class="badge-pill ${typeBadge(v.voucherType)}">${escapeHtml(v.voucherType)}</span></td>
+                <td style="font-weight:700;white-space:nowrap;">#${escapeHtml(v.voucherNumber || '—')}</td>
+                <td style="font-weight:700;">${escapeHtml(v.partyName)}</td>
+                <td style="font-size:12px;color:#475569;max-width:340px;">${escapeHtml([v.reference ? 'Ref: ' + v.reference : '', (v.counterLedgers || []).slice(0, 2).join(', '), v.narration].filter(Boolean).join(' • ') || '—')}</td>
+                <td class="num" style="font-weight:800;">${formatINR(v.amount, v.amount % 1 !== 0)}</td>
+              </tr>
+            `).join('') || '<tr><td colspan="6" style="text-align:center;color:#94A3B8;padding:24px;">No vouchers match filters.</td></tr>'}
+          </tbody>
+        </table>
+      </div>
+      ${filtered.length > 200 ? `<div style="padding:10px 14px;font-size:11.5px;color:#64748B;text-align:center;">Showing latest 200 of ${filtered.length} vouchers — refine search or month filter to view older entries.</div>` : ''}
+    </div>
+
+    <div class="cards-stack mobile-only">
+      ${filtered.slice(0, 120).map(v => `
+        <article class="entity-card" onclick="openPartyLedgerInBook('${escapeJsStr(v.partyName)}')">
+          <div class="entity-card-head">
+            <div style="min-width:0;">
+              <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;">
+                <span class="badge-pill ${typeBadge(v.voucherType)}">${escapeHtml(v.voucherType)}</span>
+                <strong style="font-size:13px;">#${escapeHtml(v.voucherNumber || '—')}</strong>
+              </div>
+              <div class="entity-name" style="margin-top:4px;font-size:13.5px;">${escapeHtml(v.partyName)}</div>
+            </div>
+            <div class="entity-amt-box">
+              <div class="entity-amt" style="font-size:15px;">${formatINR(v.amount)}</div>
+              <div class="entity-meta">${escapeHtml(v.formattedDate)}</div>
+            </div>
+          </div>
+          ${v.reference || v.narration ? `<div style="font-size:11.5px;color:#475569;">${escapeHtml([v.reference ? 'Ref: ' + v.reference : '', v.narration].filter(Boolean).join(' • '))}</div>` : ''}
+        </article>
+      `).join('') || '<div class="card" style="text-align:center;color:#94A3B8;padding:24px;">No vouchers match filters.</div>'}
+    </div>
+  `;
+}
+
+// 3. CREDIT NOTES REGISTER
+window.setCnSearch = function(q) { state.cnSearch = q; renderAlmanacCreditNotes(document.getElementById('almanacContent')); if (window.lucide) lucide.createIcons(); };
+
+function renderAlmanacCreditNotes(root) {
+  const cns = reconstructAllVouchers().filter(v => v.voucherType === 'Credit Note');
+  const q = (state.cnSearch || '').toLowerCase().trim();
+  const filtered = cns.filter(v => !q || (v.partyName + ' ' + v.voucherNumber + ' ' + v.narration + ' ' + v.reference).toLowerCase().includes(q));
+  const totAmt = cns.reduce((s, v) => s + v.amount, 0);
+  const cancelCns = cns.filter(v => /cancelled/i.test(v.narration));
+  const cdCns = cns.filter(v => !/cancelled/i.test(v.narration));
+  const cdTotal = cdCns.reduce((s, v) => s + v.amount, 0);
+
+  root.innerHTML = `
+    <div class="kpi-grid-4">
+      <div class="mini-kpi"><span class="mini-kpi-lbl">Total Credit Notes</span><strong class="mini-kpi-val">${cns.length}</strong></div>
+      <div class="mini-kpi"><span class="mini-kpi-lbl">CD Credit Notes</span><strong class="mini-kpi-val text-emerald">${formatINR(cdTotal)}</strong><span class="mini-kpi-sub">${cdCns.length} CD notes</span></div>
+      <div class="mini-kpi"><span class="mini-kpi-lbl">Cancelled Bill CNs</span><strong class="mini-kpi-val text-amber">${formatINR(cancelCns.reduce((s, v) => s + v.amount, 0))}</strong><span class="mini-kpi-sub">${cancelCns.length} cancellations</span></div>
+      <div class="mini-kpi mini-kpi-dark"><span class="mini-kpi-lbl">Total CN Value</span><strong class="mini-kpi-val">${formatINR(totAmt)}</strong></div>
+    </div>
+
+    <div class="card toolbar-card">
+      <div class="input-icon-wrap">
+        <i data-lucide="search"></i>
+        <input type="search" value="${escapeHtml(state.cnSearch)}" placeholder="Search customer, CN #, invoice ref, narration..." oninput="setCnSearch(this.value)">
+      </div>
+    </div>
+
+    <div class="card table-card desktop-only">
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead><tr><th>Date</th><th>CN #</th><th>Customer</th><th>Particulars / Covered Bills</th><th class="num">Amount</th><th class="ctr">Ledger</th></tr></thead>
+          <tbody>
+            ${filtered.map(v => `
+              <tr>
+                <td style="white-space:nowrap;">${escapeHtml(v.formattedDate)}</td>
+                <td style="font-weight:800;color:#E11D48;white-space:nowrap;">CN #${escapeHtml(v.voucherNumber)}</td>
+                <td style="font-weight:700;">${escapeHtml(v.partyName)}</td>
+                <td style="font-size:12px;color:#475569;">${escapeHtml(v.narration || v.reference || (v.counterLedgers || []).join(', ') || '—')}</td>
+                <td class="num" style="font-weight:800;">${formatINR(v.amount)}</td>
+                <td class="ctr"><button type="button" class="btn-act btn-act-dark" onclick="openPartyLedgerInBook('${escapeJsStr(v.partyName)}')">Open</button></td>
+              </tr>
+            `).join('') || '<tr><td colspan="6" style="text-align:center;color:#94A3B8;padding:24px;">No credit notes found.</td></tr>'}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="cards-stack mobile-only">
+      ${filtered.map(v => `
+        <article class="entity-card">
+          <div class="entity-card-head">
+            <div style="min-width:0;">
+              <span class="badge-pill badge-rose">CN #${escapeHtml(v.voucherNumber)}</span>
+              <div class="entity-name" style="margin-top:4px;">${escapeHtml(v.partyName)}</div>
+            </div>
+            <div class="entity-amt-box">
+              <div class="entity-amt">${formatINR(v.amount)}</div>
+              <div class="entity-meta">${escapeHtml(v.formattedDate)}</div>
+            </div>
+          </div>
+          ${v.narration ? `<div style="font-size:12px;color:#475569;line-height:1.45;">${escapeHtml(v.narration)}</div>` : ''}
+          <div class="card-actions-row">
+            <button type="button" class="btn-act btn-act-dark" onclick="openPartyLedgerInBook('${escapeJsStr(v.partyName)}')"><i data-lucide="book-open"></i>Customer Ledger</button>
+          </div>
+        </article>
+      `).join('')}
+    </div>
+  `;
+}
+
+// 4. DEBIT NOTES REGISTER
+window.setDnSearch = function(q) { state.dnSearch = q; renderAlmanacDebitNotes(document.getElementById('almanacContent')); if (window.lucide) lucide.createIcons(); };
+
+function classifyDebitNote(nar) {
+  const s = (nar || '').toLowerCase();
+  if (/rate diff/.test(s)) return { label: 'Rate Diff', cls: 'badge-amber' };
+  if (/3\.78|retail/.test(s)) return { label: 'Retail 3.78%', cls: 'badge-sky' };
+  if (/cash discount|3%/.test(s)) return { label: '3% CD', cls: 'badge-emerald' };
+  if (/slab|scratch|scheme|160007955/.test(s)) return { label: 'Slab / Scheme', cls: 'badge-orange' };
+  return { label: 'Rebate', cls: 'badge-neutral' };
+}
+
+function renderAlmanacDebitNotes(root) {
+  const dns = reconstructAllVouchers().filter(v => v.voucherType === 'Debit Note');
+  const q = (state.dnSearch || '').toLowerCase().trim();
+  const filtered = dns.filter(v => !q || (v.partyName + ' ' + v.voucherNumber + ' ' + v.narration + ' ' + v.reference).toLowerCase().includes(q));
+  const totAmt = dns.reduce((s, v) => s + v.amount, 0);
+  const cdSum = dns.filter(d => classifyDebitNote(d.narration).label === '3% CD').reduce((s, d) => s + d.amount, 0);
+  const retSum = dns.filter(d => classifyDebitNote(d.narration).label === 'Retail 3.78%').reduce((s, d) => s + d.amount, 0);
+  const slabSum = dns.filter(d => classifyDebitNote(d.narration).label === 'Slab / Scheme').reduce((s, d) => s + d.amount, 0);
+
+  root.innerHTML = `
+    <div class="kpi-grid-4">
+      <div class="mini-kpi"><span class="mini-kpi-lbl">Total Debit Notes (${dns.length})</span><strong class="mini-kpi-val">${formatINR(totAmt)}</strong></div>
+      <div class="mini-kpi"><span class="mini-kpi-lbl">3% Cash Discount</span><strong class="mini-kpi-val text-emerald">${formatINR(cdSum)}</strong></div>
+      <div class="mini-kpi"><span class="mini-kpi-lbl">Retail Scheme 3.78%</span><strong class="mini-kpi-val text-sky">${formatINR(retSum)}</strong></div>
+      <div class="mini-kpi"><span class="mini-kpi-lbl">Slab / Target Schemes</span><strong class="mini-kpi-val text-amber">${formatINR(slabSum)}</strong></div>
+    </div>
+
+    <div class="card toolbar-card">
+      <div class="input-icon-wrap">
+        <i data-lucide="search"></i>
+        <input type="search" value="${escapeHtml(state.dnSearch)}" placeholder="Search supplier, DN #, Ajanta CN #, scheme..." oninput="setDnSearch(this.value)">
+      </div>
+    </div>
+
+    <div class="card table-card desktop-only">
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead><tr><th>Date</th><th>DN #</th><th>Type</th><th>Supplier</th><th>Narration / Supplier CN Ref</th><th class="num">Amount</th></tr></thead>
+          <tbody>
+            ${filtered.map(v => {
+              const cat = classifyDebitNote(v.narration);
+              return `
+                <tr style="cursor:pointer;" onclick="openPartyLedgerInBook('${escapeJsStr(v.partyName)}')">
+                  <td style="white-space:nowrap;">${escapeHtml(v.formattedDate)}</td>
+                  <td style="font-weight:800;white-space:nowrap;">DN #${escapeHtml(v.voucherNumber)}</td>
+                  <td><span class="badge-pill ${cat.cls}">${cat.label}</span></td>
+                  <td style="font-weight:700;">${escapeHtml(getSupplierShortName(v.partyName))}</td>
+                  <td style="font-size:12px;color:#475569;">${escapeHtml(v.narration || v.reference || '—')}</td>
+                  <td class="num" style="font-weight:800;">${formatINR(v.amount, v.amount % 1 !== 0)}</td>
+                </tr>
+              `;
+            }).join('') || '<tr><td colspan="6" style="text-align:center;color:#94A3B8;padding:24px;">No debit notes found.</td></tr>'}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="cards-stack mobile-only">
+      ${filtered.map(v => {
+        const cat = classifyDebitNote(v.narration);
+        return `
+          <article class="entity-card" onclick="openPartyLedgerInBook('${escapeJsStr(v.partyName)}')">
+            <div class="entity-card-head">
+              <div style="min-width:0;">
+                <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                  <span class="badge-pill badge-neutral">DN #${escapeHtml(v.voucherNumber)}</span>
+                  <span class="badge-pill ${cat.cls}">${cat.label}</span>
+                </div>
+                <div class="entity-name" style="margin-top:4px;">${escapeHtml(v.partyName)}</div>
+              </div>
+              <div class="entity-amt-box">
+                <div class="entity-amt">${formatINR(v.amount)}</div>
+                <div class="entity-meta">${escapeHtml(v.formattedDate)}</div>
+              </div>
+            </div>
+            ${v.narration ? `<div style="font-size:12px;color:#475569;line-height:1.45;">${escapeHtml(v.narration)}</div>` : ''}
+          </article>
+        `;
+      }).join('')}
+    </div>
+  `;
+}
+
+// 5. AGREEMENTS & DISCOUNTS (AJANTA OFFICIAL + XPANIA/CUBIX OBSERVED + CUSTOMER 5% CD)
+function renderAlmanacAgreements(root) {
+  const creditors = (state.ledgerData?.parties || []).filter(p => p.category === 'creditor');
+  const statsFor = (key) => {
+    const c = creditors.find(x => matchSupplierKey(x.partyName, key));
+    if (!c) return { bills: 0, taxable: 0, gross: 0, dns: 0, mrpRatio: null, exGstRatio: null };
+    const bills = c.bills || [];
+    const taxable = bills.reduce((s, b) => s + Number(b.taxableAmount || (b.grossAmount || 0) / 1.05), 0);
+    const gross = bills.reduce((s, b) => s + Number(b.grossAmount || 0), 0);
+    const dns = (c.transactions || []).filter(t => t.voucherType === 'Debit Note').reduce((s, t) => s + Number(t.debit || 0), 0);
+    let mrpTot = 0, itemTax = 0;
+    for (const b of bills) {
+      for (const it of (b.items || [])) {
+        const m = String(it.stockItemName || '').match(/MRP\s*([\d.]+)/i);
+        const mrp = m ? parseFloat(m[1]) : 0;
+        const prs = Number(it.pairs || 0);
+        if (mrp > 0 && prs > 0) { mrpTot += mrp * prs; itemTax += Math.abs(Number(it.amount || 0)); }
+      }
+    }
+    return {
+      bills: bills.length,
+      taxable,
+      gross,
+      dns,
+      exGstOffMrp: mrpTot > 0 ? (1 - itemTax / mrpTot) * 100 : null,
+      landedOffMrp: mrpTot > 0 ? (1 - (itemTax * 1.05) / mrpTot) * 100 : null
+    };
+  };
+
+  const aj = statsFor('ajanta');
+  const xp = statsFor('xpania');
+  const cu = statsFor('cubix');
+  const ajAnnualPct = Math.min(100, (aj.taxable / 12000000) * 100);
+
+  root.innerHTML = `
+    <article class="agree-card">
+      <div class="agree-head">
+        <div class="agree-head-left">
+          <div class="logo-pill-white"><img src="assets/ajanta-logo.png" alt="Ajanta"></div>
+          <div>
+            <h3>Ajanta Shoes (India) Pvt. Ltd. — FY 2026–27</h3>
+            <p>Signed 01-08-2026 (GM-Sales 04-08-2026) &bull; Dealer Code <strong>93081</strong> &bull; Aug'26 – Jul'27</p>
+          </div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button type="button" class="btn-lime-xs" onclick="openPdfDocument('documents/ajanta/Ajanta_Dealership_Agreement_FY_2026_27.pdf')"><i data-lucide="eye"></i><span>View PDF</span></button>
+          <a href="documents/ajanta/Ajanta_Dealership_Agreement_FY_2026_27.pdf" download class="btn-outline-xs" style="background:rgba(255,255,255,0.1);color:#FFFFFF;border-color:rgba(255,255,255,0.2);text-decoration:none;"><i data-lucide="download"></i><span>PDF</span></a>
+        </div>
+      </div>
+
+      <div class="agree-body">
+        <div class="agreement-matrix">
+          <div class="rebate-box"><strong class="text-emerald">3.00%</strong><span>Cash Discount</span></div>
+          <div class="rebate-box"><strong class="text-sky">2.00%</strong><span>QTB (Quarterly)</span></div>
+          <div class="rebate-box"><strong>3.78%</strong><span>Retailer Scheme</span></div>
+          <div class="rebate-box"><strong class="text-amber">3% + 3%</strong><span>Monthly &amp; ATB</span></div>
+        </div>
+
+        <div class="almanac-grid-2">
+          <div class="agreement-info-card">
+            <h5>Gap — MRP to Basic Price (Agreement Table)</h5>
+            <div><span>Hawai</span><strong>40.48%</strong></div>
+            <div><span>Footwear</span><strong>40.48%</strong></div>
+            <div><span>Sports Shoes (upto ₹999)</span><strong>46.03%</strong></div>
+            <div><span>Sports Shoes (₹1,000 – ₹1,799)</span><strong>50.93%</strong></div>
+            <div><span>School Shoe (AJ Skinfit)</span><strong>55.83%</strong></div>
+            <div><span>Sports Shoes (₹1,800 &amp; above)</span><strong>55.84%</strong></div>
+          </div>
+          <div class="agreement-info-card">
+            <h5>Bonuses &amp; Higher Slab Upgradation</h5>
+            <div><span>Annual Target (ATB 3%)</span><strong>₹1.20 Cr (₹10L/mo)</strong></div>
+            <div><span>Monthly Target Bonus</span><strong>3.00% (Paid Qtrly)</strong></div>
+            <div><span>Slab: ₹30L – ₹49.99L / mo</span><strong>3.50%</strong></div>
+            <div><span>Slab: ₹50L &amp; above / mo</span><strong>4.50%</strong></div>
+            <div><span>GST on CN / DN</span><strong>Applicable</strong></div>
+            <div><span>Calculation Base</span><strong>Reduced Basic Price</strong></div>
+          </div>
+        </div>
+
+        <div style="background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:12px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;margin-bottom:6px;flex-wrap:wrap;gap:6px;">
+            <strong>Live Basic Turnover vs ₹1.20 Cr Target</strong>
+            <span><strong>${formatINR(aj.taxable)}</strong> (${ajAnnualPct.toFixed(1)}%) &bull; ${aj.bills} bills &bull; Rebates booked: <strong class="text-emerald">${formatINR(aj.dns)}</strong></span>
+          </div>
+          <div class="progress-track"><div class="progress-fill progress-fill-lime" style="width:${ajAnnualPct.toFixed(1)}%;"></div></div>
+          <div style="font-size:11px;color:#64748B;margin-top:6px;">Observed Ajanta Avg: <strong>${aj.exGstOffMrp !== null ? aj.exGstOffMrp.toFixed(2) + '% off MRP ex-GST' : '—'}</strong> &bull; <strong>${aj.landedOffMrp !== null ? aj.landedOffMrp.toFixed(2) + '% landed incl. 5% GST' : '—'}</strong></div>
+        </div>
+      </div>
+    </article>
+
+    <div class="almanac-grid-2">
+      <article class="agree-card">
+        <div class="agree-head">
+          <div class="agree-head-left">
+            <div class="logo-pill-white"><img src="assets/xpania-logo.png" alt="Xpania"></div>
+            <div>
+              <h3>Xpania Footcare LLP</h3>
+              <p>Kozhikode, Kerala &bull; GSTIN: 32AAAFX4582E1ZB</p>
+            </div>
+          </div>
+          <span class="badge-pill badge-neutral">Invoice-Derived</span>
+        </div>
+        <div class="agree-body">
+          <div class="agree-kv-list">
+            <div class="agree-kv"><span>Total Purchases</span><strong>${formatINR(xp.gross)} (${xp.bills} bills)</strong></div>
+            <div class="agree-kv"><span>Basic / Taxable Est.</span><strong>${formatINR(xp.taxable)}</strong></div>
+            <div class="agree-kv"><span>Observed Margin (ex-GST)</span><strong>${xp.exGstOffMrp !== null ? xp.exGstOffMrp.toFixed(2) + '% off MRP' : '—'}</strong></div>
+            <div class="agree-kv"><span>Observed Landed (5% GST)</span><strong>${xp.landedOffMrp !== null ? xp.landedOffMrp.toFixed(2) + '% off MRP' : '—'}</strong></div>
+            <div class="agree-kv"><span>Debit Notes / Rebates</span><strong>${formatINR(xp.dns)}</strong></div>
+          </div>
+          <div class="agreement-note">No signed PDF agreement uploaded for Xpania yet. Rates above are calculated live from billed purchase invoices.</div>
+        </div>
+      </article>
+
+      <article class="agree-card">
+        <div class="agree-head">
+          <div class="agree-head-left">
+            <div class="logo-pill-white"><img src="assets/cubix-logo.png" alt="Cubix"></div>
+            <div>
+              <h3>Cubix Footcare</h3>
+              <p>Kozhikode, Kerala &bull; GSTIN: 32AANFC7817J1Z8</p>
+            </div>
+          </div>
+          <span class="badge-pill badge-neutral">Invoice-Derived</span>
+        </div>
+        <div class="agree-body">
+          <div class="agree-kv-list">
+            <div class="agree-kv"><span>Total Purchases</span><strong>${formatINR(cu.gross)} (${cu.bills} bills)</strong></div>
+            <div class="agree-kv"><span>Basic / Taxable Est.</span><strong>${formatINR(cu.taxable)}</strong></div>
+            <div class="agree-kv"><span>Observed Margin (ex-GST)</span><strong>${cu.exGstOffMrp !== null ? cu.exGstOffMrp.toFixed(2) + '% off MRP' : '—'}</strong></div>
+            <div class="agree-kv"><span>Observed Landed (5% GST)</span><strong>${cu.landedOffMrp !== null ? cu.landedOffMrp.toFixed(2) + '% off MRP' : '—'}</strong></div>
+            <div class="agree-kv"><span>Debit Notes / Rebates</span><strong>${formatINR(cu.dns)}</strong></div>
+          </div>
+          <div class="agreement-note">No signed PDF agreement uploaded for Cubix yet. Rates above are calculated live from billed purchase invoices.</div>
+        </div>
+      </article>
+    </div>
+
+    <div class="card">
+      <h3 class="card-title" style="margin-bottom:8px;">Standard Customer Settlement Policy</h3>
+      <div class="compliance-kv-grid">
+        <div class="compliance-kv"><span>Cash Discount (CD)</span><strong>5% strictly on Taxable Value (never gross)</strong></div>
+        <div class="compliance-kv"><span>Old Historical Balances</span><strong>Added net (no 5% CD applied)</strong></div>
+        <div class="compliance-kv"><span>Bank Account</span><strong>Union Bank of India &bull; 348621010000129</strong></div>
+        <div class="compliance-kv"><span>IFSC &amp; Branch</span><strong>UBIN0934861 &bull; Rayagada</strong></div>
+      </div>
+    </div>
+  `;
+}
+
+// 6. COMPLIANCES & FIRM STATUTORY VIEW
+function renderAlmanacCompliances(root) {
+  const byName = (re) => (state.ledgers || []).find(l => re.test(l.name || '')) || { closingBalance: 0 };
+  const inCgst = Math.abs(byName(/^Input CGST$/i).closingBalance || 0);
+  const inSgst = Math.abs(byName(/^Input SGST$/i).closingBalance || 0);
+  const inIgst = Math.abs(byName(/^Input IGST$/i).closingBalance || 0);
+  const outCgst = Math.abs(byName(/^Output CGST$/i).closingBalance || 0);
+  const outSgst = Math.abs(byName(/^Output SGST$/i).closingBalance || 0);
+  const outIgst = Math.abs(byName(/^Output IGST$/i).closingBalance || 0);
+  const totIn = inCgst + inSgst + inIgst;
+  const totOut = outCgst + outSgst + outIgst;
+  const netGst = totOut - totIn;
+  const bankBal = Math.abs(byName(/Union Bank Current/i).closingBalance || 0);
+
+  const gstPayments = reconstructAllVouchers()
+    .filter(v => v.voucherType === 'Payment' && /gst|gstr/i.test(v.narration + ' ' + (v.counterLedgers || []).join(' ')))
+    .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+
+  const capital = (state.ledgers || []).filter(l => /capital/i.test(l.parent || ''));
+  const expenses = (state.ledgers || []).filter(l => /indirect expenses/i.test(l.parent || '') && Math.abs(l.closingBalance || 0) > 0.5)
+    .sort((a, b) => Math.abs(b.closingBalance) - Math.abs(a.closingBalance));
+
+  root.innerHTML = `
+    <div class="card">
+      <div class="card-head-split" style="margin-bottom:10px;">
+        <div>
+          <h2 class="card-title">SKIL LIFESTYLE LLP — Entity Profile</h2>
+          <div class="card-sub">Registered LLP &amp; Banking Credentials</div>
+        </div>
+        <a href="privacy-policy.html" target="_blank" rel="noopener" class="btn-outline-sm"><i data-lucide="shield-check"></i><span>Privacy Policy</span></a>
+      </div>
+      <div class="compliance-kv-grid">
+        <div class="compliance-kv"><span>GSTIN</span><strong>37AFZFS2777J1ZV</strong></div>
+        <div class="compliance-kv"><span>Union Bank Balance (Live)</span><strong class="text-emerald">${formatINR(bankBal, true)} Dr</strong></div>
+        <div class="compliance-kv"><span>Bank Account</span><strong>348621010000129 &bull; IFSC: UBIN0934861</strong></div>
+        <div class="compliance-kv"><span>Contact</span><strong>9348343310 &bull; skillifestyle.vizag@gmail.com</strong></div>
+        <div class="compliance-kv" style="grid-column:1 / -1;"><span>Registered Address</span><strong>Shop No-7A, D.No. 28-10-4, 3rd Floor, Vasavi Plaza, Theatre Road, Jagadamba Jn., Visakhapatnam – 530020 (AP)</strong></div>
+      </div>
+    </div>
+
+    <div class="kpi-grid-4">
+      <div class="mini-kpi"><span class="mini-kpi-lbl">Input GST (ITC Ledger)</span><strong class="mini-kpi-val text-emerald">${formatINR(totIn)}</strong><span class="mini-kpi-sub">IGST ${formatINR(inIgst)}</span></div>
+      <div class="mini-kpi"><span class="mini-kpi-lbl">Output GST (Ledger)</span><strong class="mini-kpi-val text-amber">${formatINR(totOut)}</strong><span class="mini-kpi-sub">CGST+SGST ${formatINR(outCgst + outSgst)}</span></div>
+      <div class="mini-kpi mini-kpi-dark"><span class="mini-kpi-lbl">${netGst >= 0 ? 'Net Output Excess' : 'Net ITC Credit'}</span><strong class="mini-kpi-val ${netGst >= 0 ? 'text-coral' : 'text-sky'}">${formatINR(Math.abs(netGst))}</strong></div>
+      <div class="mini-kpi"><span class="mini-kpi-lbl">GSTR-3B Payments</span><strong class="mini-kpi-val">${formatINR(gstPayments.reduce((s, p) => s + p.amount, 0))}</strong><span class="mini-kpi-sub">${gstPayments.length} challans logged</span></div>
+    </div>
+
+    <div class="almanac-grid-2">
+      <div class="card">
+        <h3 class="card-title" style="margin-bottom:8px;">GST Payment History (Tally)</h3>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead><tr><th>Date</th><th>Pay #</th><th>Particulars</th><th class="num">Amount</th></tr></thead>
+            <tbody>
+              ${gstPayments.map(p => `
+                <tr>
+                  <td style="white-space:nowrap;">${escapeHtml(p.formattedDate)}</td>
+                  <td style="font-weight:700;">#${escapeHtml(p.voucherNumber)}</td>
+                  <td style="font-size:12px;color:#475569;">${escapeHtml(p.narration || (p.counterLedgers || []).join(', ') || 'GST Payment')}</td>
+                  <td class="num" style="font-weight:800;">${formatINR(p.amount)}</td>
+                </tr>
+              `).join('') || '<tr><td colspan="4" style="text-align:center;color:#94A3B8;padding:16px;">No GST payments logged.</td></tr>'}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title" style="margin-bottom:8px;">Partners Capital &amp; Expenses</h3>
+        <div class="agree-kv-list" style="margin-bottom:10px;">
+          ${capital.map(c => `<div class="agree-kv"><span>${escapeHtml(c.name)}</span><strong>${formatINR(Math.abs(c.closingBalance))} Cr</strong></div>`).join('')}
+        </div>
+        <div style="font-size:10.5px;font-weight:800;color:#64748B;text-transform:uppercase;margin:8px 0 4px;">Indirect Expenses</div>
+        <div class="agree-kv-list">
+          ${expenses.map(e => `<div class="agree-kv"><span>${escapeHtml(e.name)}</span><strong>${formatINR(Math.abs(e.closingBalance), e.closingBalance % 1 !== 0)}</strong></div>`).join('')}
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head-split">
+        <div>
+          <h3 class="card-title">GST &amp; CA Archive</h3>
+          <div class="card-sub">September 2026 supplier bills &amp; reconciliation pack</div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <a href="documents/ca/CA_September_2026_Supplier_Bills_Reconciliation.xlsx" download class="btn-outline-sm"><i data-lucide="file-spreadsheet"></i><span>Reconciliation XLSX</span></a>
+          <a href="documents/ca/CA_September_2026_Supplier_Bills.zip" download class="btn-dark-sm"><i data-lucide="download"></i><span>Bills ZIP</span></a>
+        </div>
+      </div>
+    </div>
+  `;
 }

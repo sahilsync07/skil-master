@@ -11,7 +11,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <link rel="stylesheet" href="style.css?v=4.2.0">
+  <link rel="stylesheet" href="style.css?v=5.0.0">
   <meta name="theme-color" content="#0F172A">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -27,7 +27,7 @@
   <div id="appSecurityLockOverlay" class="security-lock-overlay" style="display: flex;">
     <div class="security-lock-card">
       <div class="security-lock-logo">
-        <img src="assets/skil-lifestyle-white-transparent.png" alt="SKIL Master">
+        <img src="assets/skil-lifestyle-white-transparent.png" alt="SKIL Lifestyle">
       </div>
       <div class="security-lock-title">SKIL Master</div>
       <div class="security-lock-subtitle" id="securityLockSubtitle">Enter Master Password to continue</div>
@@ -100,36 +100,26 @@
   <div class="picker-backdrop" id="ledgerPickerBackdrop" style="display: none;"></div>
 
   <div class="app-shell">
-    <!-- DESKTOP LEFT SIDEBAR (Obsidian Theme) -->
+    <!-- DESKTOP LEFT SIDEBAR (Obsidian Theme — Exactly 3 Tabs) -->
     <aside class="app-sidebar" id="appSidebar">
       <div class="sidebar-top">
-        <div class="sidebar-brand">
-          <img src="assets/skil-lifestyle-white-transparent.png" alt="SKIL" class="sidebar-logo">
-          <div>
-            <div class="brand-title">SKIL Master</div>
-            <div class="brand-sub">SKIL LIFESTYLE LLP</div>
-          </div>
+        <div class="sidebar-brand-centered">
+          <img src="assets/skil-lifestyle-white-transparent.png" alt="SKIL Lifestyle" class="sidebar-logo-lg">
+          <span class="sidebar-brand-badge">MASTER PORTAL</span>
         </div>
 
         <nav class="sidebar-nav" aria-label="Primary Navigation">
-          <div class="sidebar-section-label">Aging</div>
-          <button type="button" class="nav-link active" data-tab="aging-days">
-            <i data-lucide="clock-3"></i>
-            <span>Aging — Days</span>
-          </button>
-          <button type="button" class="nav-link" data-tab="aging-category">
-            <i data-lucide="layers"></i>
-            <span>Aging — Category</span>
-          </button>
-
-          <div class="sidebar-section-label">Accounts &amp; Bills</div>
-          <button type="button" class="nav-link" data-tab="ledger">
-            <i data-lucide="book-open"></i>
-            <span>Ledger</span>
-          </button>
-          <button type="button" class="nav-link" data-tab="supplier-bills">
+          <button type="button" class="nav-link" data-tab="suppliers">
             <i data-lucide="package-check"></i>
-            <span>Supplier Bills</span>
+            <span>Suppliers</span>
+          </button>
+          <button type="button" class="nav-link active" data-tab="customers">
+            <i data-lucide="users"></i>
+            <span>Customers</span>
+          </button>
+          <button type="button" class="nav-link" data-tab="almanac">
+            <i data-lucide="landmark"></i>
+            <span>Compliances &amp; Almanac</span>
           </button>
         </nav>
       </div>
@@ -145,526 +135,525 @@
             <div class="profile-name">Sahil Kumar</div>
             <div class="profile-role">Managing Partner</div>
           </div>
-          <button type="button" class="profile-action" id="btnRefreshApp" title="Reload Data">
-            <i data-lucide="rotate-cw"></i>
-          </button>
         </div>
       </div>
     </aside>
 
     <!-- MAIN CONTENT CANVAS -->
     <main class="app-main">
-      <!-- COMPACT SINGLE-ROW TOP BAR -->
+      <!-- CLEAN TOP BAR (Bigger Logo + Always-Visible Compact Sync Date, No Lock Button) -->
       <header class="top-bar">
-        <div class="top-bar-left">
-          <div class="brand-crumb">
-            <img src="assets/skil-lifestyle-black-transparent.png" alt="SKIL" class="brand-logo-sm">
-            <span class="brand-dim">SKIL</span>
-            <span class="crumb-slash">/</span>
-            <h1 class="page-title" id="activePageTitle">Aging — Days</h1>
-          </div>
+        <div class="top-bar-brand">
+          <img src="assets/skil-lifestyle-black-transparent.png" alt="SKIL Lifestyle" class="topbar-logo-lg mobile-header-logo">
+          <h1 class="page-title" id="activePageTitle">Customers</h1>
         </div>
 
         <div class="top-bar-actions">
-          <span class="sync-pill" id="lastSyncedText">Loading…</span>
+          <span class="sync-pill" id="lastSyncedText" title="Last synced timestamp">Sync: Loading…</span>
           <button type="button" class="btn-sync" id="syncNowBtn" title="Sync latest Tally data">
             <i data-lucide="refresh-cw"></i>
             <span class="hide-sm">Sync</span>
-          </button>
-          <button type="button" class="btn-icon" id="btnLockAppManual" title="Lock App">
-            <i data-lucide="lock"></i>
           </button>
         </div>
       </header>
 
       <!-- ============================================== -->
-      <!-- VIEW 1: AGING — DAYS (EXACT DAYS ELAPSED)      -->
+      <!-- TAB 1: SUPPLIERS                               -->
       <!-- ============================================== -->
-      <section class="view-panel active-view" id="view-aging-days">
-        <div class="hero-card">
-          <div class="hero-main">
-            <div class="hero-meta-row">
-              <span class="lime-pill" id="daysHeroBadge">DEBTORS</span>
-              <span class="hero-date" id="daysAsOfDate">As of —</span>
-            </div>
-            <div class="hero-amount" id="daysTotalAmount">₹0</div>
-            <div class="hero-sub" id="daysPartiesSub">0 due of 0 parties</div>
-          </div>
-
-          <div class="hero-metrics">
-            <div class="hero-metric-tile">
-              <div class="metric-lbl" id="daysCdLabel">5% CD Window (≤30d)</div>
-              <div class="metric-val text-sky" id="daysCdValue">₹0</div>
-              <div class="metric-note" id="daysCdNote">0 bills ≤30d</div>
-            </div>
-            <div class="hero-metric-tile">
-              <div class="metric-lbl">Oldest Open Bill</div>
-              <div class="metric-val text-coral" id="daysOldestBill">—</div>
-              <div class="metric-note text-coral-soft" id="daysOldestDays">0 days elapsed</div>
-            </div>
-          </div>
+      <section class="view-panel" id="view-suppliers">
+        <div class="subtab-strip" role="tablist" aria-label="Suppliers Sections">
+          <button type="button" class="subtab-btn active" data-supp-sub="bills" onclick="setSupplierSubTab('bills')">
+            <i data-lucide="receipt"></i><span>Bills &amp; Payables</span>
+          </button>
+          <button type="button" class="subtab-btn" data-supp-sub="sheet45" onclick="setSupplierSubTab('sheet45')">
+            <i data-lucide="file-spreadsheet"></i><span>45-Day Sheet</span>
+          </button>
+          <button type="button" class="subtab-btn" data-supp-sub="ledger" onclick="setSupplierSubTab('ledger')">
+            <i data-lucide="book-open"></i><span>Supplier Ledger</span>
+          </button>
         </div>
 
-        <div class="card toolbar-card">
-          <div class="toolbar-row">
-            <div class="segmented-pills" role="tablist" aria-label="Party Group">
-              <button type="button" class="segment-btn active" data-days-group="debtor" onclick="setDaysGroup('debtor')">Debtors</button>
-              <button type="button" class="segment-btn" data-days-group="creditor" onclick="setDaysGroup('creditor')">Creditors</button>
-            </div>
-
-            <div class="segmented-pills wrap-pills" role="tablist" aria-label="Due Filter">
-              <button type="button" class="segment-btn active" data-days-filter="due" onclick="setDaysFilter('due')">Dues Only</button>
-              <button type="button" class="segment-btn" data-days-filter="overdue45" onclick="setDaysFilter('overdue45')">&gt;45 Days</button>
-              <button type="button" class="segment-btn" data-days-filter="all" onclick="setDaysFilter('all')">All</button>
-              <button type="button" class="segment-btn" data-days-filter="cleared" onclick="setDaysFilter('cleared')">Cleared</button>
-            </div>
-          </div>
-
-          <div class="toolbar-row">
-            <div class="input-icon-wrap flex-1">
-              <i data-lucide="search"></i>
-              <input type="search" id="daysSearchInput" placeholder="Search party name or state..." oninput="renderAgingDaysView()">
-            </div>
-            <select class="select-pill" id="daysSortSelect" onchange="renderAgingDaysView()">
-              <option value="days">Sort: Oldest Days</option>
-              <option value="balance">Sort: Highest Due</option>
-              <option value="name">Sort: Name A–Z</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="card table-card desktop-only">
-          <div class="table-responsive">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>Party</th>
-                  <th class="num">Net Due</th>
-                  <th>Oldest Bill</th>
-                  <th class="ctr">Days Elapsed</th>
-                  <th class="ctr">Age Status</th>
-                  <th class="ctr">Bills</th>
-                  <th class="ctr">Actions</th>
-                </tr>
-              </thead>
-              <tbody id="agingDaysTbody"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="cards-stack mobile-only" id="agingDaysCards"></div>
-      </section>
-
-      <!-- ============================================== -->
-      <!-- VIEW 2: AGING — DAYS CATEGORY (5 BUCKETS)      -->
-      <!-- ============================================== -->
-      <section class="view-panel" id="view-aging-category">
-        <div class="card">
-          <div class="card-head-split">
-            <div>
-              <h2 class="card-title" id="catTitle">Debtors — Categories</h2>
-              <div class="card-sub" id="catSub">Tap a bucket below to filter parties</div>
-            </div>
-            <div class="segmented-pills">
-              <button type="button" class="segment-btn active" data-cat-group="debtor" onclick="setCatGroup('debtor')">Debtors</button>
-              <button type="button" class="segment-btn" data-cat-group="creditor" onclick="setCatGroup('creditor')">Creditors</button>
-            </div>
-          </div>
-
-          <div class="cat-distribution-bar" id="catDistributionBar" aria-hidden="true"></div>
-
-          <div class="cat-grid-5">
-            <button type="button" class="cat-tile" id="catTile-under30" onclick="toggleCategoryFilter('under30')">
-              <div class="cat-tile-top">
-                <span class="cat-range">0–30d</span>
-                <span class="cat-badge badge-emerald" id="catBadge30">5% CD</span>
-              </div>
-              <div class="cat-amt text-emerald" id="catValUnder30">₹0</div>
-              <div class="cat-cnt" id="catSubUnder30">0 bills</div>
+        <!-- SUPPLIERS SUB 1: BILLS & PAYABLES -->
+        <div id="suppPanelBills" class="subtab-panel">
+          <div class="supplier-pills-bar" id="supplierFilterBar">
+            <button type="button" class="supp-pill active" data-supp="all" onclick="setSupplierFilter('all')">
+              <i data-lucide="layers"></i>
+              <span>All</span>
+              <span class="supp-cnt" id="badgeSuppAll">0</span>
             </button>
-
-            <button type="button" class="cat-tile" id="catTile-31to45" onclick="toggleCategoryFilter('31to45')">
-              <div class="cat-tile-top">
-                <span class="cat-range">31–45d</span>
-                <span class="cat-badge badge-amber">Normal</span>
-              </div>
-              <div class="cat-amt text-amber" id="catVal31to45">₹0</div>
-              <div class="cat-cnt" id="catSub31to45">0 bills</div>
+            <button type="button" class="supp-pill" data-supp="ajanta" onclick="setSupplierFilter('ajanta')">
+              <img src="assets/ajanta-logo.png" alt="Ajanta">
+              <span>Ajanta</span>
+              <span class="supp-cnt" id="badgeSuppAjanta">0</span>
             </button>
-
-            <button type="button" class="cat-tile" id="catTile-46to60" onclick="toggleCategoryFilter('46to60')">
-              <div class="cat-tile-top">
-                <span class="cat-range">46–60d</span>
-                <span class="cat-badge badge-orange">Overdue</span>
-              </div>
-              <div class="cat-amt text-orange" id="catVal46to60">₹0</div>
-              <div class="cat-cnt" id="catSub46to60">0 bills</div>
+            <button type="button" class="supp-pill" data-supp="xpania" onclick="setSupplierFilter('xpania')">
+              <img src="assets/xpania-logo.png" alt="Xpania">
+              <span>Xpania</span>
+              <span class="supp-cnt" id="badgeSuppXpania">0</span>
             </button>
-
-            <button type="button" class="cat-tile" id="catTile-61to90" onclick="toggleCategoryFilter('61to90')">
-              <div class="cat-tile-top">
-                <span class="cat-range">61–90d</span>
-                <span class="cat-badge badge-rose">High Risk</span>
-              </div>
-              <div class="cat-amt text-rose" id="catVal61to90">₹0</div>
-              <div class="cat-cnt" id="catSub61to90">0 bills</div>
-            </button>
-
-            <button type="button" class="cat-tile cat-tile-wide-xs" id="catTile-over90" onclick="toggleCategoryFilter('over90')">
-              <div class="cat-tile-top">
-                <span class="cat-range">90+d</span>
-                <span class="cat-badge badge-red">Critical</span>
-              </div>
-              <div class="cat-amt text-red" id="catValOver90">₹0</div>
-              <div class="cat-cnt" id="catSubOver90">0 bills</div>
+            <button type="button" class="supp-pill" data-supp="cubix" onclick="setSupplierFilter('cubix')">
+              <img src="assets/cubix-logo.png" alt="Cubix">
+              <span>Cubix</span>
+              <span class="supp-cnt" id="badgeSuppCubix">0</span>
             </button>
           </div>
-        </div>
 
-        <div class="card toolbar-card">
-          <div class="toolbar-row">
-            <div class="input-icon-wrap flex-1">
-              <i data-lucide="search"></i>
-              <input type="search" id="catSearchInput" placeholder="Search party in categories..." oninput="renderAgingCategoryView()">
-            </div>
-            <select class="select-pill" id="catSortSelect" onchange="renderAgingCategoryView()">
-              <option value="balance">Sort: Highest Due</option>
-              <option value="days">Sort: Oldest Days</option>
-              <option value="name">Sort: Name A–Z</option>
-            </select>
-            <button type="button" class="btn-ghost-sm" id="btnClearCatFilter" onclick="toggleCategoryFilter('all')" style="display: none;">
-              <i data-lucide="x"></i>
-              <span>Clear</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="card table-card desktop-only">
-          <div class="table-responsive">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>Party</th>
-                  <th class="num">Net Due</th>
-                  <th class="num">0–30d</th>
-                  <th class="num">31–45d</th>
-                  <th class="num">46–60d</th>
-                  <th class="num">61–90d</th>
-                  <th class="num">90+d</th>
-                  <th class="ctr">Actions</th>
-                </tr>
-              </thead>
-              <tbody id="agingCatTbody"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="cards-stack mobile-only" id="agingCatCards"></div>
-      </section>
-
-      <!-- ============================================== -->
-      <!-- VIEW 3: LEDGER                                 -->
-      <!-- ============================================== -->
-      <section class="view-panel" id="view-ledger">
-        <div class="card ledger-head-card">
-          <div class="ledger-picker-row">
-            <div class="custom-dropdown-wrap" id="ledgerCustomDropdown">
-              <button type="button" class="custom-dropdown-trigger" id="ledgerDropdownBtn">
-                <div class="trigger-label-group">
-                  <i data-lucide="book-open" class="trigger-icon"></i>
-                  <div class="trigger-text-stack">
-                    <span class="trigger-eyebrow" id="ledgerTriggerGroup">Select Account</span>
-                    <span class="trigger-text" id="ledgerTriggerText">Choose a Ledger...</span>
-                  </div>
-                </div>
-                <i data-lucide="chevron-down" class="chevron-icon"></i>
-              </button>
-
-              <div class="custom-dropdown-menu" id="ledgerDropdownMenu">
-                <div class="dropdown-sheet-head">
-                  <span>Select Ledger Account</span>
-                  <button type="button" class="btn-sheet-close" id="btnCloseLedgerPicker" aria-label="Close"><i data-lucide="x"></i></button>
-                </div>
-                <div class="dropdown-search-box">
-                  <i data-lucide="search"></i>
-                  <input type="search" id="ledgerSearchInput" placeholder="Search party, supplier, bank..." autocomplete="off">
-                </div>
-                <div class="dropdown-items-list" id="ledgerItemsList"></div>
-              </div>
-            </div>
-
-            <div class="ledger-quick-actions">
-              <button type="button" class="btn-settle-inline" id="btnLedgerSettle" style="display: none;" onclick="openSettlementFromLedger()">
-                <i data-lucide="message-circle"></i>
-                <span>Settle</span>
-              </button>
-              <button type="button" class="btn-share-primary" onclick="openLedgerShareModal()">
-                <i data-lucide="share-2"></i>
-                <span>Share / PDF</span>
-              </button>
-            </div>
-          </div>
-
-          <div class="ledger-kpi-grid">
+          <div class="supp-kpi-grid">
             <div class="mini-kpi">
-              <span class="mini-kpi-lbl">Opening</span>
-              <strong class="mini-kpi-val" id="ledgerOpeningBalance">₹0</strong>
+              <span class="mini-kpi-lbl">Total Purchase</span>
+              <strong class="mini-kpi-val" id="valSuppPurchases">₹0</strong>
+              <span class="mini-kpi-sub" id="subSuppPurchases">0 bills</span>
             </div>
             <div class="mini-kpi">
-              <span class="mini-kpi-lbl">Debits</span>
-              <strong class="mini-kpi-val text-emerald" id="ledgerTotalDebits">₹0</strong>
-            </div>
-            <div class="mini-kpi">
-              <span class="mini-kpi-lbl">Credits</span>
-              <strong class="mini-kpi-val text-rose" id="ledgerTotalCredits">₹0</strong>
+              <span class="mini-kpi-lbl">Paid / Settled</span>
+              <strong class="mini-kpi-val text-emerald" id="valSuppPaid">₹0</strong>
+              <span class="mini-kpi-sub" id="subSuppPaid">Payments &amp; DNs</span>
             </div>
             <div class="mini-kpi mini-kpi-dark">
-              <span class="mini-kpi-lbl">Closing Balance</span>
-              <strong class="mini-kpi-val" id="ledgerClosingBalance">₹0</strong>
+              <span class="mini-kpi-lbl">Net Payable</span>
+              <strong class="mini-kpi-val text-coral" id="valSuppPayable">₹0</strong>
+              <span class="mini-kpi-sub" id="subSuppPayable">Closing Cr</span>
+            </div>
+            <div class="mini-kpi supp-action-tile">
+              <span class="mini-kpi-lbl">Quick Links</span>
+              <div class="supp-tile-btns">
+                <button type="button" class="btn-lime-xs" onclick="openAgreementsSection()">
+                  <i data-lucide="file-text"></i>
+                  <span>Agreements</span>
+                </button>
+                <button type="button" class="btn-outline-xs" onclick="openSelectedSupplierLedger()">
+                  <i data-lucide="book-open"></i>
+                  <span>Ledger</span>
+                </button>
+              </div>
             </div>
           </div>
 
-          <div class="ledger-dates-bar">
-            <div class="date-inputs-pair">
-              <label class="date-chip">
-                <span>From</span>
-                <input type="date" id="ledgerFromDate">
-              </label>
-              <label class="date-chip">
-                <span>As of</span>
-                <input type="date" id="ledgerAsOfDate">
-              </label>
-            </div>
-            <div class="segmented-pills wrap-pills" id="ledgerDatePresets">
-              <button type="button" class="segment-btn active" data-preset="today" onclick="setLedgerDatePreset('today')">Latest</button>
-              <button type="button" class="segment-btn" data-preset="nov30" onclick="setLedgerDatePreset('nov30')">30 Nov</button>
-              <button type="button" class="segment-btn" data-preset="oct31" onclick="setLedgerDatePreset('oct31')">31 Oct</button>
-              <button type="button" class="segment-btn" data-preset="sep30" onclick="setLedgerDatePreset('sep30')">30 Sep</button>
+          <div class="card toolbar-card">
+            <div class="toolbar-row">
+              <div class="segmented-pills wrap-pills">
+                <button type="button" class="segment-btn active" data-supp-view="bills" onclick="setSupplierViewMode('bills')">Purchase Bills</button>
+                <button type="button" class="segment-btn" data-supp-view="open" onclick="setSupplierViewMode('open')">Unpaid Bills</button>
+                <button type="button" class="segment-btn" data-supp-view="payments" onclick="setSupplierViewMode('payments')">Payments &amp; DNs</button>
+              </div>
+
+              <div class="input-icon-wrap flex-1">
+                <i data-lucide="search"></i>
+                <input type="search" id="supplierBillSearch" placeholder="Search bill #, invoice ref, party, item..." oninput="renderSupplierBillsView()">
+              </div>
             </div>
           </div>
 
-          <div class="ledger-meta-strip" id="ledgerPartyMetaStrip" style="display: none;"></div>
+          <div class="card table-card desktop-only">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead id="supplierBillsThead"></thead>
+                <tbody id="supplierBillsTbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="cards-stack mobile-only" id="supplierBillsCards"></div>
         </div>
 
-        <div class="card">
-          <div class="card-head-split" style="margin-bottom: 12px;">
-            <div class="segmented-pills">
-              <button type="button" class="segment-btn active" id="btnLedgerTabStmt" onclick="setLedgerSubTab('statement')">
-                Statement (<span id="ledgerStmtCount">0</span>)
-              </button>
-              <button type="button" class="segment-btn" id="btnLedgerTabBills" onclick="setLedgerSubTab('bills')">
-                Bills &amp; Days (<span id="ledgerBillsCount">0</span>)
-              </button>
+        <!-- SUPPLIERS SUB 2: 45-DAY CREDITORS SHEET -->
+        <div id="suppPanelSheet45" class="subtab-panel" style="display: none;">
+          <div id="supp45Container"></div>
+        </div>
+
+        <!-- SUPPLIERS SUB 3: SUPPLIER LEDGER MOUNT -->
+        <div id="suppPanelLedger" class="subtab-panel" style="display: none;">
+          <div id="suppLedgerMount"></div>
+        </div>
+      </section>
+
+      <!-- ============================================== -->
+      <!-- TAB 2: CUSTOMERS (DEFAULT VIEW)                -->
+      <!-- ============================================== -->
+      <section class="view-panel active-view" id="view-customers">
+        <div class="subtab-strip" role="tablist" aria-label="Customers Sections">
+          <button type="button" class="subtab-btn active" data-cust-sub="days" onclick="setCustomerSubTab('days')">
+            <i data-lucide="clock-3"></i><span>Aging — Days</span>
+          </button>
+          <button type="button" class="subtab-btn" data-cust-sub="category" onclick="setCustomerSubTab('category')">
+            <i data-lucide="layers"></i><span>Categories</span>
+          </button>
+          <button type="button" class="subtab-btn" data-cust-sub="sheet45" onclick="setCustomerSubTab('sheet45')">
+            <i data-lucide="file-spreadsheet"></i><span>45-Day Sheet</span>
+          </button>
+          <button type="button" class="subtab-btn" data-cust-sub="ledger" onclick="setCustomerSubTab('ledger')">
+            <i data-lucide="book-open"></i><span>Ledger</span>
+          </button>
+        </div>
+
+        <!-- CUSTOMERS SUB 1: AGING — DAYS -->
+        <div id="custPanelDays" class="subtab-panel">
+          <div class="hero-card">
+            <div class="hero-main">
+              <div class="hero-meta-row">
+                <span class="lime-pill" id="daysHeroBadge">CUSTOMERS</span>
+                <span class="hero-date" id="daysAsOfDate">As of —</span>
+              </div>
+              <div class="hero-amount" id="daysTotalAmount">₹0</div>
+              <div class="hero-sub" id="daysPartiesSub">0 due of 0 parties</div>
             </div>
-            <span class="muted-meta" id="ledgerWindowInfo">—</span>
+
+            <div class="hero-metrics">
+              <div class="hero-metric-tile">
+                <div class="metric-lbl" id="daysCdLabel">5% CD Window (≤30d)</div>
+                <div class="metric-val text-sky" id="daysCdValue">₹0</div>
+                <div class="metric-note" id="daysCdNote">0 bills ≤30d</div>
+              </div>
+              <div class="hero-metric-tile">
+                <div class="metric-lbl">Oldest Open Bill</div>
+                <div class="metric-val text-coral" id="daysOldestBill">—</div>
+                <div class="metric-note text-coral-soft" id="daysOldestDays">0 days elapsed</div>
+              </div>
+            </div>
           </div>
 
-          <div id="ledgerPanelStatement">
-            <div class="table-responsive desktop-only">
+          <div class="card toolbar-card">
+            <div class="toolbar-row">
+              <div class="segmented-pills wrap-pills" role="tablist" aria-label="Due Filter">
+                <button type="button" class="segment-btn active" data-days-filter="due" onclick="setDaysFilter('due')">Dues Only</button>
+                <button type="button" class="segment-btn" data-days-filter="overdue45" onclick="setDaysFilter('overdue45')">&gt;45 Days</button>
+                <button type="button" class="segment-btn" data-days-filter="all" onclick="setDaysFilter('all')">All</button>
+                <button type="button" class="segment-btn" data-days-filter="cleared" onclick="setDaysFilter('cleared')">Cleared</button>
+              </div>
+              <select class="select-pill" id="daysSortSelect" onchange="renderAgingDaysView()">
+                <option value="days">Sort: Oldest Days</option>
+                <option value="balance">Sort: Highest Due</option>
+                <option value="name">Sort: Name A–Z</option>
+              </select>
+            </div>
+
+            <div class="toolbar-row">
+              <div class="input-icon-wrap flex-1">
+                <i data-lucide="search"></i>
+                <input type="search" id="daysSearchInput" placeholder="Search customer name or state..." oninput="renderAgingDaysView()">
+              </div>
+            </div>
+          </div>
+
+          <div class="card table-card desktop-only">
+            <div class="table-responsive">
               <table class="data-table">
                 <thead>
                   <tr>
-                    <th>Date</th>
-                    <th>Particulars</th>
-                    <th>Vch Type</th>
-                    <th>Vch No.</th>
-                    <th class="num">Debit</th>
-                    <th class="num">Credit</th>
-                    <th class="num">Balance</th>
+                    <th>Customer</th>
+                    <th class="num">Net Due</th>
+                    <th>Oldest Bill</th>
+                    <th class="ctr">Days Elapsed</th>
+                    <th class="ctr">Age Status</th>
+                    <th class="ctr">Bills</th>
+                    <th class="ctr">Actions</th>
                   </tr>
                 </thead>
-                <tbody id="ledgerStatementTbody"></tbody>
+                <tbody id="agingDaysTbody"></tbody>
               </table>
             </div>
-            <div class="cards-stack mobile-only" id="ledgerStatementCards"></div>
           </div>
 
-          <div id="ledgerPanelBills" style="display: none;">
-            <div class="cd-summary-banner" id="ledgerCdSummaryBadge" style="display: none;"></div>
-            <div class="table-responsive desktop-only">
+          <div class="cards-stack mobile-only" id="agingDaysCards"></div>
+        </div>
+
+        <!-- CUSTOMERS SUB 2: AGING — CATEGORIES (5 BUCKETS) -->
+        <div id="custPanelCategory" class="subtab-panel" style="display: none;">
+          <div class="card">
+            <div class="card-head-split">
+              <div>
+                <h2 class="card-title" id="catTitle">Customers — Categories</h2>
+                <div class="card-sub" id="catSub">Tap a bucket below to filter customers</div>
+              </div>
+            </div>
+
+            <div class="cat-distribution-bar" id="catDistributionBar" aria-hidden="true"></div>
+
+            <div class="cat-grid-5">
+              <button type="button" class="cat-tile" id="catTile-under30" onclick="toggleCategoryFilter('under30')">
+                <div class="cat-tile-top">
+                  <span class="cat-range">0–30d</span>
+                  <span class="cat-badge badge-emerald" id="catBadge30">5% CD</span>
+                </div>
+                <div class="cat-amt text-emerald" id="catValUnder30">₹0</div>
+                <div class="cat-cnt" id="catSubUnder30">0 bills</div>
+              </button>
+
+              <button type="button" class="cat-tile" id="catTile-31to45" onclick="toggleCategoryFilter('31to45')">
+                <div class="cat-tile-top">
+                  <span class="cat-range">31–45d</span>
+                  <span class="cat-badge badge-amber">Normal</span>
+                </div>
+                <div class="cat-amt text-amber" id="catVal31to45">₹0</div>
+                <div class="cat-cnt" id="catSub31to45">0 bills</div>
+              </button>
+
+              <button type="button" class="cat-tile" id="catTile-46to60" onclick="toggleCategoryFilter('46to60')">
+                <div class="cat-tile-top">
+                  <span class="cat-range">46–60d</span>
+                  <span class="cat-badge badge-orange">Overdue</span>
+                </div>
+                <div class="cat-amt text-orange" id="catVal46to60">₹0</div>
+                <div class="cat-cnt" id="catSub46to60">0 bills</div>
+              </button>
+
+              <button type="button" class="cat-tile" id="catTile-61to90" onclick="toggleCategoryFilter('61to90')">
+                <div class="cat-tile-top">
+                  <span class="cat-range">61–90d</span>
+                  <span class="cat-badge badge-rose">High Risk</span>
+                </div>
+                <div class="cat-amt text-rose" id="catVal61to90">₹0</div>
+                <div class="cat-cnt" id="catSub61to90">0 bills</div>
+              </button>
+
+              <button type="button" class="cat-tile cat-tile-wide-xs" id="catTile-over90" onclick="toggleCategoryFilter('over90')">
+                <div class="cat-tile-top">
+                  <span class="cat-range">90+d</span>
+                  <span class="cat-badge badge-red">Critical</span>
+                </div>
+                <div class="cat-amt text-red" id="catValOver90">₹0</div>
+                <div class="cat-cnt" id="catSubOver90">0 bills</div>
+              </button>
+            </div>
+          </div>
+
+          <div class="card toolbar-card">
+            <div class="toolbar-row">
+              <div class="input-icon-wrap flex-1">
+                <i data-lucide="search"></i>
+                <input type="search" id="catSearchInput" placeholder="Search customer in categories..." oninput="renderAgingCategoryView()">
+              </div>
+              <select class="select-pill" id="catSortSelect" onchange="renderAgingCategoryView()">
+                <option value="balance">Sort: Highest Due</option>
+                <option value="days">Sort: Oldest Days</option>
+                <option value="name">Sort: Name A–Z</option>
+              </select>
+              <button type="button" class="btn-ghost-sm" id="btnClearCatFilter" onclick="toggleCategoryFilter('all')" style="display: none;">
+                <i data-lucide="x"></i>
+                <span>Clear</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="card table-card desktop-only">
+            <div class="table-responsive">
               <table class="data-table">
                 <thead>
                   <tr>
-                    <th>Date</th>
-                    <th>Bill #</th>
-                    <th>Supplier Ref</th>
-                    <th class="num">CTN</th>
-                    <th class="num">Gross</th>
-                    <th class="ctr">Paid / CN</th>
-                    <th class="num">Unpaid</th>
-                    <th class="ctr">Age</th>
-                    <th class="ctr">Status</th>
+                    <th>Customer</th>
+                    <th class="num">Net Due</th>
+                    <th class="num">0–30d</th>
+                    <th class="num">31–45d</th>
+                    <th class="num">46–60d</th>
+                    <th class="num">61–90d</th>
+                    <th class="num">90+d</th>
+                    <th class="ctr">Actions</th>
                   </tr>
                 </thead>
-                <tbody id="ledgerBillsTbody"></tbody>
+                <tbody id="agingCatTbody"></tbody>
               </table>
             </div>
-            <div class="cards-stack mobile-only" id="ledgerBillsCards"></div>
+          </div>
+
+          <div class="cards-stack mobile-only" id="agingCatCards"></div>
+        </div>
+
+        <!-- CUSTOMERS SUB 3: 45-DAY DEBTORS SHEET -->
+        <div id="custPanelSheet45" class="subtab-panel" style="display: none;">
+          <div id="cust45Container"></div>
+        </div>
+
+        <!-- CUSTOMERS SUB 4: SHARED LEDGER MOUNT -->
+        <div id="custPanelLedger" class="subtab-panel" style="display: none;">
+          <div id="custLedgerMount">
+            <!-- Shared Ledger Panel lives here by default and moves dynamically to Suppliers -> Ledger when opened there -->
+            <div id="sharedLedgerPanel" class="subtab-panel">
+              <div class="card ledger-head-card">
+                <div class="ledger-picker-row">
+                  <div class="custom-dropdown-wrap" id="ledgerCustomDropdown">
+                    <button type="button" class="custom-dropdown-trigger" id="ledgerDropdownBtn">
+                      <div class="trigger-label-group">
+                        <i data-lucide="book-open" class="trigger-icon"></i>
+                        <div class="trigger-text-stack">
+                          <span class="trigger-eyebrow" id="ledgerTriggerGroup">Select Account</span>
+                          <span class="trigger-text" id="ledgerTriggerText">Choose a Ledger...</span>
+                        </div>
+                      </div>
+                      <i data-lucide="chevron-down" class="chevron-icon"></i>
+                    </button>
+
+                    <div class="custom-dropdown-menu" id="ledgerDropdownMenu">
+                      <div class="dropdown-sheet-head">
+                        <span>Select Ledger Account</span>
+                        <button type="button" class="btn-sheet-close" id="btnCloseLedgerPicker" aria-label="Close"><i data-lucide="x"></i></button>
+                      </div>
+                      <div class="dropdown-search-box">
+                        <i data-lucide="search"></i>
+                        <input type="search" id="ledgerSearchInput" placeholder="Search party, supplier, bank..." autocomplete="off">
+                      </div>
+                      <div class="dropdown-items-list" id="ledgerItemsList"></div>
+                    </div>
+                  </div>
+
+                  <div class="ledger-quick-actions">
+                    <button type="button" class="btn-settle-inline" id="btnLedgerSettle" style="display: none;" onclick="openSettlementFromLedger()">
+                      <i data-lucide="message-circle"></i>
+                      <span>Settle</span>
+                    </button>
+                    <button type="button" class="btn-share-primary" onclick="openLedgerShareModal()">
+                      <i data-lucide="share-2"></i>
+                      <span>Share / PDF</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="ledger-kpi-grid">
+                  <div class="mini-kpi">
+                    <span class="mini-kpi-lbl">Opening</span>
+                    <strong class="mini-kpi-val" id="ledgerOpeningBalance">₹0</strong>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="mini-kpi-lbl">Debits</span>
+                    <strong class="mini-kpi-val text-emerald" id="ledgerTotalDebits">₹0</strong>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="mini-kpi-lbl">Credits</span>
+                    <strong class="mini-kpi-val text-rose" id="ledgerTotalCredits">₹0</strong>
+                  </div>
+                  <div class="mini-kpi mini-kpi-dark">
+                    <span class="mini-kpi-lbl">Closing Balance</span>
+                    <strong class="mini-kpi-val" id="ledgerClosingBalance">₹0</strong>
+                  </div>
+                </div>
+
+                <div class="ledger-dates-bar">
+                  <div class="date-inputs-pair">
+                    <label class="date-chip">
+                      <span>From</span>
+                      <input type="date" id="ledgerFromDate">
+                    </label>
+                    <label class="date-chip">
+                      <span>As of</span>
+                      <input type="date" id="ledgerAsOfDate">
+                    </label>
+                  </div>
+                  <div class="segmented-pills wrap-pills" id="ledgerDatePresets">
+                    <button type="button" class="segment-btn active" data-preset="today" onclick="setLedgerDatePreset('today')">Latest</button>
+                    <button type="button" class="segment-btn" data-preset="nov30" onclick="setLedgerDatePreset('nov30')">30 Nov</button>
+                    <button type="button" class="segment-btn" data-preset="oct31" onclick="setLedgerDatePreset('oct31')">31 Oct</button>
+                    <button type="button" class="segment-btn" data-preset="sep30" onclick="setLedgerDatePreset('sep30')">30 Sep</button>
+                  </div>
+                </div>
+
+                <div class="ledger-meta-strip" id="ledgerPartyMetaStrip" style="display: none;"></div>
+              </div>
+
+              <div class="card">
+                <div class="card-head-split" style="margin-bottom: 12px;">
+                  <div class="segmented-pills">
+                    <button type="button" class="segment-btn active" id="btnLedgerTabStmt" onclick="setLedgerSubTab('statement')">
+                      Statement (<span id="ledgerStmtCount">0</span>)
+                    </button>
+                    <button type="button" class="segment-btn" id="btnLedgerTabBills" onclick="setLedgerSubTab('bills')">
+                      Bills &amp; Days (<span id="ledgerBillsCount">0</span>)
+                    </button>
+                  </div>
+                  <span class="muted-meta" id="ledgerWindowInfo">—</span>
+                </div>
+
+                <div id="ledgerPanelStatement">
+                  <div class="table-responsive desktop-only">
+                    <table class="data-table">
+                      <thead>
+                        <tr>
+                          <th>Date</th>
+                          <th>Particulars</th>
+                          <th>Vch Type</th>
+                          <th>Vch No.</th>
+                          <th class="num">Debit</th>
+                          <th class="num">Credit</th>
+                          <th class="num">Balance</th>
+                        </tr>
+                      </thead>
+                      <tbody id="ledgerStatementTbody"></tbody>
+                    </table>
+                  </div>
+                  <div class="cards-stack mobile-only" id="ledgerStatementCards"></div>
+                </div>
+
+                <div id="ledgerPanelBills" style="display: none;">
+                  <div class="cd-summary-banner" id="ledgerCdSummaryBadge" style="display: none;"></div>
+                  <div class="table-responsive desktop-only">
+                    <table class="data-table">
+                      <thead>
+                        <tr>
+                          <th>Date</th>
+                          <th>Bill #</th>
+                          <th>Supplier Ref</th>
+                          <th class="num">CTN</th>
+                          <th class="num">Gross</th>
+                          <th class="ctr">Paid / CN</th>
+                          <th class="num">Unpaid</th>
+                          <th class="ctr">Age</th>
+                          <th class="ctr">Status</th>
+                        </tr>
+                      </thead>
+                      <tbody id="ledgerBillsTbody"></tbody>
+                    </table>
+                  </div>
+                  <div class="cards-stack mobile-only" id="ledgerBillsCards"></div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       <!-- ============================================== -->
-      <!-- VIEW 4: SUPPLIER BILLS                         -->
+      <!-- TAB 3: COMPLIANCES & ALMANAC                   -->
       <!-- ============================================== -->
-      <section class="view-panel" id="view-supplier-bills">
-        <div class="supplier-pills-bar" id="supplierFilterBar">
-          <button type="button" class="supp-pill active" data-supp="all" onclick="setSupplierFilter('all')">
-            <i data-lucide="layers"></i>
-            <span>All</span>
-            <span class="supp-cnt" id="badgeSuppAll">0</span>
+      <section class="view-panel" id="view-almanac">
+        <div class="subtab-strip" role="tablist" aria-label="Compliances and Almanac Sections">
+          <button type="button" class="subtab-btn active" data-alm-sub="directory" onclick="setAlmanacSubTab('directory')">
+            <i data-lucide="contact"></i><span>Parties &amp; Suppliers</span>
           </button>
-          <button type="button" class="supp-pill" data-supp="ajanta" onclick="setSupplierFilter('ajanta')">
-            <img src="assets/ajanta-logo.png" alt="Ajanta">
-            <span>Ajanta</span>
-            <span class="supp-cnt" id="badgeSuppAjanta">0</span>
+          <button type="button" class="subtab-btn" data-alm-sub="journal" onclick="setAlmanacSubTab('journal')">
+            <i data-lucide="notebook-pen"></i><span>Journal &amp; Diary</span>
           </button>
-          <button type="button" class="supp-pill" data-supp="xpania" onclick="setSupplierFilter('xpania')">
-            <img src="assets/xpania-logo.png" alt="Xpania">
-            <span>Xpania</span>
-            <span class="supp-cnt" id="badgeSuppXpania">0</span>
+          <button type="button" class="subtab-btn" data-alm-sub="credit-notes" onclick="setAlmanacSubTab('credit-notes')">
+            <i data-lucide="file-minus"></i><span>Credit Notes</span>
           </button>
-          <button type="button" class="supp-pill" data-supp="cubix" onclick="setSupplierFilter('cubix')">
-            <img src="assets/cubix-logo.png" alt="Cubix">
-            <span>Cubix</span>
-            <span class="supp-cnt" id="badgeSuppCubix">0</span>
+          <button type="button" class="subtab-btn" data-alm-sub="debit-notes" onclick="setAlmanacSubTab('debit-notes')">
+            <i data-lucide="file-plus"></i><span>Debit Notes</span>
+          </button>
+          <button type="button" class="subtab-btn" data-alm-sub="agreements" onclick="setAlmanacSubTab('agreements')">
+            <i data-lucide="handshake"></i><span>Agreements</span>
+          </button>
+          <button type="button" class="subtab-btn" data-alm-sub="compliances" onclick="setAlmanacSubTab('compliances')">
+            <i data-lucide="shield-check"></i><span>Compliances</span>
           </button>
         </div>
 
-        <div class="supp-kpi-grid">
-          <div class="mini-kpi">
-            <span class="mini-kpi-lbl">Total Purchase</span>
-            <strong class="mini-kpi-val" id="valSuppPurchases">₹0</strong>
-            <span class="mini-kpi-sub" id="subSuppPurchases">0 bills</span>
-          </div>
-          <div class="mini-kpi">
-            <span class="mini-kpi-lbl">Paid / Settled</span>
-            <strong class="mini-kpi-val text-emerald" id="valSuppPaid">₹0</strong>
-            <span class="mini-kpi-sub" id="subSuppPaid">Payments &amp; DNs</span>
-          </div>
-          <div class="mini-kpi mini-kpi-dark">
-            <span class="mini-kpi-lbl">Net Payable</span>
-            <strong class="mini-kpi-val text-coral" id="valSuppPayable">₹0</strong>
-            <span class="mini-kpi-sub" id="subSuppPayable">Closing Cr</span>
-          </div>
-          <div class="mini-kpi supp-action-tile">
-            <span class="mini-kpi-lbl">Terms &amp; Ledger</span>
-            <div class="supp-tile-btns">
-              <button type="button" class="btn-lime-xs" id="btnOpenAjantaAgreement">
-                <i data-lucide="file-text"></i>
-                <span>Ajanta Terms</span>
-              </button>
-              <button type="button" class="btn-outline-xs" onclick="openSelectedSupplierLedger()">
-                <i data-lucide="book-open"></i>
-                <span>Ledger</span>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <div class="card toolbar-card">
-          <div class="toolbar-row">
-            <div class="segmented-pills wrap-pills">
-              <button type="button" class="segment-btn active" data-supp-view="bills" onclick="setSupplierViewMode('bills')">Purchase Bills</button>
-              <button type="button" class="segment-btn" data-supp-view="open" onclick="setSupplierViewMode('open')">Unpaid Bills</button>
-              <button type="button" class="segment-btn" data-supp-view="payments" onclick="setSupplierViewMode('payments')">Payments &amp; DNs</button>
-            </div>
-
-            <div class="input-icon-wrap flex-1">
-              <i data-lucide="search"></i>
-              <input type="search" id="supplierBillSearch" placeholder="Search bill #, invoice ref, party, item..." oninput="renderSupplierBillsView()">
-            </div>
-          </div>
-        </div>
-
-        <div class="card table-card desktop-only">
-          <div class="table-responsive">
-            <table class="data-table">
-              <thead id="supplierBillsThead"></thead>
-              <tbody id="supplierBillsTbody"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="cards-stack mobile-only" id="supplierBillsCards"></div>
+        <div id="almanacContent" class="subtab-panel"></div>
       </section>
     </main>
   </div>
 
-  <!-- MOBILE BOTTOM NAVIGATION DOCK (4 Core Tabs) -->
+  <!-- MOBILE BOTTOM NAVIGATION DOCK (Exactly 3 Core Tabs) -->
   <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Mobile Navigation">
-    <button type="button" class="mobile-nav-btn active" data-tab="aging-days">
-      <i data-lucide="clock-3"></i>
-      <span>Aging Days</span>
-    </button>
-    <button type="button" class="mobile-nav-btn" data-tab="aging-category">
-      <i data-lucide="layers"></i>
-      <span>Categories</span>
-    </button>
-    <button type="button" class="mobile-nav-btn" data-tab="ledger">
-      <i data-lucide="book-open"></i>
-      <span>Ledger</span>
-    </button>
-    <button type="button" class="mobile-nav-btn" data-tab="supplier-bills">
+    <button type="button" class="mobile-nav-btn" data-tab="suppliers">
       <i data-lucide="package-check"></i>
       <span>Suppliers</span>
     </button>
+    <button type="button" class="mobile-nav-btn active" data-tab="customers">
+      <i data-lucide="users"></i>
+      <span>Customers</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-tab="almanac">
+      <i data-lucide="landmark"></i>
+      <span>Almanac</span>
+    </button>
   </nav>
-
-  <!-- AJANTA DEALERSHIP AGREEMENT MODAL -->
-  <div class="modal-backdrop" id="ajantaAgreementModal" style="display: none;">
-    <div class="modal-box modal-md">
-      <div class="modal-header-dark">
-        <div class="modal-header-brand">
-          <div class="logo-pill-white">
-            <img src="assets/ajanta-logo.png" alt="Ajanta">
-          </div>
-          <div>
-            <h4>Dealership Agreement FY 2026–27</h4>
-            <p>Code <strong>93081</strong> &bull; SKIL LIFESTYLE LLP &bull; Visakhapatnam</p>
-          </div>
-        </div>
-        <button type="button" class="modal-close-btn" id="btnCloseAgreementModal" aria-label="Close">
-          <i data-lucide="x"></i>
-        </button>
-      </div>
-      <div class="modal-body-pad">
-        <div class="agreement-matrix">
-          <div class="rebate-box"><strong class="text-emerald">3.00%</strong><span>Cash Discount</span></div>
-          <div class="rebate-box"><strong class="text-sky">2.00%</strong><span>QTB Bonus</span></div>
-          <div class="rebate-box"><strong style="color:#7C3AED;">3.78%</strong><span>Scheme</span></div>
-          <div class="rebate-box"><strong class="text-amber">₹1.20 Cr</strong><span>Annual Goal</span></div>
-        </div>
-        <div class="agreement-info-grid">
-          <div class="agreement-info-card">
-            <h5>Parameters</h5>
-            <div><span>Code</span><strong>93081 (SKIL)</strong></div>
-            <div><span>GSTIN</span><strong>37AFZFS2777J1ZV</strong></div>
-            <div><span>Monthly Goal</span><strong>₹10,00,000</strong></div>
-            <div><span>Deposit</span><strong class="text-emerald">₹10,00,000 (RTGS)</strong></div>
-          </div>
-          <div class="agreement-info-card">
-            <h5>Commercial Terms</h5>
-            <div><span>Tenure</span><strong>Aug 2026 – Jul 2027</strong></div>
-            <div><span>Credit Cycle</span><strong>30 Days</strong></div>
-            <div><span>Overdue Int.</span><strong>18% p.a.</strong></div>
-            <div><span>Model</span><strong>100% Drop-Ship</strong></div>
-          </div>
-        </div>
-        <div class="agreement-note">
-          <strong>Key Clause:</strong> 3% CD on prompt payment within cycle. 2% QTB upon ₹30L quarterly billing. Kolkata jurisdiction.
-        </div>
-        <div class="modal-footer-actions">
-          <button type="button" class="btn-outline-sm" onclick="openPdfDocument('documents/ajanta/Ajanta_Dealership_Agreement_FY_2026_27.pdf')">
-            <i data-lucide="eye"></i><span>View PDF</span>
-          </button>
-          <a href="documents/ajanta/Ajanta_Dealership_Agreement_FY_2026_27.pdf" download class="btn-dark-sm">
-            <i data-lucide="download"></i><span>Download</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <!-- CUSTOMER SETTLEMENT & WHATSAPP + PDF DISPATCH MODAL -->
   <div class="modal-backdrop" id="customerSettlementModal" style="display: none;">
@@ -912,6 +901,6 @@
   <div id="printStatementContainer" class="print-statement-area"></div>
 
   <script src="assets/html2pdf.bundle.min.js"></script>
-  <script src="app.js?v=4.2.0"></script>
+  <script src="app.js?v=5.0.0"></script>
 </body>
 </html>
