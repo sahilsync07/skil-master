@@ -3,7 +3,7 @@
   "debtors": {
     "summary": {
       "totalOutstanding": 4129331,
-      "totalAdvance": 13043,
+      "totalAdvance": 24315,
       "under30": 2611517,
       "d31to45": 614838,
       "d46to60": 726230,
@@ -6122,100 +6122,6 @@
         ]
       },
       {
-        "partyName": "M/S SUSHILA BOOT HOUSE",
-        "gstin": "21AZKPP2729C1ZN",
-        "state": "Odisha",
-        "totalBilled": 170306,
-        "totalPaid": 170306,
-        "netDue": 0,
-        "isAdvance": false,
-        "advanceAmount": 0,
-        "under30": 0,
-        "d31to45": 0,
-        "d46to60": 0,
-        "d61to90": 0,
-        "over60": 0,
-        "d30to60": 0,
-        "d60to90": 0,
-        "over90": 0,
-        "oldestBillDays": 103,
-        "oldestBillDate": "09-09-2026",
-        "totalInvoices": 1,
-        "openBillsCount": 0,
-        "settledBillsCount": 1,
-        "bills": [
-          {
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-023",
-            "reference": "XPL/2041/26-27",
-            "date": "20260909",
-            "formattedDate": "09-09-2026",
-            "amount": 170306,
-            "taxableAmount": 162196.34,
-            "cartons": 20,
-            "daysElapsed": 103,
-            "bucket": "90+",
-            "dueDate": "2026-10-09",
-            "formattedDueDate": "09-10-2026",
-            "cdEligible": false,
-            "cdAmount": 8109.82,
-            "cnApplied": 0,
-            "cashApplied": 170306,
-            "cnRefs": [],
-            "paymentRefs": [
-              {
-                "no": "Rcpt #15",
-                "date": "22-10-2026",
-                "amount": 100000,
-                "totalVoucherAmount": 100000,
-                "narration": ""
-              },
-              {
-                "no": "Rcpt #21",
-                "date": "17-11-2026",
-                "amount": 50000,
-                "totalVoucherAmount": 50000,
-                "narration": ""
-              },
-              {
-                "no": "Rcpt #31",
-                "date": "18-12-2026",
-                "amount": 20306,
-                "totalVoucherAmount": 20306,
-                "narration": ""
-              }
-            ],
-            "settledAmount": 170306,
-            "unpaidAmount": 0,
-            "status": "PAID",
-            "sessionId": "sess-1",
-            "sessionDueDate": "09-10-2026"
-          }
-        ],
-        "sessions": [
-          {
-            "sessionNumber": 1,
-            "earliestDate": "09-09-2026",
-            "latestDate": "09-09-2026",
-            "latestBillNo": "SKIL-023",
-            "billNumbers": [
-              "SKIL-023"
-            ],
-            "billsCount": 1,
-            "totalCartons": 20,
-            "grossAmount": 170306,
-            "taxableAmount": 162196.34,
-            "cdAmount": 8109.82,
-            "cdDueDate": "09-10-2026",
-            "daysElapsed": 103,
-            "daysToDueDate": -73,
-            "creditsApplied": 170306,
-            "unpaidAmount": 0,
-            "status": "PAID"
-          }
-        ]
-      },
-      {
         "partyName": "SALIM KHAN KGN, RAJAM",
         "gstin": "",
         "state": "Andhra Pradesh",
@@ -6245,10 +6151,10 @@
         "gstin": "37CSMPS5108M1Z1",
         "state": "Andhra Pradesh",
         "totalBilled": 110672,
-        "totalPaid": 110672,
-        "netDue": 0,
-        "isAdvance": false,
-        "advanceAmount": 0,
+        "totalPaid": 113834,
+        "netDue": -3162,
+        "isAdvance": true,
+        "advanceAmount": 3162,
         "under30": 0,
         "d31to45": 0,
         "d46to60": 0,
@@ -6278,14 +6184,28 @@
             "formattedDueDate": "09-11-2026",
             "cdEligible": false,
             "cdAmount": 5270.1,
-            "cnApplied": 0,
-            "cashApplied": 110672,
-            "cnRefs": [],
+            "cnApplied": 3162,
+            "cashApplied": 107510,
+            "cnRefs": [
+              {
+                "id": "CN-18",
+                "no": "CN #18",
+                "date": "21-12-2026",
+                "amount": 3162,
+                "totalAmount": 3162,
+                "billNumbers": [
+                  "SKIL-055"
+                ],
+                "rangeLabel": "SKIL-055",
+                "type": "CD",
+                "narration": "Being 3% Cash Discount allowed on taxable value of sales invoice SKIL-055 dt. 10-10-2026 (Ref: XPL/2367/26-27) amounting to Rs. 1,05,402.00. (Full Rs. 1,10,672.00 received on 21-12-2026 vide Receipt #32; credit carried forward.)"
+              }
+            ],
             "paymentRefs": [
               {
                 "no": "Rcpt #32",
                 "date": "21-12-2026",
-                "amount": 110672,
+                "amount": 107510,
                 "totalVoucherAmount": 110672,
                 "narration": ""
               }
@@ -6315,6 +6235,114 @@
             "daysElapsed": 72,
             "daysToDueDate": -42,
             "creditsApplied": 110672,
+            "unpaidAmount": 0,
+            "status": "PAID"
+          }
+        ]
+      },
+      {
+        "partyName": "M/S SUSHILA BOOT HOUSE",
+        "gstin": "21AZKPP2729C1ZN",
+        "state": "Odisha",
+        "totalBilled": 170306,
+        "totalPaid": 178416,
+        "netDue": -8110,
+        "isAdvance": true,
+        "advanceAmount": 8110,
+        "under30": 0,
+        "d31to45": 0,
+        "d46to60": 0,
+        "d61to90": 0,
+        "over60": 0,
+        "d30to60": 0,
+        "d60to90": 0,
+        "over90": 0,
+        "oldestBillDays": 103,
+        "oldestBillDate": "09-09-2026",
+        "totalInvoices": 1,
+        "openBillsCount": 0,
+        "settledBillsCount": 1,
+        "bills": [
+          {
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-023",
+            "reference": "XPL/2041/26-27",
+            "date": "20260909",
+            "formattedDate": "09-09-2026",
+            "amount": 170306,
+            "taxableAmount": 162196.34,
+            "cartons": 20,
+            "daysElapsed": 103,
+            "bucket": "90+",
+            "dueDate": "2026-10-09",
+            "formattedDueDate": "09-10-2026",
+            "cdEligible": false,
+            "cdAmount": 8109.82,
+            "cnApplied": 8110,
+            "cashApplied": 162196,
+            "cnRefs": [
+              {
+                "id": "CN-19",
+                "no": "CN #19",
+                "date": "21-12-2026",
+                "amount": 8110,
+                "totalAmount": 8110,
+                "billNumbers": [
+                  "SKIL-023"
+                ],
+                "rangeLabel": "SKIL-023",
+                "type": "CD",
+                "narration": "Being 5% Cash Discount allowed on taxable value of sales invoice SKIL-023 dt. 09-09-2026 (Ref: XPL/2041/26-27) amounting to Rs. 1,62,196.34. (Full Rs. 1,70,306.00 received across Receipt #15, #21 & #31; credit carried forward.)"
+              }
+            ],
+            "paymentRefs": [
+              {
+                "no": "Rcpt #15",
+                "date": "22-10-2026",
+                "amount": 100000,
+                "totalVoucherAmount": 100000,
+                "narration": ""
+              },
+              {
+                "no": "Rcpt #21",
+                "date": "17-11-2026",
+                "amount": 50000,
+                "totalVoucherAmount": 50000,
+                "narration": ""
+              },
+              {
+                "no": "Rcpt #31",
+                "date": "18-12-2026",
+                "amount": 12196,
+                "totalVoucherAmount": 20306,
+                "narration": ""
+              }
+            ],
+            "settledAmount": 170306,
+            "unpaidAmount": 0,
+            "status": "PAID",
+            "sessionId": "sess-1",
+            "sessionDueDate": "09-10-2026"
+          }
+        ],
+        "sessions": [
+          {
+            "sessionNumber": 1,
+            "earliestDate": "09-09-2026",
+            "latestDate": "09-09-2026",
+            "latestBillNo": "SKIL-023",
+            "billNumbers": [
+              "SKIL-023"
+            ],
+            "billsCount": 1,
+            "totalCartons": 20,
+            "grossAmount": 170306,
+            "taxableAmount": 162196.34,
+            "cdAmount": 8109.82,
+            "cdDueDate": "09-10-2026",
+            "daysElapsed": 103,
+            "daysToDueDate": -73,
+            "creditsApplied": 170306,
             "unpaidAmount": 0,
             "status": "PAID"
           }

@@ -3126,5 +3126,21 @@
     "date": "20261221",
     "partyName": "K G N FOOTWARE",
     "amount": 142766
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000001b5",
+    "voucherNumber": "18",
+    "voucherType": "Credit Note",
+    "date": "20261221",
+    "partyName": "SHREE ADITYA FOOT FASHION",
+    "amount": 3162
+  },
+  {
+    "id": "582e9795-82b7-4062-9f2f-04b60c3dc54e-000001b6",
+    "voucherNumber": "19",
+    "voucherType": "Credit Note",
+    "date": "20261221",
+    "partyName": "M/S SUSHILA BOOT HOUSE",
+    "amount": 8110
   }
 ]

@@ -1,9 +1,9 @@
 {
   "tallyOnline": true,
   "activeCompany": "SKIL LIFESTYLE LLP",
-  "lastSyncTimestamp": "2026-12-21T12:37:47.933Z",
+  "lastSyncTimestamp": "2026-12-21T12:56:27.610Z",
   "counts": {
-    "vouchers": 391,
+    "vouchers": 393,
     "ledgers": 50,
     "stockItems": 742
   },
@@ -13,9 +13,9 @@
   },
   "stats": {
     "activeCompany": "SKIL LIFESTYLE LLP",
-    "lastSyncTimestamp": "2026-12-21T12:37:47.933Z",
+    "lastSyncTimestamp": "2026-12-21T12:56:27.610Z",
     "counts": {
-      "vouchers": 391,
+      "vouchers": 393,
       "ledgers": 50,
       "stockItems": 742
     }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T12:37:49.019Z",
+  "generatedAt": "2026-12-21T12:56:28.773Z",
   "asOfDate": "2026-12-21",
   "formattedAsOfDate": "21-12-2026",
   "company": {
@@ -22,8 +22,8 @@
     "debtorsCount": 20,
     "creditorsCount": 3,
     "debtorsReceivableTotal": 4129331,
-    "debtorsAdvanceTotal": 13043,
-    "debtorsNetClosing": 4116288,
+    "debtorsAdvanceTotal": 24315,
+    "debtorsNetClosing": 4105016,
     "creditorsPayableTotal": 4146950.03,
     "totalSalesBillsActive": 138,
     "totalSalesCartons": 1662,
@@ -19530,14 +19530,14 @@
       "mobile": "",
       "openingBalance": 0,
       "totalDebit": 170306,
-      "totalCredit": 170306,
-      "closingBalance": 0,
-      "balanceType": "Nil",
-      "netBalanceSigned": 0,
+      "totalCredit": 178416,
+      "closingBalance": 8110,
+      "balanceType": "Cr",
+      "netBalanceSigned": -8110,
       "totalBilled": 170306,
       "totalCartons": 20,
       "totalPairs": 673,
-      "totalSettled": 170306,
+      "totalSettled": 178416,
       "totalCdGiven": 0,
       "totalCdPendingEstimate": 8110,
       "oldestOpenBillingDate": null,
@@ -19545,7 +19545,7 @@
       "billCount": 1,
       "activeBillCount": 1,
       "openBillCount": 0,
-      "transactionCount": 4,
+      "transactionCount": 5,
       "bills": [
         {
           "voucherType": "Sales",
@@ -19795,6 +19795,16 @@
           "mode": "Bank",
           "reference": "",
           "narration": ""
+        },
+        {
+          "voucherType": "Credit Note",
+          "voucherNumber": "19",
+          "date": "2026-12-21",
+          "formattedDate": "21-12-2026",
+          "amount": 8110,
+          "mode": "5% CD",
+          "reference": "",
+          "narration": "Being 5% Cash Discount allowed on taxable value of sales invoice SKIL-023 dt. 09-09-2026 (Ref: XPL/2041/26-27) amounting to Rs. 1,62,196.34. (Full Rs. 1,70,306.00 received across Receipt #15, #21 & #31; credit carried forward.)"
         }
       ],
       "transactions": [
@@ -19883,6 +19893,314 @@
           "runningBalance": 0,
           "runningBalanceType": "Nil",
           "runningSigned": 0,
+          "counterLedgers": [
+            "Union Bank Current A/c"
+          ],
+          "narration": ""
+        },
+        {
+          "date": "2026-12-21",
+          "billingDate": "2026-12-21",
+          "formattedDate": "21-12-2026",
+          "formattedBillingDate": "21-12-2026",
+          "voucherType": "Credit Note",
+          "voucherNumber": "19",
+          "reference": "",
+          "cartons": null,
+          "pairs": null,
+          "taxableAmount": null,
+          "agingDaysFromBilling": null,
+          "debit": 0,
+          "credit": 8110,
+          "runningBalance": 8110,
+          "runningBalanceType": "Cr",
+          "runningSigned": -8110,
+          "counterLedgers": [
+            "Cash Discount Allowed"
+          ],
+          "narration": "Being 5% Cash Discount allowed on taxable value of sales invoice SKIL-023 dt. 09-09-2026 (Ref: XPL/2041/26-27) amounting to Rs. 1,62,196.34. (Full Rs. 1,70,306.00 received across Receipt #15, #21 & #31; credit carried forward.)"
+        }
+      ]
+    },
+    {
+      "partyName": "SHREE ADITYA FOOT FASHION",
+      "group": "Sundry Debtors",
+      "category": "debtor",
+      "city": "Vizianagaram",
+      "state": "Andhra Pradesh",
+      "address": "Floor No.: ASSEMENT NO 1093018678, Building No./Flat No.: 16-1-39, Road/Street: MG ROAD, Nearby Landmark: MC WARD NO 16, Locality/Sub Locality: KASAPA WEST WARD, City/Town/Village: Vizianagaram, District: Vizianagaram",
+      "gstin": "37CSMPS5108M1Z1",
+      "mobile": "08143183837",
+      "openingBalance": 0,
+      "totalDebit": 110672,
+      "totalCredit": 113834,
+      "closingBalance": 3162,
+      "balanceType": "Cr",
+      "netBalanceSigned": -3162,
+      "totalBilled": 110672,
+      "totalCartons": 14,
+      "totalPairs": 492,
+      "totalSettled": 113834,
+      "totalCdGiven": 0,
+      "totalCdPendingEstimate": 5270,
+      "oldestOpenBillingDate": null,
+      "oldestOpenAgingDays": 0,
+      "billCount": 1,
+      "activeBillCount": 1,
+      "openBillCount": 0,
+      "transactionCount": 3,
+      "bills": [
+        {
+          "voucherType": "Sales",
+          "voucherNumber": "SKIL-055",
+          "reference": "XPL/2367/26-27",
+          "tallyDate": "2026-10-10",
+          "billingDate": "2026-10-10",
+          "formattedTallyDate": "10-10-2026",
+          "formattedBillingDate": "10-10-2026",
+          "agingDaysFromBilling": 72,
+          "agingDaysFromTally": 72,
+          "dueDate30d": "2026-11-09",
+          "dueDate45d": "2026-11-24",
+          "formattedDueDate30d": "09-11-2026",
+          "daysOverdue30d": 42,
+          "daysOverdue45d": 27,
+          "agingBucket": "61-90",
+          "cartons": 14,
+          "pairs": 492,
+          "taxableAmount": 105402,
+          "gstAmount": 5270.1,
+          "roundOff": -0.1,
+          "grossAmount": 110672,
+          "cdStatus": "PENDING",
+          "cdAmount": 5270,
+          "cdCreditNoteNo": null,
+          "cdCreditNoteDate": null,
+          "netAfterCd": 105402,
+          "cnApplied": 0,
+          "cashApplied": 110672,
+          "cnRefs": [],
+          "paymentRefs": [
+            {
+              "no": "CN #18",
+              "date": "21-12-2026",
+              "amount": 3162,
+              "totalVoucherAmount": 3162
+            },
+            {
+              "no": "Rcpt #32",
+              "date": "21-12-2026",
+              "amount": 107510,
+              "totalVoucherAmount": 110672
+            }
+          ],
+          "settledAmount": 110672,
+          "unpaidAmount": 0,
+          "status": "PAID",
+          "narration": "",
+          "items": [
+            {
+              "stockItemName": "XP 70020 BROWN 05/09 MRP389/-",
+              "pairs": 30,
+              "boxes": 1,
+              "rate": 226,
+              "discount": 0,
+              "amount": 6780
+            },
+            {
+              "stockItemName": "XP C245 LAVENDER 05/09 MRP359/-",
+              "pairs": 36,
+              "boxes": 1,
+              "rate": 208,
+              "discount": 0,
+              "amount": 7488
+            },
+            {
+              "stockItemName": "XP C245 BEIGE 05/09 MRP359/-",
+              "pairs": 36,
+              "boxes": 1,
+              "rate": 208,
+              "discount": 0,
+              "amount": 7488
+            },
+            {
+              "stockItemName": "XP C112 WHITE 05/09 MRP299/-",
+              "pairs": 36,
+              "boxes": 1,
+              "rate": 173,
+              "discount": 0,
+              "amount": 6228
+            },
+            {
+              "stockItemName": "XP C112 BLACK 05/09 MRP299/-",
+              "pairs": 36,
+              "boxes": 1,
+              "rate": 173,
+              "discount": 0,
+              "amount": 6228
+            },
+            {
+              "stockItemName": "XP C241 PEACH 05/09 MRP359/-",
+              "pairs": 36,
+              "boxes": 1,
+              "rate": 208,
+              "discount": 0,
+              "amount": 7488
+            },
+            {
+              "stockItemName": "XP C243 CLOUD 05/09 MRP369/-",
+              "pairs": 36,
+              "boxes": 1,
+              "rate": 214,
+              "discount": 0,
+              "amount": 7704
+            },
+            {
+              "stockItemName": "XP D 32 BEIGE 05/08 MRP419/-",
+              "pairs": 30,
+              "boxes": 1,
+              "rate": 243,
+              "discount": 0,
+              "amount": 7290
+            },
+            {
+              "stockItemName": "XP 80015 BLACK 05/09 MRP349/-",
+              "pairs": 36,
+              "boxes": 1,
+              "rate": 202,
+              "discount": 0,
+              "amount": 7272
+            },
+            {
+              "stockItemName": "XP 3302 PEACH 06/09 MRP319/-",
+              "pairs": 36,
+              "boxes": 1,
+              "rate": 185,
+              "discount": 0,
+              "amount": 6660
+            },
+            {
+              "stockItemName": "XP 3301 BLACK 06/09 MRP339/-",
+              "pairs": 36,
+              "boxes": 1,
+              "rate": 197,
+              "discount": 0,
+              "amount": 7092
+            },
+            {
+              "stockItemName": "XP AIDA 0510 PISTA 05/09 MRP469/-",
+              "pairs": 36,
+              "boxes": 1,
+              "rate": 272,
+              "discount": 0,
+              "amount": 9792
+            },
+            {
+              "stockItemName": "XP AIDA 420 CREAM 05/09 MRP399/-",
+              "pairs": 36,
+              "boxes": 1,
+              "rate": 231,
+              "discount": 0,
+              "amount": 8316
+            },
+            {
+              "stockItemName": "XP AIDA 0514 GREEN 05/09 MRP459/-",
+              "pairs": 36,
+              "boxes": 1,
+              "rate": 266,
+              "discount": 0,
+              "amount": 9576
+            }
+          ]
+        }
+      ],
+      "settlements": [
+        {
+          "voucherType": "Credit Note",
+          "voucherNumber": "18",
+          "date": "2026-12-21",
+          "formattedDate": "21-12-2026",
+          "amount": 3162,
+          "mode": "5% CD",
+          "reference": "",
+          "narration": "Being 3% Cash Discount allowed on taxable value of sales invoice SKIL-055 dt. 10-10-2026 (Ref: XPL/2367/26-27) amounting to Rs. 1,05,402.00. (Full Rs. 1,10,672.00 received on 21-12-2026 vide Receipt #32; credit carried forward.)"
+        },
+        {
+          "voucherType": "Receipt",
+          "voucherNumber": "32",
+          "date": "2026-12-21",
+          "formattedDate": "21-12-2026",
+          "amount": 110672,
+          "mode": "Bank",
+          "reference": "",
+          "narration": ""
+        }
+      ],
+      "transactions": [
+        {
+          "date": "2026-10-10",
+          "billingDate": "2026-10-10",
+          "formattedDate": "10-10-2026",
+          "formattedBillingDate": "10-10-2026",
+          "voucherType": "Sales",
+          "voucherNumber": "SKIL-055",
+          "reference": "XPL/2367/26-27",
+          "cartons": 14,
+          "pairs": 492,
+          "taxableAmount": 105402,
+          "agingDaysFromBilling": 72,
+          "debit": 110672,
+          "credit": 0,
+          "runningBalance": 110672,
+          "runningBalanceType": "Dr",
+          "runningSigned": 110672,
+          "counterLedgers": [
+            "GST Sales",
+            "Output CGST",
+            "Output SGST",
+            "Round Off -(+/-)"
+          ],
+          "narration": ""
+        },
+        {
+          "date": "2026-12-21",
+          "billingDate": "2026-12-21",
+          "formattedDate": "21-12-2026",
+          "formattedBillingDate": "21-12-2026",
+          "voucherType": "Credit Note",
+          "voucherNumber": "18",
+          "reference": "",
+          "cartons": null,
+          "pairs": null,
+          "taxableAmount": null,
+          "agingDaysFromBilling": null,
+          "debit": 0,
+          "credit": 3162,
+          "runningBalance": 107510,
+          "runningBalanceType": "Dr",
+          "runningSigned": 107510,
+          "counterLedgers": [
+            "Cash Discount Allowed"
+          ],
+          "narration": "Being 3% Cash Discount allowed on taxable value of sales invoice SKIL-055 dt. 10-10-2026 (Ref: XPL/2367/26-27) amounting to Rs. 1,05,402.00. (Full Rs. 1,10,672.00 received on 21-12-2026 vide Receipt #32; credit carried forward.)"
+        },
+        {
+          "date": "2026-12-21",
+          "billingDate": "2026-12-21",
+          "formattedDate": "21-12-2026",
+          "formattedBillingDate": "21-12-2026",
+          "voucherType": "Receipt",
+          "voucherNumber": "32",
+          "reference": "",
+          "cartons": null,
+          "pairs": null,
+          "taxableAmount": null,
+          "agingDaysFromBilling": null,
+          "debit": 0,
+          "credit": 110672,
+          "runningBalance": 3162,
+          "runningBalanceType": "Cr",
+          "runningSigned": -3162,
           "counterLedgers": [
             "Union Bank Current A/c"
           ],
@@ -20630,254 +20948,6 @@
             "Union Bank Current A/c"
           ],
           "narration": "Being repayment/refund of ?50,000 against erroneous payment received."
-        }
-      ]
-    },
-    {
-      "partyName": "SHREE ADITYA FOOT FASHION",
-      "group": "Sundry Debtors",
-      "category": "debtor",
-      "city": "Vizianagaram",
-      "state": "Andhra Pradesh",
-      "address": "Floor No.: ASSEMENT NO 1093018678, Building No./Flat No.: 16-1-39, Road/Street: MG ROAD, Nearby Landmark: MC WARD NO 16, Locality/Sub Locality: KASAPA WEST WARD, City/Town/Village: Vizianagaram, District: Vizianagaram",
-      "gstin": "37CSMPS5108M1Z1",
-      "mobile": "08143183837",
-      "openingBalance": 0,
-      "totalDebit": 110672,
-      "totalCredit": 110672,
-      "closingBalance": 0,
-      "balanceType": "Nil",
-      "netBalanceSigned": 0,
-      "totalBilled": 110672,
-      "totalCartons": 14,
-      "totalPairs": 492,
-      "totalSettled": 110672,
-      "totalCdGiven": 0,
-      "totalCdPendingEstimate": 5270,
-      "oldestOpenBillingDate": null,
-      "oldestOpenAgingDays": 0,
-      "billCount": 1,
-      "activeBillCount": 1,
-      "openBillCount": 0,
-      "transactionCount": 2,
-      "bills": [
-        {
-          "voucherType": "Sales",
-          "voucherNumber": "SKIL-055",
-          "reference": "XPL/2367/26-27",
-          "tallyDate": "2026-10-10",
-          "billingDate": "2026-10-10",
-          "formattedTallyDate": "10-10-2026",
-          "formattedBillingDate": "10-10-2026",
-          "agingDaysFromBilling": 72,
-          "agingDaysFromTally": 72,
-          "dueDate30d": "2026-11-09",
-          "dueDate45d": "2026-11-24",
-          "formattedDueDate30d": "09-11-2026",
-          "daysOverdue30d": 42,
-          "daysOverdue45d": 27,
-          "agingBucket": "61-90",
-          "cartons": 14,
-          "pairs": 492,
-          "taxableAmount": 105402,
-          "gstAmount": 5270.1,
-          "roundOff": -0.1,
-          "grossAmount": 110672,
-          "cdStatus": "PENDING",
-          "cdAmount": 5270,
-          "cdCreditNoteNo": null,
-          "cdCreditNoteDate": null,
-          "netAfterCd": 105402,
-          "cnApplied": 0,
-          "cashApplied": 110672,
-          "cnRefs": [],
-          "paymentRefs": [
-            {
-              "no": "Rcpt #32",
-              "date": "21-12-2026",
-              "amount": 110672,
-              "totalVoucherAmount": 110672
-            }
-          ],
-          "settledAmount": 110672,
-          "unpaidAmount": 0,
-          "status": "PAID",
-          "narration": "",
-          "items": [
-            {
-              "stockItemName": "XP 70020 BROWN 05/09 MRP389/-",
-              "pairs": 30,
-              "boxes": 1,
-              "rate": 226,
-              "discount": 0,
-              "amount": 6780
-            },
-            {
-              "stockItemName": "XP C245 LAVENDER 05/09 MRP359/-",
-              "pairs": 36,
-              "boxes": 1,
-              "rate": 208,
-              "discount": 0,
-              "amount": 7488
-            },
-            {
-              "stockItemName": "XP C245 BEIGE 05/09 MRP359/-",
-              "pairs": 36,
-              "boxes": 1,
-              "rate": 208,
-              "discount": 0,
-              "amount": 7488
-            },
-            {
-              "stockItemName": "XP C112 WHITE 05/09 MRP299/-",
-              "pairs": 36,
-              "boxes": 1,
-              "rate": 173,
-              "discount": 0,
-              "amount": 6228
-            },
-            {
-              "stockItemName": "XP C112 BLACK 05/09 MRP299/-",
-              "pairs": 36,
-              "boxes": 1,
-              "rate": 173,
-              "discount": 0,
-              "amount": 6228
-            },
-            {
-              "stockItemName": "XP C241 PEACH 05/09 MRP359/-",
-              "pairs": 36,
-              "boxes": 1,
-              "rate": 208,
-              "discount": 0,
-              "amount": 7488
-            },
-            {
-              "stockItemName": "XP C243 CLOUD 05/09 MRP369/-",
-              "pairs": 36,
-              "boxes": 1,
-              "rate": 214,
-              "discount": 0,
-              "amount": 7704
-            },
-            {
-              "stockItemName": "XP D 32 BEIGE 05/08 MRP419/-",
-              "pairs": 30,
-              "boxes": 1,
-              "rate": 243,
-              "discount": 0,
-              "amount": 7290
-            },
-            {
-              "stockItemName": "XP 80015 BLACK 05/09 MRP349/-",
-              "pairs": 36,
-              "boxes": 1,
-              "rate": 202,
-              "discount": 0,
-              "amount": 7272
-            },
-            {
-              "stockItemName": "XP 3302 PEACH 06/09 MRP319/-",
-              "pairs": 36,
-              "boxes": 1,
-              "rate": 185,
-              "discount": 0,
-              "amount": 6660
-            },
-            {
-              "stockItemName": "XP 3301 BLACK 06/09 MRP339/-",
-              "pairs": 36,
-              "boxes": 1,
-              "rate": 197,
-              "discount": 0,
-              "amount": 7092
-            },
-            {
-              "stockItemName": "XP AIDA 0510 PISTA 05/09 MRP469/-",
-              "pairs": 36,
-              "boxes": 1,
-              "rate": 272,
-              "discount": 0,
-              "amount": 9792
-            },
-            {
-              "stockItemName": "XP AIDA 420 CREAM 05/09 MRP399/-",
-              "pairs": 36,
-              "boxes": 1,
-              "rate": 231,
-              "discount": 0,
-              "amount": 8316
-            },
-            {
-              "stockItemName": "XP AIDA 0514 GREEN 05/09 MRP459/-",
-              "pairs": 36,
-              "boxes": 1,
-              "rate": 266,
-              "discount": 0,
-              "amount": 9576
-            }
-          ]
-        }
-      ],
-      "settlements": [
-        {
-          "voucherType": "Receipt",
-          "voucherNumber": "32",
-          "date": "2026-12-21",
-          "formattedDate": "21-12-2026",
-          "amount": 110672,
-          "mode": "Bank",
-          "reference": "",
-          "narration": ""
-        }
-      ],
-      "transactions": [
-        {
-          "date": "2026-10-10",
-          "billingDate": "2026-10-10",
-          "formattedDate": "10-10-2026",
-          "formattedBillingDate": "10-10-2026",
-          "voucherType": "Sales",
-          "voucherNumber": "SKIL-055",
-          "reference": "XPL/2367/26-27",
-          "cartons": 14,
-          "pairs": 492,
-          "taxableAmount": 105402,
-          "agingDaysFromBilling": 72,
-          "debit": 110672,
-          "credit": 0,
-          "runningBalance": 110672,
-          "runningBalanceType": "Dr",
-          "runningSigned": 110672,
-          "counterLedgers": [
-            "GST Sales",
-            "Output CGST",
-            "Output SGST",
-            "Round Off -(+/-)"
-          ],
-          "narration": ""
-        },
-        {
-          "date": "2026-12-21",
-          "billingDate": "2026-12-21",
-          "formattedDate": "21-12-2026",
-          "formattedBillingDate": "21-12-2026",
-          "voucherType": "Receipt",
-          "voucherNumber": "32",
-          "reference": "",
-          "cartons": null,
-          "pairs": null,
-          "taxableAmount": null,
-          "agingDaysFromBilling": null,
-          "debit": 0,
-          "credit": 110672,
-          "runningBalance": 0,
-          "runningBalanceType": "Nil",
-          "runningSigned": 0,
-          "counterLedgers": [
-            "Union Bank Current A/c"
-          ],
-          "narration": ""
         }
       ]
     },
@@ -58896,11 +58966,11 @@
       "gstin": "",
       "mobile": "",
       "openingBalance": 0,
-      "totalDebit": 198589.06,
+      "totalDebit": 209861.06,
       "totalCredit": 0,
-      "closingBalance": 198589.06,
+      "closingBalance": 209861.06,
       "balanceType": "Dr",
-      "netBalanceSigned": 198589.06,
+      "netBalanceSigned": 209861.06,
       "totalBilled": 0,
       "totalCartons": 0,
       "totalPairs": 0,
@@ -58912,7 +58982,7 @@
       "billCount": 0,
       "activeBillCount": 0,
       "openBillCount": 0,
-      "transactionCount": 16,
+      "transactionCount": 18,
       "bills": [],
       "settlements": [],
       "transactions": [
@@ -59272,6 +59342,50 @@
             "SRI SHARVANI TRADERS"
           ],
           "narration": "Being 5% Cash Discount allowed on taxable value of sales invoices (SKIL-040, SKIL-042, SKIL-043, SKIL-047, SKIL-072, SKIL-078, SKIL-083, SKIL-084, SKIL-128) dt. 28-09-2026 to 15-12-2026 amounting to Rs. 7,67,654.01."
+        },
+        {
+          "date": "2026-12-21",
+          "billingDate": "2026-12-21",
+          "formattedDate": "21-12-2026",
+          "formattedBillingDate": "21-12-2026",
+          "voucherType": "Credit Note",
+          "voucherNumber": "18",
+          "reference": "",
+          "cartons": null,
+          "pairs": null,
+          "taxableAmount": null,
+          "agingDaysFromBilling": null,
+          "debit": 3162,
+          "credit": 0,
+          "runningBalance": 201751.06,
+          "runningBalanceType": "Dr",
+          "runningSigned": 201751.06,
+          "counterLedgers": [
+            "SHREE ADITYA FOOT FASHION"
+          ],
+          "narration": "Being 3% Cash Discount allowed on taxable value of sales invoice SKIL-055 dt. 10-10-2026 (Ref: XPL/2367/26-27) amounting to Rs. 1,05,402.00. (Full Rs. 1,10,672.00 received on 21-12-2026 vide Receipt #32; credit carried forward.)"
+        },
+        {
+          "date": "2026-12-21",
+          "billingDate": "2026-12-21",
+          "formattedDate": "21-12-2026",
+          "formattedBillingDate": "21-12-2026",
+          "voucherType": "Credit Note",
+          "voucherNumber": "19",
+          "reference": "",
+          "cartons": null,
+          "pairs": null,
+          "taxableAmount": null,
+          "agingDaysFromBilling": null,
+          "debit": 8110,
+          "credit": 0,
+          "runningBalance": 209861.06,
+          "runningBalanceType": "Dr",
+          "runningSigned": 209861.06,
+          "counterLedgers": [
+            "M/S SUSHILA BOOT HOUSE"
+          ],
+          "narration": "Being 5% Cash Discount allowed on taxable value of sales invoice SKIL-023 dt. 09-09-2026 (Ref: XPL/2041/26-27) amounting to Rs. 1,62,196.34. (Full Rs. 1,70,306.00 received across Receipt #15, #21 & #31; credit carried forward.)"
         }
       ]
     },

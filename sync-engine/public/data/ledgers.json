@@ -307,7 +307,7 @@
     "name": "Cash Discount Allowed",
     "parent": "Indirect Expenses",
     "openingBalance": 0,
-    "closingBalance": -198589.06,
+    "closingBalance": -209861.06,
     "gstin": "",
     "state": "Not Applicable",
     "email": "",
@@ -334,7 +334,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "-198589.06",
+        "#text": "-209861.06",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2034,7 +2034,7 @@
     "name": "M/S SUSHILA BOOT HOUSE",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": 0,
+    "closingBalance": 8110,
     "gstin": "21AZKPP2729C1ZN",
     "state": "Odisha",
     "email": "",
@@ -2065,7 +2065,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "0.00",
+        "#text": "8110.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -2598,7 +2598,7 @@
     "name": "Profit & Loss A/c",
     "parent": "Primary",
     "openingBalance": 0,
-    "closingBalance": 238916.6,
+    "closingBalance": 227644.6,
     "gstin": "",
     "state": "",
     "email": "",
@@ -2621,7 +2621,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "238916.60",
+        "#text": "227644.60",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {
@@ -3009,7 +3009,7 @@
     "name": "SHREE ADITYA FOOT FASHION",
     "parent": "Sundry Debtors",
     "openingBalance": 0,
-    "closingBalance": 0,
+    "closingBalance": 3162,
     "gstin": "37CSMPS5108M1Z1",
     "state": "Andhra Pradesh",
     "email": "",
@@ -3040,7 +3040,7 @@
         "@_TYPE": "Number"
       },
       "CLOSINGBALANCE": {
-        "#text": "0.00",
+        "#text": "3162.00",
         "@_TYPE": "Amount"
       },
       "OPENINGBALANCE": {

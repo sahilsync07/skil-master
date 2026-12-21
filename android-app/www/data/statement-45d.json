@@ -7,7 +7,7 @@
     "periodEndIso": "2026-12-21",
     "periodLabel": "06/11/2026 to 21/12/2026",
     "durationDays": 45,
-    "generatedAt": "2026-12-21T12:37:49.054Z",
+    "generatedAt": "2026-12-21T12:56:28.801Z",
     "rows": [
       {
         "partyName": "M/S.SHREE FOOTWEAR",
@@ -1189,47 +1189,6 @@
         "closingBalance": 0
       },
       {
-        "partyName": "M/S SUSHILA BOOT HOUSE",
-        "city": "Brajrajnagar",
-        "state": "Odisha",
-        "gstin": "21AZKPP2729C1ZN",
-        "mobile": "",
-        "openingBalance": 70306,
-        "openingBills": [
-          {
-            "date": "2026-09-09",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-023",
-            "originalAmount": 170306,
-            "remainingAmount": 70306,
-            "cartons": 20
-          }
-        ],
-        "openingBillsSum": 70306,
-        "bills45d": [],
-        "billsTotal45d": 0,
-        "payments45d": [
-          {
-            "date": "2026-11-17",
-            "voucherType": "Receipt",
-            "voucherNumber": "21",
-            "amount": 50000,
-            "modeHint": "Bank",
-            "narration": ""
-          },
-          {
-            "date": "2026-12-18",
-            "voucherType": "Receipt",
-            "voucherNumber": "31",
-            "amount": 20306,
-            "modeHint": "Bank",
-            "narration": ""
-          }
-        ],
-        "paymentsTotal45d": 70306,
-        "closingBalance": 0
-      },
-      {
         "partyName": "SALIM KHAN KGN, RAJAM",
         "city": "Rajam",
         "state": "Andhra Pradesh",
@@ -1272,10 +1231,67 @@
             "amount": 110672,
             "modeHint": "Bank",
             "narration": ""
+          },
+          {
+            "date": "2026-12-21",
+            "voucherType": "Credit Note",
+            "voucherNumber": "18",
+            "amount": 3162,
+            "modeHint": "5% CD",
+            "narration": "Being 3% Cash Discount allowed on taxable value of sales invoice SKIL-055 dt. 10-10-2026 (Ref: XPL/2367/26-27) amounting to Rs. 1,05,402.00. (Full Rs. 1,10,672.00 received on 21-12-2026 vide Receipt #32; credit carried forward.)"
           }
         ],
-        "paymentsTotal45d": 110672,
-        "closingBalance": 0
+        "paymentsTotal45d": 113834,
+        "closingBalance": -3162
+      },
+      {
+        "partyName": "M/S SUSHILA BOOT HOUSE",
+        "city": "Brajrajnagar",
+        "state": "Odisha",
+        "gstin": "21AZKPP2729C1ZN",
+        "mobile": "",
+        "openingBalance": 70306,
+        "openingBills": [
+          {
+            "date": "2026-09-09",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-023",
+            "originalAmount": 170306,
+            "remainingAmount": 70306,
+            "cartons": 20
+          }
+        ],
+        "openingBillsSum": 70306,
+        "bills45d": [],
+        "billsTotal45d": 0,
+        "payments45d": [
+          {
+            "date": "2026-11-17",
+            "voucherType": "Receipt",
+            "voucherNumber": "21",
+            "amount": 50000,
+            "modeHint": "Bank",
+            "narration": ""
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Receipt",
+            "voucherNumber": "31",
+            "amount": 20306,
+            "modeHint": "Bank",
+            "narration": ""
+          },
+          {
+            "date": "2026-12-21",
+            "voucherType": "Credit Note",
+            "voucherNumber": "19",
+            "amount": 8110,
+            "modeHint": "5% CD",
+            "narration": "Being 5% Cash Discount allowed on taxable value of sales invoice SKIL-023 dt. 09-09-2026 (Ref: XPL/2041/26-27) amounting to Rs. 1,62,196.34. (Full Rs. 1,70,306.00 received across Receipt #15, #21 & #31; credit carried forward.)"
+          }
+        ],
+        "paymentsTotal45d": 78416,
+        "closingBalance": -8110
       },
       {
         "partyName": "M/s Sri Brundabana Enterprises, Rayagada",
@@ -1368,7 +1384,7 @@
     "periodEndIso": "2026-12-21",
     "periodLabel": "06/11/2026 to 21/12/2026",
     "durationDays": 45,
-    "generatedAt": "2026-12-21T12:37:49.055Z",
+    "generatedAt": "2026-12-21T12:56:28.801Z",
     "rows": [
       {
         "partyName": "Ajanta Shoes India Pvt. Ltd.",
