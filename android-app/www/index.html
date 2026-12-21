@@ -11,7 +11,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <link rel="stylesheet" href="style.css?v=5.0.0">
+  <link rel="stylesheet" href="style.css?v=5.1.0">
   <meta name="theme-color" content="#0F172A">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -100,7 +100,7 @@
   <div class="picker-backdrop" id="ledgerPickerBackdrop" style="display: none;"></div>
 
   <div class="app-shell">
-    <!-- DESKTOP LEFT SIDEBAR (Obsidian Theme — Exactly 3 Tabs) -->
+    <!-- DESKTOP LEFT SIDEBAR (Obsidian Theme — Exactly 4 Tabs) -->
     <aside class="app-sidebar" id="appSidebar">
       <div class="sidebar-top">
         <div class="sidebar-brand-centered">
@@ -117,9 +117,13 @@
             <i data-lucide="users"></i>
             <span>Customers</span>
           </button>
+          <button type="button" class="nav-link" data-tab="compliances">
+            <i data-lucide="shield-check"></i>
+            <span>Compliances</span>
+          </button>
           <button type="button" class="nav-link" data-tab="almanac">
             <i data-lucide="landmark"></i>
-            <span>Compliances &amp; Almanac</span>
+            <span>Almanac</span>
           </button>
         </nav>
       </div>
@@ -610,10 +614,17 @@
       </section>
 
       <!-- ============================================== -->
-      <!-- TAB 3: COMPLIANCES & ALMANAC                   -->
+      <!-- TAB 3: COMPLIANCES                             -->
+      <!-- ============================================== -->
+      <section class="view-panel" id="view-compliances">
+        <div id="compliancesContent" class="subtab-panel"></div>
+      </section>
+
+      <!-- ============================================== -->
+      <!-- TAB 4: ALMANAC                                 -->
       <!-- ============================================== -->
       <section class="view-panel" id="view-almanac">
-        <div class="subtab-strip" role="tablist" aria-label="Compliances and Almanac Sections">
+        <div class="subtab-strip" role="tablist" aria-label="Almanac Sections">
           <button type="button" class="subtab-btn active" data-alm-sub="directory" onclick="setAlmanacSubTab('directory')">
             <i data-lucide="contact"></i><span>Parties &amp; Suppliers</span>
           </button>
@@ -629,9 +640,6 @@
           <button type="button" class="subtab-btn" data-alm-sub="agreements" onclick="setAlmanacSubTab('agreements')">
             <i data-lucide="handshake"></i><span>Agreements</span>
           </button>
-          <button type="button" class="subtab-btn" data-alm-sub="compliances" onclick="setAlmanacSubTab('compliances')">
-            <i data-lucide="shield-check"></i><span>Compliances</span>
-          </button>
         </div>
 
         <div id="almanacContent" class="subtab-panel"></div>
@@ -639,7 +647,7 @@
     </main>
   </div>
 
-  <!-- MOBILE BOTTOM NAVIGATION DOCK (Exactly 3 Core Tabs) -->
+  <!-- MOBILE BOTTOM NAVIGATION DOCK (Exactly 4 Core Tabs) -->
   <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Mobile Navigation">
     <button type="button" class="mobile-nav-btn" data-tab="suppliers">
       <i data-lucide="package-check"></i>
@@ -648,6 +656,10 @@
     <button type="button" class="mobile-nav-btn active" data-tab="customers">
       <i data-lucide="users"></i>
       <span>Customers</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-tab="compliances">
+      <i data-lucide="shield-check"></i>
+      <span>Compliances</span>
     </button>
     <button type="button" class="mobile-nav-btn" data-tab="almanac">
       <i data-lucide="landmark"></i>
@@ -901,6 +913,6 @@
   <div id="printStatementContainer" class="print-statement-area"></div>
 
   <script src="assets/html2pdf.bundle.min.js"></script>
-  <script src="app.js?v=5.0.0"></script>
+  <script src="app.js?v=5.1.0"></script>
 </body>
 </html>

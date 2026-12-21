@@ -1,6 +1,6 @@
 /**
- * SKIL Master v5.0 — Clean, Fast, Mobile-First Business App
- * 3 Core Tabs: Suppliers, Customers, Compliances & Almanac
+ * SKIL Master v5.1 — Clean, Fast, Mobile-First Business App
+ * 4 Core Tabs: Suppliers, Customers, Compliances, Almanac
  */
 
 const SUPABASE_URL = 'https://psykhsowmqtdffqcsbxf.supabase.co';
@@ -18,7 +18,7 @@ function isCapacitorNative() {
 }
 
 const state = {
-  activeTab: 'customers',     // 'suppliers' | 'customers' | 'almanac'
+  activeTab: 'customers',     // 'suppliers' | 'customers' | 'compliances' | 'almanac'
   dataSource: 'local',
   status: null,
   aging: null,
@@ -30,7 +30,7 @@ const state = {
   // Tab sub-navigation
   supplierSubTab: 'bills',    // 'bills' | 'sheet45' | 'ledger'
   customerSubTab: 'days',     // 'days' | 'category' | 'sheet45' | 'ledger'
-  almanacSubTab: 'directory', // 'directory' | 'journal' | 'credit-notes' | 'debit-notes' | 'agreements' | 'compliances'
+  almanacSubTab: 'directory', // 'directory' | 'journal' | 'credit-notes' | 'debit-notes' | 'agreements'
 
   // Aging — Days state (Customers = Debtors)
   daysGroup: 'debtor',
@@ -305,7 +305,8 @@ function setupNavigation() {
   const titleMap = {
     'suppliers': 'Suppliers',
     'customers': 'Customers',
-    'almanac': 'Compliances & Almanac'
+    'compliances': 'Compliances',
+    'almanac': 'Almanac'
   };
 
   const sidebarBtns = document.querySelectorAll('.sidebar-nav .nav-link');
@@ -389,6 +390,10 @@ window.setCustomerSubTab = function(sub) {
 };
 
 window.setAlmanacSubTab = function(sub) {
+  if (sub === 'compliances') {
+    window.navigateToTab('compliances');
+    return;
+  }
   state.almanacSubTab = sub || 'directory';
   document.querySelectorAll('[data-alm-sub]').forEach(b => b.classList.toggle('active', b.getAttribute('data-alm-sub') === state.almanacSubTab));
   renderAlmanacView();
@@ -679,6 +684,7 @@ function updateTopSyncPill() {
 function renderCurrentView() {
   if (state.activeTab === 'suppliers') window.setSupplierSubTab(state.supplierSubTab);
   else if (state.activeTab === 'customers') window.setCustomerSubTab(state.customerSubTab);
+  else if (state.activeTab === 'compliances') renderCompliancesView();
   else if (state.activeTab === 'almanac') window.setAlmanacSubTab(state.almanacSubTab);
   else window.setCustomerSubTab('days');
 }
@@ -3403,7 +3409,7 @@ async function render45DaySheet(group, containerId) {
 }
 
 // ==========================================================================
-// V5.0: COMPLIANCES & ALMANAC HUB (6 FOCUSED SECTIONS)
+// V5.1: ALMANAC HUB (5 FOCUSED SECTIONS) + DEDICATED COMPLIANCES TAB
 // ==========================================================================
 function reconstructAllVouchers() {
   const parties = state.ledgerData?.parties || [];
@@ -3454,6 +3460,9 @@ async function renderAlmanacView() {
   await ensureLedgerDataLoaded();
   const root = document.getElementById('almanacContent');
   if (!root) return;
+  if (!['directory', 'journal', 'credit-notes', 'debit-notes', 'agreements'].includes(state.almanacSubTab)) {
+    state.almanacSubTab = 'directory';
+  }
   document.querySelectorAll('[data-alm-sub]').forEach(b => b.classList.toggle('active', b.getAttribute('data-alm-sub') === state.almanacSubTab));
 
   if (state.almanacSubTab === 'directory') renderAlmanacDirectory(root);
@@ -3461,7 +3470,6 @@ async function renderAlmanacView() {
   else if (state.almanacSubTab === 'credit-notes') renderAlmanacCreditNotes(root);
   else if (state.almanacSubTab === 'debit-notes') renderAlmanacDebitNotes(root);
   else if (state.almanacSubTab === 'agreements') renderAlmanacAgreements(root);
-  else if (state.almanacSubTab === 'compliances') renderAlmanacCompliances(root);
   if (window.lucide) lucide.createIcons();
 }
 
@@ -4008,8 +4016,16 @@ function renderAlmanacAgreements(root) {
   `;
 }
 
-// 6. COMPLIANCES & FIRM STATUTORY VIEW
-function renderAlmanacCompliances(root) {
+// DEDICATED TAB 3: COMPLIANCES & FIRM STATUTORY VIEW
+async function renderCompliancesView() {
+  await ensureLedgerDataLoaded();
+  const root = document.getElementById('compliancesContent');
+  if (!root) return;
+  renderCompliancesContent(root);
+  if (window.lucide) lucide.createIcons();
+}
+
+function renderCompliancesContent(root) {
   const byName = (re) => (state.ledgers || []).find(l => re.test(l.name || '')) || { closingBalance: 0 };
   const inCgst = Math.abs(byName(/^Input CGST$/i).closingBalance || 0);
   const inSgst = Math.abs(byName(/^Input SGST$/i).closingBalance || 0);

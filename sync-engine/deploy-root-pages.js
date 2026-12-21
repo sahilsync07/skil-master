@@ -13,8 +13,6 @@ const files = [
   'app.js',
   'style.css',
   'manifest.json',
-  'tracking-ui.js',
-  'weekly_receivables_summary.html',
   'privacy-policy.html',
   'privacy.html'
 ];

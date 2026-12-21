@@ -859,7 +859,7 @@ button, input, select, textarea { font-family: inherit; }
 
   .mobile-bottom-nav {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     position: fixed;
     bottom: calc(10px + env(safe-area-inset-bottom));
     left: 10px;
@@ -869,7 +869,7 @@ button, input, select, textarea { font-family: inherit; }
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: var(--radius-full);
     z-index: 80;
-    padding: 5px 8px;
+    padding: 5px 6px;
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.42);
   }
 
@@ -883,7 +883,8 @@ button, input, select, textarea { font-family: inherit; }
   .mobile-nav-btn {
     background: transparent; border: none; color: #94A3B8;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    gap: 3px; font-size: 10.5px; font-weight: 700; cursor: pointer; border-radius: var(--radius-full);
+    gap: 3px; font-size: 10px; font-weight: 700; cursor: pointer; border-radius: var(--radius-full);
+    padding: 0 2px; white-space: nowrap; min-width: 0;
   }
   .mobile-nav-btn svg { width: 18px; height: 18px; }
   .mobile-nav-btn.active { color: #FFFFFF; background: rgba(255, 255, 255, 0.08); }
@@ -922,6 +923,8 @@ button, input, select, textarea { font-family: inherit; }
 
 /* Ultra-Small Phones (<= 400px) — KEEP Sync Date 100% Visible */
 @media (max-width: 400px) {
+  .mobile-bottom-nav { padding: 5px 4px; }
+  .mobile-nav-btn { font-size: 9.5px; gap: 2px; letter-spacing: -0.01em; }
   .top-bar { flex-wrap: wrap; row-gap: 6px; padding-bottom: 4px; }
   .top-bar-brand { flex: 1 1 auto; }
   .top-bar-actions { width: 100%; justify-content: space-between; }
@@ -941,7 +944,7 @@ button, input, select, textarea { font-family: inherit; }
 }
 
 /* ==========================================================================
-   V5.0 SUB-TABS, 45-DAY SHEET & COMPLIANCES / ALMANAC HUB
+   V5.1 SUB-TABS, 45-DAY SHEET, COMPLIANCES & ALMANAC HUB
    ========================================================================== */
 .subtab-strip {
   display: flex;
