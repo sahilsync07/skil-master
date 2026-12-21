@@ -3890,6 +3890,7 @@ function renderAlmanacAgreements(root) {
       taxable,
       gross,
       dns,
+      mrpTot,
       exGstOffMrp: mrpTot > 0 ? (1 - itemTax / mrpTot) * 100 : null,
       landedOffMrp: mrpTot > 0 ? (1 - (itemTax * 1.05) / mrpTot) * 100 : null
     };
@@ -3899,6 +3900,18 @@ function renderAlmanacAgreements(root) {
   const xp = statsFor('xpania');
   const cu = statsFor('cubix');
   const ajAnnualPct = Math.min(100, (aj.taxable / 12000000) * 100);
+
+  // Xpania terms: MRP - 42% - 10% + 5% GST (compounded = 52.20% basic / 54.81% landed)
+  const xpNetBasic = xp.mrpTot * 0.58 * 0.90;
+  const xpPendingBasic = Math.max(0, xp.taxable - xpNetBasic - xp.dns / 1.05);
+  const xpTod30Pct = Math.min(100, (xp.taxable / 3000000) * 100);
+  const xpTod60Pct = Math.min(100, (xp.taxable / 6000000) * 100);
+  const xpTod1CrPct = Math.min(100, (xp.taxable / 10000000) * 100);
+
+  // Cubix terms: 42% + 7% on MRP + 5% GST (compounded = 53.94% basic / 56.637% landed)
+  const cuNetBasic = cu.mrpTot * 0.58 * 0.93;
+  const cuMinTargetPct = Math.min(100, (cu.taxable / 5000000) * 100);
+  const cuDiffBasic = cu.taxable - cuNetBasic;
 
   root.innerHTML = `
     <article class="agree-card">
@@ -3966,17 +3979,43 @@ function renderAlmanacAgreements(root) {
               <p>Kozhikode, Kerala &bull; GSTIN: 32AAAFX4582E1ZB</p>
             </div>
           </div>
-          <span class="badge-pill badge-neutral">Invoice-Derived</span>
+          <span class="badge-pill badge-emerald">Terms Noted</span>
         </div>
         <div class="agree-body">
-          <div class="agree-kv-list">
-            <div class="agree-kv"><span>Total Purchases</span><strong>${formatINR(xp.gross)} (${xp.bills} bills)</strong></div>
-            <div class="agree-kv"><span>Basic / Taxable Est.</span><strong>${formatINR(xp.taxable)}</strong></div>
-            <div class="agree-kv"><span>Observed Margin (ex-GST)</span><strong>${xp.exGstOffMrp !== null ? xp.exGstOffMrp.toFixed(2) + '% off MRP' : '—'}</strong></div>
-            <div class="agree-kv"><span>Observed Landed (5% GST)</span><strong>${xp.landedOffMrp !== null ? xp.landedOffMrp.toFixed(2) + '% off MRP' : '—'}</strong></div>
-            <div class="agree-kv"><span>Debit Notes / Rebates</span><strong>${formatINR(xp.dns)}</strong></div>
+          <div class="agreement-matrix">
+            <div class="rebate-box"><strong class="text-emerald">42%+10%</strong><span>Base Terms</span></div>
+            <div class="rebate-box"><strong class="text-sky">45.19%</strong><span>Incl. 5% GST</span></div>
+            <div class="rebate-box"><strong>47.80%</strong><span>Ex-GST Off MRP</span></div>
+            <div class="rebate-box"><strong class="text-amber">1/2/3%</strong><span>TOD Slabs</span></div>
           </div>
-          <div class="agreement-note">No signed PDF agreement uploaded for Xpania yet. Rates above are calculated live from billed purchase invoices.</div>
+
+          <div class="agree-kv-list">
+            <div class="agree-kv"><span>Total Purchases (Billed)</span><strong>${formatINR(xp.gross)} (${xp.bills} bills &bull; Basic ${formatINR(xp.taxable)})</strong></div>
+            <div class="agree-kv"><span>Observed Billed Avg</span><strong>${xp.exGstOffMrp !== null ? xp.exGstOffMrp.toFixed(2) + '%' : '—'} ex-GST &bull; ${xp.landedOffMrp !== null ? xp.landedOffMrp.toFixed(2) + '%' : '—'} incl.</strong></div>
+            <div class="agree-kv"><span>Net Cost (42%+10% Comp.)</span><strong>${formatINR(xpNetBasic)} basic (${formatINR(xpNetBasic * 1.05)} incl. GST)</strong></div>
+            <div class="agree-kv"><span>Est. Pending Backend Claim</span><strong class="text-amber">${formatINR(xpPendingBasic)} basic (${formatINR(xpPendingBasic * 1.05)} incl.)</strong></div>
+            <div class="agree-kv"><span>With TOD (incl. 5% GST off MRP)</span><strong>30L: 45.74% &bull; 60L: 46.29% &bull; 1Cr: 46.83%</strong></div>
+            <div class="agree-kv"><span>Debit Notes / Rebates Booked</span><strong>${formatINR(xp.dns)}</strong></div>
+            <div class="agree-kv"><span>Portfolio Profit (excl. TOD)</span><strong class="text-emerald">~9.75% margin (7.84% if all take 5% CD)</strong></div>
+          </div>
+
+          <div style="background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:7px;">
+            <div style="display:flex;justify-content:space-between;font-size:11.5px;gap:6px;flex-wrap:wrap;">
+              <strong>TOD Progress (Billed Taxable: ${formatINR(xp.taxable)})</strong>
+              <span style="color:#64748B;">Net Basic: ${formatINR(xpNetBasic)}</span>
+            </div>
+            <div style="font-size:11px;display:flex;justify-content:space-between;"><span>₹30L Slab (1% TOD)</span><strong>${xpTod30Pct.toFixed(1)}%</strong></div>
+            <div class="progress-track"><div class="progress-fill progress-fill-lime" style="width:${xpTod30Pct.toFixed(1)}%;"></div></div>
+            <div style="font-size:11px;display:flex;justify-content:space-between;"><span>₹60L Slab (2% TOD)</span><strong>${xpTod60Pct.toFixed(1)}%</strong></div>
+            <div class="progress-track"><div class="progress-fill" style="width:${xpTod60Pct.toFixed(1)}%;"></div></div>
+            <div style="font-size:11px;display:flex;justify-content:space-between;"><span>₹1Cr Slab (3% TOD)</span><strong>${xpTod1CrPct.toFixed(1)}%</strong></div>
+            <div class="progress-track"><div class="progress-fill" style="width:${xpTod1CrPct.toFixed(1)}%;"></div></div>
+          </div>
+
+          <div class="agreement-note">
+            <strong>Confirmed structure (no signed PDF yet):</strong> MRP &minus; 42% &minus; 10% + 5% GST (₹52.20 basic / ₹54.81 landed per ₹100 MRP). TOD: ₹30L = 1%, ₹60L = 2%, ₹1Cr = 3%.<br>
+            <strong>Action items:</strong> Confirm Odisha + AP coverage, whether TOD is retrospective vs incremental and on billed vs net basic, target period, and CN schedule for the pending ~₹1.35L basic differential before releasing full payable balance.
+          </div>
         </div>
       </article>
 
@@ -3986,20 +4025,47 @@ function renderAlmanacAgreements(root) {
             <div class="logo-pill-white"><img src="assets/cubix-logo.png" alt="Cubix"></div>
             <div>
               <h3>Cubix Footcare</h3>
-              <p>Kozhikode, Kerala &bull; GSTIN: 32AANFC7817J1Z8</p>
+              <p>Odisha (10 Districts) &bull; w.e.f. 10-10-2026 &bull; Min. ₹50L</p>
             </div>
           </div>
-          <span class="badge-pill badge-neutral">Invoice-Derived</span>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            <span class="badge-pill badge-amber">Draft Letter</span>
+            <button type="button" class="btn-lime-xs" onclick="openPdfDocument('documents/cubix/Cubix_Agreement_Odisha_2026.pdf')"><i data-lucide="eye"></i><span>View</span></button>
+            <a href="documents/cubix/Cubix_Agreement_Odisha_2026.pdf" download class="btn-outline-xs" style="background:rgba(255,255,255,0.1);color:#FFFFFF;border-color:rgba(255,255,255,0.2);text-decoration:none;"><i data-lucide="download"></i><span>PDF</span></a>
+          </div>
         </div>
         <div class="agree-body">
-          <div class="agree-kv-list">
-            <div class="agree-kv"><span>Total Purchases</span><strong>${formatINR(cu.gross)} (${cu.bills} bills)</strong></div>
-            <div class="agree-kv"><span>Basic / Taxable Est.</span><strong>${formatINR(cu.taxable)}</strong></div>
-            <div class="agree-kv"><span>Observed Margin (ex-GST)</span><strong>${cu.exGstOffMrp !== null ? cu.exGstOffMrp.toFixed(2) + '% off MRP' : '—'}</strong></div>
-            <div class="agree-kv"><span>Observed Landed (5% GST)</span><strong>${cu.landedOffMrp !== null ? cu.landedOffMrp.toFixed(2) + '% off MRP' : '—'}</strong></div>
-            <div class="agree-kv"><span>Debit Notes / Rebates</span><strong>${formatINR(cu.dns)}</strong></div>
+          <div class="agreement-matrix">
+            <div class="rebate-box"><strong class="text-emerald">42%+7%</strong><span>Compounded</span></div>
+            <div class="rebate-box"><strong class="text-sky">43.36%</strong><span>Incl. 5% GST</span></div>
+            <div class="rebate-box"><strong>46.06%</strong><span>Ex-GST Off MRP</span></div>
+            <div class="rebate-box"><strong class="text-amber">₹50L</strong><span>Min. Target</span></div>
           </div>
-          <div class="agreement-note">No signed PDF agreement uploaded for Cubix yet. Rates above are calculated live from billed purchase invoices.</div>
+
+          <div class="agree-kv-list">
+            <div class="agree-kv"><span>Allocated Area (Odisha)</span><strong style="text-align:right;max-width:60%;font-size:11.5px;">Khordha, Puri, Ganjam, Gajapati, Rayagada, Koraput, Malkangiri, Jeypore, Nabarangpur, Kalahandi</strong></div>
+            <div class="agree-kv"><span>Total Purchases (Billed)</span><strong>${formatINR(cu.gross)} (${cu.bills} bills &bull; Basic ${formatINR(cu.taxable)})</strong></div>
+            <div class="agree-kv"><span>Observed Billed Avg*</span><strong>${cu.exGstOffMrp !== null ? cu.exGstOffMrp.toFixed(2) + '%' : '—'} ex-GST &bull; ${cu.landedOffMrp !== null ? cu.landedOffMrp.toFixed(2) + '%' : '—'} incl.</strong></div>
+            <div class="agree-kv"><span>Net Cost (42%+7% Comp.)</span><strong>${formatINR(cuNetBasic)} basic (${formatINR(cuNetBasic * 1.05)} incl. GST)</strong></div>
+            <div class="agree-kv"><span>Debit Notes / Rebates Booked</span><strong>${formatINR(cu.dns)}</strong></div>
+            <div class="agree-kv"><span>Billed vs 42%+7% Diff</span><strong class="${cuDiffBasic > 0 ? 'text-amber' : 'text-sky'}">${cuDiffBasic > 0 ? formatINR(cuDiffBasic) + ' pending' : formatINR(Math.abs(cuDiffBasic)) + ' below (see typos*)'}</strong></div>
+            <div class="agree-kv"><span>Pricing Guardrail (SS Model)</span><strong>Target &le;40.5% incl. GST (&ge;5% margin)</strong></div>
+            <div class="agree-kv"><span>Shree Footwear (42% incl.)</span><strong class="text-amber">2.38% max CD (NO 5% CD!)</strong></div>
+          </div>
+
+          <div style="background:#F8FAFC;border:1px solid #E2E8F0;border-radius:12px;padding:10px 12px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;font-size:11.5px;margin-bottom:6px;flex-wrap:wrap;gap:6px;">
+              <strong>Turnover vs ₹50L Minimum Condition</strong>
+              <span><strong>${formatINR(cu.taxable)}</strong> (${cuMinTargetPct.toFixed(1)}% taxable)</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" style="width:${cuMinTargetPct.toFixed(1)}%;"></div></div>
+            <div style="font-size:10.5px;color:#64748B;margin-top:5px;">Excl. direct SBE Rayagada bill 2026-27/2708 (₹1,63,615 gross @ 42%+4%).</div>
+          </div>
+
+          <div class="agreement-note">
+            <strong>Compounded note:</strong> Per Cubix's own billing (P#113/122 @ 42%+5%; 2708 @ 42%+4%), the 7% applies on the remaining 58% (&rarr; ₹53.94 basic / ₹56.64 incl. GST). If flat 49% off MRP, it would be ₹51.00 basic / 46.45% incl. — get written confirmation.<br>
+            <strong>Audit flags:</strong> Unsigned letter (no letterhead, no end date). All 9 SKIL bills shipped to AP (VZM/SKLM) — confirm AP eligibility. *Observed avg includes 2 likely vendor typos: P#90 (<code>2026-27/2459</code> billed @ MRP&times;0.42, ₹28,182 diff) &amp; P#122 (<code>S-87017</code> @ ₹131 vs ₹231, ₹2,850 diff).
+          </div>
         </div>
       </article>
     </div>
