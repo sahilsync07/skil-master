@@ -60,7 +60,11 @@ const state = {
   dnSearch: '',
 
   // Settlement modal state
-  statementStyle: 'biz'
+  statementStyle: 'biz',
+
+  // 45-Day Sheet filters
+  s45Search: { debtor: '', creditor: '' },
+  s45HideZero: { debtor: true, creditor: true }
 };
 
 // Base Invoice PDF Map (augmented dynamically by documents/invoice-manifest.json)
@@ -3162,12 +3166,96 @@ async function authenticateBiometrics() {
 
 
 // ==========================================================================
-// V5.0: 45-DAY SHEET (LIVE FROM statement-45d.json) + PRINT / PDF EXPORT
+// V5.2: COMPACT 45-DAY SHEET (OPENING BILLS + FIXED 5-COL + SINGLE-LINE)
 // ==========================================================================
-function format45dOpeningLabel(row) {
-  const op = Number(row.openingBalance || 0);
-  if (Math.abs(op) < 0.5) return '₹0';
-  return op > 0 ? `${formatINR(op)} Dr` : `${formatINR(Math.abs(op))} Cr`;
+function fmt45ShortDm(isoOrCompact) {
+  const s = String(isoOrCompact || '').replace(/-/g, '');
+  if (s.length !== 8) return isoOrCompact || '—';
+  return `${s.slice(6, 8)}/${s.slice(4, 6)}`;
+}
+
+function fmt45Ref(vchNo) {
+  const s = String(vchNo || '').trim();
+  if (!s) return '—';
+  return '#' + s.replace(/^SKIL-?/i, '');
+}
+
+function fmt45Amt(val) {
+  const num = Math.abs(Math.round(Number(val) || 0));
+  return num.toLocaleString('en-IN');
+}
+
+function format45OpeningHtml(r) {
+  const op = Number(r.openingBalance || 0);
+  const bills = r.openingBills || [];
+  if (Math.abs(op) < 0.5 && bills.length === 0) return '<div class="stmt45-dash">—</div>';
+  if (op < -0.5) {
+    return `<div class="stmt45-stack"><div class="stmt45-line"><span class="stmt45-line-left"><span class="stmt45-tag tag-cn">ADV</span><span>Pre-45d Cr</span></span><span class="stmt45-amt stmt45-cr">-${fmt45Amt(op)}</span></div></div>`;
+  }
+  const lines = bills.map(b => `
+    <div class="stmt45-line">
+      <span class="stmt45-line-left"><span class="stmt45-dt">${fmt45ShortDm(b.date)}</span><strong class="stmt45-ref">${escapeHtml(fmt45Ref(b.voucherNumber))}</strong></span>
+      <span class="stmt45-amt">${fmt45Amt(b.remainingAmount)}</span>
+    </div>
+  `).join('');
+  const sumBills = bills.reduce((s, b) => s + Number(b.remainingAmount || 0), 0);
+  const adj = op - sumBills;
+  const adjLine = (bills.length > 0 && Math.abs(adj) > 1)
+    ? `<div class="stmt45-line"><span class="stmt45-line-left"><span class="stmt45-dt">Adj</span><span style="color:#64748B;">Prior</span></span><span class="stmt45-amt">${adj < 0 ? '-' : ''}${fmt45Amt(adj)}</span></div>`
+    : '';
+  const totalLine = (bills.length > 1 || bills.length === 0)
+    ? `<div class="stmt45-total-line"><span>Open (${bills.length})</span><span class="stmt45-amt">${formatINR(op)}</span></div>`
+    : '';
+  return `<div class="stmt45-stack">${lines}${adjLine}${totalLine}</div>`;
+}
+
+function format45BillsHtml(r) {
+  const bills = r.bills45d || [];
+  if (bills.length === 0) return '<div class="stmt45-dash">—</div>';
+  const lines = bills.map(b => {
+    const isPay = b.voucherType === 'Payment';
+    const refHtml = isPay
+      ? `<strong class="stmt45-ref">P-${escapeHtml(b.voucherNumber || '')}</strong><span class="stmt45-tag tag-pay">Pay</span>`
+      : `<strong class="stmt45-ref">${escapeHtml(fmt45Ref(b.voucherNumber))}</strong>`;
+    return `<div class="stmt45-line"><span class="stmt45-line-left"><span class="stmt45-dt">${fmt45ShortDm(b.date)}</span>${refHtml}</span><span class="stmt45-amt">${fmt45Amt(b.amount)}</span></div>`;
+  }).join('');
+  const totalLine = bills.length > 1
+    ? `<div class="stmt45-total-line"><span>Bills (${bills.length})</span><span class="stmt45-amt">${formatINR(r.billsTotal45d || 0)}</span></div>`
+    : '';
+  return `<div class="stmt45-stack">${lines}${totalLine}</div>`;
+}
+
+function format45PaymentsHtml(r) {
+  const pays = r.payments45d || [];
+  if (pays.length === 0) return '<div class="stmt45-dash">—</div>';
+  const lines = pays.map(c => {
+    const isCn = c.voucherType === 'Credit Note';
+    const isDn = c.voucherType === 'Debit Note';
+    const isPay = c.voucherType === 'Payment';
+    const modeLabel = (c.modeHint === 'NEFT/RTGS' ? 'NEFT' : (c.modeHint || '')).replace(/5%\s*CD/i, '');
+    const tag = isCn
+      ? '<span class="stmt45-tag tag-cn">CN</span>'
+      : (isDn ? '<span class="stmt45-tag tag-cn">DN</span>' : (modeLabel ? `<span class="stmt45-tag tag-mode">${escapeHtml(modeLabel)}</span>` : ''));
+    const refLabel = (isCn || isDn)
+      ? `#${c.voucherNumber || ''}`
+      : (c.voucherNumber ? `${isPay ? 'P' : 'R'}-${c.voucherNumber}` : (c.voucherType || ''));
+    return `<div class="stmt45-line"><span class="stmt45-line-left"><span class="stmt45-dt">${fmt45ShortDm(c.date)}</span><strong class="stmt45-ref">${escapeHtml(refLabel)}</strong>${tag}</span><span class="stmt45-amt stmt45-cr">${fmt45Amt(c.amount)}</span></div>`;
+  }).join('');
+  const totalLine = pays.length > 1
+    ? `<div class="stmt45-total-line"><span>Cr (${pays.length})</span><span class="stmt45-amt stmt45-cr">${formatINR(r.paymentsTotal45d || 0)}</span></div>`
+    : '';
+  return `<div class="stmt45-stack">${lines}${totalLine}</div>`;
+}
+
+function format45ClosingHtml(r) {
+  const close = Number(r.closingBalance || 0);
+  if (close < -0.5) {
+    return `<div class="stmt45-close-val stmt45-cr">-${formatINR(Math.abs(close))}</div><div class="stmt45-close-sub stmt45-cr">Adv Cr</div>`;
+  }
+  if (Math.abs(close) < 0.5) {
+    return `<div class="stmt45-close-val stmt45-cr">₹0</div><div class="stmt45-close-sub stmt45-cr">Cleared</div>`;
+  }
+  return `<div class="stmt45-close-val">${formatINR(close)}</div>`;
 }
 
 function get45dSheetObj(group) {
@@ -3176,14 +3264,87 @@ function get45dSheetObj(group) {
   return group === 'creditor' ? s.creditors : s.debtors;
 }
 
+function getFiltered45Rows(group) {
+  const sheet = get45dSheetObj(group);
+  if (!sheet || !Array.isArray(sheet.rows)) return [];
+  const key = group === 'creditor' ? 'creditor' : 'debtor';
+  const hideZero = state.s45HideZero?.[key] ?? true;
+  const q = (state.s45Search?.[key] || '').trim().toLowerCase();
+  return sheet.rows.filter(r => {
+    const isZero = Math.abs(Number(r.openingBalance || 0)) < 0.5
+      && (r.bills45d || []).length === 0
+      && (r.payments45d || []).length === 0
+      && Math.abs(Number(r.closingBalance || 0)) < 0.5;
+    if (hideZero && isZero) return false;
+    if (q) {
+      return (r.partyName || '').toLowerCase().includes(q)
+        || (r.city || '').toLowerCase().includes(q)
+        || (r.state || '').toLowerCase().includes(q);
+    }
+    return true;
+  });
+}
+
+window.set45Search = function(group, q) {
+  const key = group === 'creditor' ? 'creditor' : 'debtor';
+  state.s45Search[key] = q || '';
+  render45SheetBody(group);
+};
+
+window.toggle45HideZero = function(group, checked) {
+  const key = group === 'creditor' ? 'creditor' : 'debtor';
+  state.s45HideZero[key] = Boolean(checked);
+  render45SheetBody(group);
+};
+
+function getStmt45PrintStyles() {
+  return `
+    @page { size: A4 portrait; margin: 7mm 7mm 8mm 7mm; }
+    .print-stmt-sheet { font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif; color: #0F172A; width: 100%; max-width: 196mm; margin: 0 auto; background: #FFFFFF; box-sizing: border-box; }
+    .print-stmt-header { text-align: center; margin-bottom: 4px; }
+    .print-stmt-title { font-size: 13.5pt; font-weight: 800; color: #0F172A; letter-spacing: -0.2px; }
+    .print-stmt-sub { font-size: 8pt; color: #475569; margin-top: 1px; }
+    .print-stmt-meta { display: flex; justify-content: space-between; align-items: center; font-size: 8.5pt; font-weight: 700; color: #1E293B; margin: 4px 0 6px; border-bottom: 1.5px solid #1E293B; padding-bottom: 4px; }
+    .print-stmt-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 7.6pt; font-variant-numeric: tabular-nums; }
+    .print-stmt-table thead { display: table-header-group; }
+    .print-stmt-table tr.stmt45-row-keep { break-inside: avoid; page-break-inside: avoid; }
+    .print-stmt-table tr.stmt45-row-flow { break-inside: auto; page-break-inside: auto; }
+    .print-stmt-table th { background: #1E293B !important; color: #FFFFFF !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 5px 5px; border: 1px solid #334155; font-size: 7.5pt; font-weight: 800; text-transform: uppercase; text-align: left; letter-spacing: 0.2px; vertical-align: middle; line-height: 1.2; }
+    .print-stmt-table th .th-sub { font-size: 6.1pt; font-weight: 600; color: #CBD5E1; text-transform: none; letter-spacing: 0; margin-top: 1px; display: block; }
+    .print-stmt-table td { padding: 4.5px 5px; border: 1px solid #CBD5E1; vertical-align: top; word-wrap: break-word; overflow: hidden; }
+    .print-stmt-table tbody tr:nth-child(even) td { background: #F8FAFC !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .print-stmt-party { font-weight: 800; font-size: 7.9pt; line-height: 1.22; color: #0F172A; }
+    .print-stmt-city { font-size: 6.9pt; color: #64748B; font-weight: 600; margin-top: 1.5px; }
+    .print-stmt-close { text-align: right; white-space: nowrap; }
+    .stmt45-close-val { font-weight: 800; font-size: 8.2pt; color: #0F172A; white-space: nowrap; }
+    .stmt45-close-sub { font-size: 6.5pt; font-weight: 700; margin-top: 1px; }
+    .stmt45-cr { color: #059669 !important; }
+    .stmt45-stack { display: flex; flex-direction: column; gap: 1.5px; }
+    .stmt45-line { display: flex; align-items: center; justify-content: space-between; gap: 4px; font-size: 7.4pt; line-height: 1.26; padding-bottom: 1px; border-bottom: 0.5px solid #F1F5F9; white-space: nowrap; }
+    .stmt45-line:last-of-type { border-bottom: none; padding-bottom: 0; }
+    .stmt45-line-left { display: inline-flex; align-items: center; gap: 3px; flex-wrap: nowrap; white-space: nowrap; min-width: 0; overflow: hidden; }
+    .stmt45-dt { font-size: 7pt; color: #64748B; min-width: 24px; display: inline-block; flex-shrink: 0; }
+    .stmt45-ref { font-size: 7.4pt; font-weight: 700; color: #0F172A; }
+    .stmt45-amt { font-weight: 600; font-size: 7.5pt; color: #0F172A; white-space: nowrap; flex-shrink: 0; font-variant-numeric: tabular-nums; }
+    .stmt45-tag { font-size: 6pt; font-weight: 800; padding: 0.5px 2.5px; border-radius: 3px; line-height: 1.15; flex-shrink: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .tag-cn { background: #DCFCE7 !important; color: #166534 !important; }
+    .tag-pay { background: #FEE2E2 !important; color: #991B1B !important; }
+    .tag-mode { background: #E2E8F0 !important; color: #334155 !important; }
+    .stmt45-total-line { margin-top: 2px; padding-top: 2px; border-top: 1px solid #64748B; display: flex; justify-content: space-between; gap: 4px; font-size: 7.5pt; font-weight: 800; color: #0F172A; white-space: nowrap; }
+    .stmt45-dash { text-align: center; color: #94A3B8; font-weight: 600; padding-top: 2px; font-size: 7.5pt; }
+    .print-stmt-table tfoot { display: table-row-group; }
+    .print-stmt-tfoot td { background: #E2E8F0 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 5.5px 5px; border: 1px solid #334155; font-weight: 800; font-size: 8pt; font-variant-numeric: tabular-nums; }
+  `;
+}
+
 window.export45DaySheet = async function(group, mode = 'print') {
   const sheet = get45dSheetObj(group);
   if (!sheet || !Array.isArray(sheet.rows)) {
     alert('45-Day statement data is not loaded yet.');
     return;
   }
-  const html = build45DayPrintHtml(sheet, group === 'creditor');
-  const title = group === 'creditor' ? '45_Day_Creditors_Sheet' : '45_Day_Debtors_Sheet';
+  const html = build45DayPrintHtml(sheet, group, group === 'creditor');
+  const title = group === 'creditor' ? '45_Day_Suppliers_Sheet' : '45_Day_Customers_Sheet';
   const fname = `SKIL_${title}_${sheet.periodEndIso || getLocalIsoDate()}.pdf`;
   try {
     await window.renderHtmlToPdfAndDispatch({
@@ -3198,74 +3359,156 @@ window.export45DaySheet = async function(group, mode = 'print') {
   }
 };
 
-function build45DayPrintHtml(sheet, isCreditor) {
-  const rows = (sheet.rows || []).filter(r =>
-    Math.abs(Number(r.openingBalance || 0)) > 0.5 ||
-    (r.bills45d || []).length > 0 ||
-    (r.payments45d || []).length > 0 ||
-    Math.abs(Number(r.closingBalance || 0)) > 0.5
-  );
+function build45DayPrintHtml(sheet, group, isCreditor) {
+  const rows = getFiltered45Rows(group);
   const totOpen = rows.reduce((s, r) => s + Number(r.openingBalance || 0), 0);
   const totBills = rows.reduce((s, r) => s + Number(r.billsTotal45d || 0), 0);
   const totPay = rows.reduce((s, r) => s + Number(r.paymentsTotal45d || 0), 0);
   const totClose = rows.reduce((s, r) => s + Number(r.closingBalance || 0), 0);
-
-  const bodyHtml = rows.map(r => {
-    const billsTxt = (r.bills45d || []).map(b =>
-      `<div>#${escapeHtml(b.voucherNumber || b.reference || '')} (${escapeHtml(b.formattedDate || fmtDmyDash(b.date))}): <b>${formatINR(b.amount)}</b></div>`
-    ).join('') || '—';
-    const paysTxt = (r.payments45d || []).map(p =>
-      `<div>${escapeHtml(p.voucherType === 'Receipt' ? 'Rcpt' : (p.voucherType === 'Payment' ? 'Pay' : (p.voucherType === 'Debit Note' ? 'DN' : 'CN')))} #${escapeHtml(p.voucherNumber || '')} (${escapeHtml(p.formattedDate || fmtDmyDash(p.date))}): <b>${formatINR(Math.abs(p.amount))}</b></div>`
-    ).join('') || '—';
-    return `
-      <tr>
-        <td style="border:1px solid #CBD5E1;padding:6px 7px;vertical-align:top;">
-          <div style="font-weight:700;color:#0F172A;">${escapeHtml(r.partyName)}</div>
-          <div style="font-size:9px;color:#64748B;">${escapeHtml([r.city, r.state].filter(Boolean).join(', '))}</div>
-        </td>
-        <td style="border:1px solid #CBD5E1;padding:6px 7px;text-align:right;vertical-align:top;white-space:nowrap;">${formatINR(Math.abs(r.openingBalance || 0))}</td>
-        <td style="border:1px solid #CBD5E1;padding:6px 7px;font-size:9.5px;vertical-align:top;">${billsTxt}<div style="margin-top:2px;font-weight:700;color:#0F172A;">Sum: ${formatINR(r.billsTotal45d || 0)}</div></td>
-        <td style="border:1px solid #CBD5E1;padding:6px 7px;font-size:9.5px;vertical-align:top;">${paysTxt}<div style="margin-top:2px;font-weight:700;color:#059669;">Sum: ${formatINR(r.paymentsTotal45d || 0)}</div></td>
-        <td style="border:1px solid #CBD5E1;padding:6px 7px;text-align:right;font-weight:800;vertical-align:top;white-space:nowrap;">${formatINR(Math.abs(r.closingBalance || 0))}${Number(r.closingBalance || 0) < -0.5 ? ' Cr' : ''}</td>
-      </tr>
-    `;
-  }).join('');
+  const nowStr = new Date().toLocaleString('en-IN', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: true });
+  const groupLabel = isCreditor ? 'SUPPLIERS (CREDITORS)' : 'CUSTOMERS (DEBTORS)';
 
   return `
-    <div style="font-family:Arial,Helvetica,sans-serif;color:#0F172A;background:#FFFFFF;padding:12px;width:100%;max-width:760px;margin:0 auto;box-sizing:border-box;">
-      <div style="border-bottom:2px solid #0F172A;padding-bottom:8px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:flex-end;">
-        <div>
-          <div style="font-size:16px;font-weight:800;">SKIL LIFESTYLE LLP</div>
-          <div style="font-size:10px;color:#475569;">GSTIN: 37AFZFS2777J1ZV &bull; Visakhapatnam / Rayagada</div>
-        </div>
-        <div style="text-align:right;">
-          <div style="font-size:12px;font-weight:800;text-transform:uppercase;">45-Day ${isCreditor ? 'Suppliers (Creditors)' : 'Customers (Debtors)'} Sheet</div>
-          <div style="font-size:10px;color:#475569;">Period: ${escapeHtml(sheet.periodLabel || '')}</div>
-        </div>
+    <style>${getStmt45PrintStyles()}</style>
+    <div class="print-stmt-sheet">
+      <div class="print-stmt-header">
+        <div class="print-stmt-title">SKIL LIFESTYLE LLP, Rayagada</div>
+        <div class="print-stmt-sub">GSTIN: 37AFZFS2777J1ZV &bull; 45-Day Detailed Party Statement &bull; Updated: ${escapeHtml(nowStr)}</div>
       </div>
-      <table style="width:100%;border-collapse:collapse;font-size:10px;">
+      <div class="print-stmt-meta">
+        <span>Group: ${groupLabel} (${rows.length} Accounts)</span>
+        <span>Period: ${escapeHtml(sheet.periodLabel || '')}</span>
+      </div>
+      <table class="print-stmt-table">
+        <colgroup>
+          <col style="width:17%;">
+          <col style="width:23%;">
+          <col style="width:22%;">
+          <col style="width:25%;">
+          <col style="width:13%;">
+        </colgroup>
         <thead>
-          <tr style="background:#1E293B;color:#FFFFFF;">
-            <th style="border:1px solid #1E293B;padding:6px 7px;text-align:left;">Party</th>
-            <th style="border:1px solid #1E293B;padding:6px 7px;text-align:right;">Opening</th>
-            <th style="border:1px solid #1E293B;padding:6px 7px;text-align:left;">Bills (45d)</th>
-            <th style="border:1px solid #1E293B;padding:6px 7px;text-align:left;">${isCreditor ? 'Payments & DNs (45d)' : 'Receipts & CNs (45d)'}</th>
-            <th style="border:1px solid #1E293B;padding:6px 7px;text-align:right;">Closing</th>
+          <tr>
+            <th>Party</th>
+            <th>Opening Balance<span class="th-sub">&gt;45d Pending (₹)</span></th>
+            <th>Bills (45d)<span class="th-sub">${isCreditor ? 'Purchases (₹)' : 'Sales (₹)'}</span></th>
+            <th>Payments<span class="th-sub">${isCreditor ? 'DN &amp; Payments (₹)' : 'CN &amp; Receipts (₹)'}</span></th>
+            <th style="text-align:right;">Closing<span class="th-sub">(₹)</span></th>
           </tr>
         </thead>
-        <tbody>${bodyHtml}</tbody>
+        <tbody>
+          ${rows.map(r => {
+            const lineCount = (r.openingBills || []).length + (r.bills45d || []).length + (r.payments45d || []).length;
+            const rowCls = lineCount >= 24 ? 'stmt45-row-flow' : 'stmt45-row-keep';
+            return `
+              <tr class="${rowCls}">
+                <td>
+                  <div class="print-stmt-party">${escapeHtml(r.partyName)}</div>
+                  <div class="print-stmt-city">${escapeHtml(r.city || r.state || '')}</div>
+                </td>
+                <td>${format45OpeningHtml(r)}</td>
+                <td>${format45BillsHtml(r)}</td>
+                <td>${format45PaymentsHtml(r)}</td>
+                <td class="print-stmt-close">${format45ClosingHtml(r)}</td>
+              </tr>
+            `;
+          }).join('')}
+        </tbody>
         <tfoot>
-          <tr style="background:#F1F5F9;font-weight:800;">
-            <td style="border:1px solid #334155;padding:7px;">TOTAL (${rows.length} Parties)</td>
-            <td style="border:1px solid #334155;padding:7px;text-align:right;">${formatINR(Math.abs(totOpen))}</td>
-            <td style="border:1px solid #334155;padding:7px;text-align:right;">${formatINR(totBills)}</td>
-            <td style="border:1px solid #334155;padding:7px;text-align:right;color:#059669;">${formatINR(totPay)}</td>
-            <td style="border:1px solid #334155;padding:7px;text-align:right;">${formatINR(Math.abs(totClose))}</td>
+          <tr class="print-stmt-tfoot">
+            <td>TOTAL (${rows.length})</td>
+            <td style="text-align:right;">${totOpen < 0 ? '-' : ''}${formatINR(Math.abs(totOpen))}</td>
+            <td style="text-align:right;">${formatINR(totBills)}</td>
+            <td style="text-align:right;color:#059669;">${formatINR(totPay)}</td>
+            <td style="text-align:right;">${totClose < 0 ? '-' : ''}${formatINR(Math.abs(totClose))}</td>
           </tr>
         </tfoot>
       </table>
     </div>
   `;
+}
+
+function render45SheetBody(group) {
+  const key = group === 'creditor' ? 'creditor' : 'debtor';
+  const isCreditor = group === 'creditor';
+  const rows = getFiltered45Rows(group);
+  const totOpen = rows.reduce((s, r) => s + Number(r.openingBalance || 0), 0);
+  const totBills = rows.reduce((s, r) => s + Number(r.billsTotal45d || 0), 0);
+  const totPay = rows.reduce((s, r) => s + Number(r.paymentsTotal45d || 0), 0);
+  const totClose = rows.reduce((s, r) => s + Number(r.closingBalance || 0), 0);
+
+  const countEl = document.getElementById(`s45Count-${key}`);
+  if (countEl) countEl.innerText = `${rows.length} active ${isCreditor ? 'suppliers' : 'customers'}`;
+  const setVal = (id, txt) => { const e = document.getElementById(id); if (e) e.innerText = txt; };
+  setVal(`s45KpiOpen-${key}`, `${totOpen < 0 ? '-' : ''}${formatINR(Math.abs(totOpen))}`);
+  setVal(`s45KpiBills-${key}`, formatINR(totBills));
+  setVal(`s45KpiPay-${key}`, formatINR(totPay));
+  setVal(`s45KpiClose-${key}`, `${totClose < 0 ? '-' : ''}${formatINR(Math.abs(totClose))}`);
+
+  const tbody = document.getElementById(`s45Tbody-${key}`);
+  if (tbody) {
+    tbody.innerHTML = rows.length === 0
+      ? '<tr><td colspan="5" style="text-align:center;color:#94A3B8;padding:24px;">No matching accounts.</td></tr>'
+      : rows.map(r => `
+        <tr>
+          <td>
+            <button type="button" class="sheet45-party-link" onclick="openPartyLedgerInBook('${escapeJsStr(r.partyName)}')" title="Open Ledger">
+              <span class="sheet45-party-name">${escapeHtml(r.partyName)}</span>
+              <span class="sheet45-party-city">${escapeHtml(r.city || r.state || '')}</span>
+            </button>
+          </td>
+          <td>${format45OpeningHtml(r)}</td>
+          <td>${format45BillsHtml(r)}</td>
+          <td>${format45PaymentsHtml(r)}</td>
+          <td class="num sheet45-close-cell">${format45ClosingHtml(r)}</td>
+        </tr>
+      `).join('');
+  }
+
+  const tfoot = document.getElementById(`s45Tfoot-${key}`);
+  if (tfoot) {
+    tfoot.innerHTML = `
+      <tr class="sheet45-total-row">
+        <td>TOTAL (${rows.length})</td>
+        <td class="num">${totOpen < 0 ? '-' : ''}${formatINR(Math.abs(totOpen))}</td>
+        <td class="num">${formatINR(totBills)}</td>
+        <td class="num text-emerald">${formatINR(totPay)}</td>
+        <td class="num">${totClose < 0 ? '-' : ''}${formatINR(Math.abs(totClose))}</td>
+      </tr>
+    `;
+  }
+
+  const cards = document.getElementById(`s45Cards-${key}`);
+  if (cards) {
+    cards.innerHTML = rows.length === 0
+      ? '<div class="card" style="text-align:center;color:#94A3B8;padding:20px;">No matching accounts.</div>'
+      : rows.map(r => `
+        <article class="entity-card sheet45-mob-card">
+          <div class="entity-card-head" onclick="openPartyLedgerInBook('${escapeJsStr(r.partyName)}')">
+            <div style="min-width:0;">
+              <div class="entity-name">${escapeHtml(r.partyName)}</div>
+              <div class="entity-meta">${escapeHtml(r.city || r.state || '')}</div>
+            </div>
+            <div class="entity-amt-box">
+              ${format45ClosingHtml(r)}
+              <div class="entity-meta">Closing</div>
+            </div>
+          </div>
+          <div class="stmt45-mob-sec">
+            <div class="stmt45-mob-sec-title">Opening Balance (&gt;45d Pending)</div>
+            ${format45OpeningHtml(r)}
+          </div>
+          <div class="stmt45-mob-sec">
+            <div class="stmt45-mob-sec-title">Bills (45d) &bull; ${isCreditor ? 'Purchases' : 'Sales'}</div>
+            ${format45BillsHtml(r)}
+          </div>
+          <div class="stmt45-mob-sec">
+            <div class="stmt45-mob-sec-title">Payments &bull; ${isCreditor ? 'DN &amp; Payments' : 'CN &amp; Receipts'}</div>
+            ${format45PaymentsHtml(r)}
+          </div>
+        </article>
+      `).join('');
+  }
 }
 
 async function render45DaySheet(group, containerId) {
@@ -3279,24 +3522,17 @@ async function render45DaySheet(group, containerId) {
     el.innerHTML = '<div class="card" style="text-align:center;color:#94A3B8;padding:28px;">45-Day Statement data not available. Tap Sync to refresh.</div>';
     return;
   }
+  const key = group === 'creditor' ? 'creditor' : 'debtor';
   const isCreditor = group === 'creditor';
-  const rows = sheet.rows.filter(r =>
-    Math.abs(Number(r.openingBalance || 0)) > 0.5 ||
-    (r.bills45d || []).length > 0 ||
-    (r.payments45d || []).length > 0 ||
-    Math.abs(Number(r.closingBalance || 0)) > 0.5
-  );
-  const totOpen = rows.reduce((s, r) => s + Number(r.openingBalance || 0), 0);
-  const totBills = rows.reduce((s, r) => s + Number(r.billsTotal45d || 0), 0);
-  const totPay = rows.reduce((s, r) => s + Number(r.paymentsTotal45d || 0), 0);
-  const totClose = rows.reduce((s, r) => s + Number(r.closingBalance || 0), 0);
+  const hideZero = state.s45HideZero?.[key] ?? true;
+  const searchVal = state.s45Search?.[key] || '';
 
   el.innerHTML = `
     <div class="card">
       <div class="sheet45-head">
         <div>
           <h2 class="card-title">45-Day ${isCreditor ? 'Suppliers' : 'Customers'} Statement</h2>
-          <div class="card-sub">Period: <strong>${escapeHtml(sheet.periodLabel || '')}</strong> &bull; ${rows.length} active ${isCreditor ? 'suppliers' : 'customers'}</div>
+          <div class="card-sub">Period: <strong>${escapeHtml(sheet.periodLabel || '')}</strong> &bull; <span id="s45Count-${key}">0 active</span></div>
         </div>
         <div class="ledger-quick-actions">
           <button type="button" class="btn-outline-sm" onclick="export45DaySheet('${group}', 'print')"><i data-lucide="printer"></i><span>Print A4</span></button>
@@ -3308,103 +3544,64 @@ async function render45DaySheet(group, containerId) {
 
     <div class="kpi-grid-4">
       <div class="mini-kpi">
-        <span class="mini-kpi-lbl">Opening (${escapeHtml(fmtDmyDash(sheet.periodStartIso))})</span>
-        <strong class="mini-kpi-val">${formatINR(Math.abs(totOpen))}</strong>
+        <span class="mini-kpi-lbl">Opening (${escapeHtml(fmt45ShortDm(sheet.periodStartIso))})</span>
+        <strong class="mini-kpi-val" id="s45KpiOpen-${key}">₹0</strong>
       </div>
       <div class="mini-kpi">
         <span class="mini-kpi-lbl">${isCreditor ? 'Purchases' : 'Sales'} (45d)</span>
-        <strong class="mini-kpi-val">${formatINR(totBills)}</strong>
+        <strong class="mini-kpi-val" id="s45KpiBills-${key}">₹0</strong>
       </div>
       <div class="mini-kpi">
-        <span class="mini-kpi-lbl">${isCreditor ? 'Payments & DNs' : 'Receipts & CNs'}</span>
-        <strong class="mini-kpi-val text-emerald">${formatINR(totPay)}</strong>
+        <span class="mini-kpi-lbl">Payments (${isCreditor ? 'DN &amp; Pay' : 'CN &amp; Rcpt'})</span>
+        <strong class="mini-kpi-val text-emerald" id="s45KpiPay-${key}">₹0</strong>
       </div>
       <div class="mini-kpi mini-kpi-dark">
         <span class="mini-kpi-lbl">Closing Balance</span>
-        <strong class="mini-kpi-val ${isCreditor ? 'text-coral' : 'text-sky'}">${formatINR(Math.abs(totClose))}</strong>
+        <strong class="mini-kpi-val ${isCreditor ? 'text-coral' : 'text-sky'}" id="s45KpiClose-${key}">₹0</strong>
+      </div>
+    </div>
+
+    <div class="card toolbar-card">
+      <div class="toolbar-row">
+        <div class="input-icon-wrap flex-1">
+          <i data-lucide="search"></i>
+          <input type="search" value="${escapeHtml(searchVal)}" placeholder="Search party or city..." oninput="set45Search('${group}', this.value)">
+        </div>
+        <label class="sheet45-toggle">
+          <input type="checkbox" ${hideZero ? 'checked' : ''} onchange="toggle45HideZero('${group}', this.checked)">
+          <span>Hide Zero</span>
+        </label>
       </div>
     </div>
 
     <div class="card table-card desktop-only">
       <div class="table-responsive">
         <table class="data-table sheet45-table">
+          <colgroup>
+            <col style="width:17%;">
+            <col style="width:23%;">
+            <col style="width:22%;">
+            <col style="width:25%;">
+            <col style="width:13%;">
+          </colgroup>
           <thead>
             <tr>
               <th>Party</th>
-              <th class="num">Opening</th>
-              <th>Bills in 45 Days</th>
-              <th>${isCreditor ? 'Payments & DNs' : 'Receipts & CNs'} (45d)</th>
-              <th class="num">Closing</th>
-              <th class="ctr">Ledger</th>
+              <th>Opening Balance<span class="th-sub">&gt;45d Pending (₹)</span></th>
+              <th>Bills (45d)<span class="th-sub">${isCreditor ? 'Purchases (₹)' : 'Sales (₹)'}</span></th>
+              <th>Payments<span class="th-sub">${isCreditor ? 'DN &amp; Payments (₹)' : 'CN &amp; Receipts (₹)'}</span></th>
+              <th class="num">Closing<span class="th-sub">(₹)</span></th>
             </tr>
           </thead>
-          <tbody>
-            ${rows.map(r => {
-              const billsHtml = (r.bills45d || []).map(b =>
-                `<div class="sheet45-sub-item">#${escapeHtml(b.voucherNumber || '')} <span style="color:#64748B;">(${escapeHtml(fmtDmyDash(b.date))})</span> <strong>${formatINR(b.amount)}</strong></div>`
-              ).join('') + ((r.bills45d || []).length ? `<div class="sheet45-sub-item" style="margin-top:3px;font-weight:800;">Total: ${formatINR(r.billsTotal45d || 0)}</div>` : '<span style="color:#CBD5E1;">—</span>');
-              const paysHtml = (r.payments45d || []).map(p => {
-                const lbl = p.voucherType === 'Receipt' ? 'Rcpt' : (p.voucherType === 'Payment' ? 'Pay' : (p.voucherType === 'Debit Note' ? 'DN' : 'CN'));
-                return `<div class="sheet45-sub-item">${lbl} #${escapeHtml(p.voucherNumber || '')} <span style="color:#64748B;">(${escapeHtml(fmtDmyDash(p.date))})</span> <strong class="text-emerald">${formatINR(Math.abs(p.amount))}</strong></div>`;
-              }).join('') + ((r.payments45d || []).length ? `<div class="sheet45-sub-item" style="margin-top:3px;font-weight:800;color:#059669;">Total: ${formatINR(r.paymentsTotal45d || 0)}</div>` : '<span style="color:#CBD5E1;">—</span>');
-              const closeVal = Number(r.closingBalance || 0);
-              return `
-                <tr>
-                  <td>
-                    <div style="font-weight:800;">${escapeHtml(r.partyName)}</div>
-                    <div style="font-size:11px;color:#64748B;">${escapeHtml([r.city, r.state].filter(Boolean).join(', '))}</div>
-                  </td>
-                  <td class="num">${format45dOpeningLabel(r)}</td>
-                  <td>${billsHtml}</td>
-                  <td>${paysHtml}</td>
-                  <td class="num" style="font-weight:800;color:${closeVal < -0.5 ? '#059669' : '#0F172A'};">${formatINR(Math.abs(closeVal))}${closeVal < -0.5 ? ' Adv' : ''}</td>
-                  <td class="ctr"><button type="button" class="btn-act btn-act-dark" onclick="openPartyLedgerInBook('${escapeJsStr(r.partyName)}')">Open</button></td>
-                </tr>
-              `;
-            }).join('')}
-          </tbody>
-          <tfoot>
-            <tr class="sheet45-total-row">
-              <td>TOTAL (${rows.length})</td>
-              <td class="num">${formatINR(Math.abs(totOpen))}</td>
-              <td class="num">${formatINR(totBills)}</td>
-              <td class="num text-emerald">${formatINR(totPay)}</td>
-              <td class="num">${formatINR(Math.abs(totClose))}</td>
-              <td></td>
-            </tr>
-          </tfoot>
+          <tbody id="s45Tbody-${key}"></tbody>
+          <tfoot id="s45Tfoot-${key}"></tfoot>
         </table>
       </div>
     </div>
 
-    <div class="cards-stack mobile-only">
-      ${rows.map(r => {
-        const closeVal = Number(r.closingBalance || 0);
-        return `
-          <article class="entity-card">
-            <div class="entity-card-head">
-              <div style="min-width:0;">
-                <div class="entity-name">${escapeHtml(r.partyName)}</div>
-                <div class="entity-meta">${escapeHtml([r.city, r.state].filter(Boolean).join(', '))}</div>
-              </div>
-              <div class="entity-amt-box">
-                <div class="entity-amt" style="color:${closeVal < -0.5 ? '#059669' : '#0F172A'};">${formatINR(Math.abs(closeVal))}${closeVal < -0.5 ? ' Adv' : ''}</div>
-                <div class="entity-meta">Closing</div>
-              </div>
-            </div>
-            <div class="cat-chip-grid">
-              <div class="cat-chip-row"><span>Opening:</span><strong>${format45dOpeningLabel(r)}</strong></div>
-              <div class="cat-chip-row"><span>Bills (45d):</span><strong>${formatINR(r.billsTotal45d || 0)}</strong></div>
-              <div class="cat-chip-row span-2"><span>${isCreditor ? 'Paid / DNs' : 'Rcpt / CNs'} (45d):</span><strong class="text-emerald">${formatINR(r.paymentsTotal45d || 0)}</strong></div>
-            </div>
-            <div class="card-actions-row">
-              <button type="button" class="btn-act btn-act-dark" onclick="openPartyLedgerInBook('${escapeJsStr(r.partyName)}')"><i data-lucide="book-open"></i>Open Ledger</button>
-            </div>
-          </article>
-        `;
-      }).join('')}
-    </div>
+    <div class="cards-stack mobile-only" id="s45Cards-${key}"></div>
   `;
+  render45SheetBody(group);
   if (window.lucide) lucide.createIcons();
 }
 
