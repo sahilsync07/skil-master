@@ -1,0 +1,1030 @@
+=========================================================================
+SKIL LIFESTYLE LLP — LIVE TALLY & AJANTA PURCHASE AUDIT (19-12-2026)
+Fetched at: 2026-12-19T06:53:04.861Z
+Totals: 374 vouchers | 50 ledgers | 741 stock items | 3 stock groups | 1 godowns
+=========================================================================
+
+--- 0. COMPANY & TAX UNIT ---
+Company: SKIL LIFESTYLE LLP | StartingFrom: 01-04-2026 | BooksFrom: 01-04-2026 | State: Andhra Pradesh
+  TaxUnit: Andhra Pradesh Registration | GSTIN: 37AFZFS2777J1ZV | State:  | RegType: 
+  TaxUnit: Default Tax Unit | GSTIN:  | State:  | RegType: 
+
+[DEBUG] Sample InventoryEntry keys on Purchase 1900436442: ORIGINVOICEDATE, ORIGSALESINVDATE, DESCRIPTION, STOCKITEMNAME, STATNATURENAME, EXCISECLASSIFICATIONNAME, ISZRBASICSERVICE, STRDGSTDERIVEDLOCATIONTYPE, STRDGSTDERIVEDTAXABILITY, STRDGSTDERIVEDNATURETYPE, STRDGSTDERIVEDSUPPLYTYPE, UAEEINVALLOWANCEREASON, GSTOVRDNCLASSIFICATION, GSTOVRDNNATURE, GSTOVRDNINELIGIBLEITC, GSTOVRDNISREVCHARGEAPPL, GSTOVRDNTAXABILITY, GSTSOURCETYPE, GSTITEMSOURCE, GSTLEDGERSOURCE, GSTGROUPSOURCE, GSTSTOCKGROUPSOURCE, HSNSOURCETYPE, HSNITEMSOURCE, HSNLEDGERSOURCE, HSNGROUPSOURCE, HSNSTOCKGROUPSOURCE, GSTOVRDNSTOREDNATURE, GSTOVRDNTYPEOFSUPPLY, GSTRATEINFERAPPLICABILITY, GSTOVRDNNATUREOFGOODS, GSTHSNNAME, GSTHSNDESCRIPTION, GSTHSNINFERAPPLICABILITY, HSNOVRDNCLASSIFICATION, STRDGSTFINALNATUREOFENTRY, GSTOVRDNISTAXONMRPAPPLICABLE, GSTDEPGSTCLASSIFICATION, GSTDEPHSNCLASSIFICATION, RCMCATEGORYAPPLICABILITY, UAEEINVEXEMPTREASON, EXCISETARIFF, EXCISEEXEMPTION, TRADERCNSALESNUMBER, BASICPACKAGEMARKS, BASICNUMPACKAGES, SDTAXCLASSIFICATIONNAME, NATUREOFCOMPONENT, COMPONENTLISTTYPE, DISPLAYNATUREOFCOMPONENT, BOMNAME, ORIGINVOICENUMBER, ORIGINVOICEBOOKNAME, ORIGSALESINVNO, EXCISERETURNINVOICENO, REASONOFREJECTION, EXCISECREDITPARTY, EXCISECREDITSTKITEM, EXCISECREDITCATEGORY, TRADERSUPPLIERINVOICENO, EXCISESALESINVOICENO, GSTITEMUQC, GSTITEMUQCUOM, ADDLAMOUNT, ISDEEMEDPOSITIVE, ISRCMAPPLICABLE, ISGSTASSESSABLEVALUEOVERRIDDEN, STRDISGSTAPPLICABLE, CONTENTNEGISPOS, ISLASTDEEMEDPOSITIVE, ISAUTONEGATE, ISCUSTOMSCLEARANCE, ISTRACKCOMPONENT, ISTRACKPRODUCTION, ISPRIMARYITEM, ISSCRAP, RATE, DISCOUNT, VATTAXRATE, ORIGINVGOODSQTY, EXCISEMRPABATEMENT, ADDLCOSTPERC, REVISEDRATEOFDUTY, ORIGRATEOFDUTY, ORIGMRPABATEMENT, EXCISERETURNDUTYRATE, GVATEXCISERATE, AMOUNT, EXCISEASSESSABLEVALUE, CESSASSVALONCLASS, EIDISCOUNTAMT, VATASSESSABLEVALUE, VATWCDEDUCTAMT, WCTOTALDEDUCTIONAMT, ORIGINVGOODSVALUE, GSTOVRDNASSESSABLEVALUE, GSTASSBLVALUE, STRDCOMPUTEDASSESSABLEVALUE, STRDCOMPUTEDIGST, STRDCOMPUTEDCGST, STRDCOMPUTEDSGST, STRDCOMPUTEDCESS, STRDCOMPUTEDCESSONQTY, STRDMRPASSESSABLEVALUE, STRDMRPCOMPUTEDIGST, STRDMRPCOMPUTEDCGST, STRDMRPCOMPUTEDSGST, STRDMRPCOMPUTEDCESS, STRDMRPCOMPUTEDCESSONQTY, ORIGINVGOODSTAXVALUE, VATASSBLVALUE, VATACCEPTEDTAXAMT, VATACCEPTEDADDLTAXAMT, STRDAPPRSTATECESSGST, STRDAPPROPRIATEDDISCOUNT, STRDEXCISETAX, DISCOUNTAMOUNT, VATINPUTTAXCREDIT, VATELIGIBLECREDIT, GVATEXCISEAMT, ACTUALQTY, BILLEDQTY, ORIGACTUALQTY, ORIGBILLEDQTY, EXCISERETURNINVOICEQTY, USABLEQTY, EXCISECREDITPENDINGQTY, MRPRATE, EXCISEMRPRATE, ORIGRATE, REVISEDRATE, ESCALATIONRATE, ORIGMRPRATE, ORIGRATEOFQTY, REVISEDRATEOFQTY, INCLVATRATE, BATCHALLOCATIONS.LIST, ACCOUNTINGALLOCATIONS.LIST, DUTYHEADDETAILS.LIST, RATEDETAILS.LIST, SUPPLEMENTARYDUTYHEADDETAILS.LIST, TAXOBJECTALLOCATIONS.LIST, REFVOUCHERDETAILS.LIST, EXCISEALLOCATIONS.LIST, EXPENSEALLOCATIONS.LIST
+
+=========================================================================
+PART 1: LINE-BY-LINE AUDIT OF 18 DECEMBER AJANTA PURCHASE INVOICE PDFs
+=========================================================================
+
+-------------------------------------------------------------------------
+PDF Inv: 1900433445 | Date: 07.12.2026 | File: 115 - 1900433445 - SBE RGDA - 07-12-26.pdf [PURCHASES FOLDER (07-15 Dec)]
+  Ship-To: M/S SRI BRUNDABAN ENTERPRISES (GSTIN: 21ADKPC5405A1ZI, Code: 93095) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 4 CTN (sum=4), 216 PRS (sum=216), Taxable=17875.2 (sum=17875.2), IGST(5%)=893.76, RO=0.04, Grand=18769 | IRN:YES
+  TALLY Vch: #115 | Date: 07-12-2026 | Ref: "1900433445" | RefDate: 07-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SBE 4 CTNS" | View: Invoice Voucher View | Optional: false
+  ** [1900433445 -> Vch 115] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "21ADKPC5405A1ZI" (M/S SRI BRUNDABAN ENTERPRISES)
+  TALLY Ledgers: GST Purchase=-17875.2 | Input IGST=-893.76 | Round Off -(+/-)=-0.04 || PARTY=18769
+  ** [1900433445 -> Vch 115] Bill ref mismatch: "" (On Account, 18769) vs "1900433445"
+  !! Line 1: Tally="AJ DIVA 108 S.GREEN 04/07 MRP122/-" | 60 Pairs=Box @ 73.25 = 4395 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ DIVA 108 S.GREEN 04/07 MRP122/-" vs PDF="1DIVA 108 S.GREEN SZ-4X7 (60)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ TOPZ 101 06/09 MRP149/-" | 48 Pairs=Box @ 88.7 = 4257.6 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ TOPZ 101 06/09 MRP149/-" vs PDF="1TOPZ 101 BLUE SZ-6X9-(48-PR)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ TOPZ 101 04/05 MRP139/-" | 60 Pairs=Box @ 82.75 = 4965 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ TOPZ 101 04/05 MRP139/-" vs PDF="1TOPZ 101 SZ SZ-4X5-(60-PR)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 4: Tally="AJ TOPZ 101 06/10 MRP149/-" | 48 Pairs=Box @ 88.7 = 4257.6 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ TOPZ 101 06/10 MRP149/-" vs PDF="1TOPZ 101 SZ SZ-6X10-(48-PR)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Linked Sales SKIL-116 (07-12-2026 -> M/s Sri Brundabana Enterprises, Rayagada): Qty=216 (diff 0), Taxable=₹17835.37, Gross=₹18727 (vs Purch ₹18769, margin=₹-42)
+
+-------------------------------------------------------------------------
+PDF Inv: 1900433465 | Date: 07.12.2026 | File: 117 - 1900433465 - SBE RGDA - 07-12-26.pdf [PURCHASES FOLDER (07-15 Dec)]
+  Ship-To: M/S SRI BRUNDABAN ENTERPRISES (GSTIN: 21ADKPC5405A1ZI, Code: 93095) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 1 CTN (sum=1), 30 PRS (sum=30), Taxable=5696.7 (sum=5696.7), IGST(5%)=284.84, RO=0.46, Grand=5982 | IRN:YES
+  TALLY Vch: #117 | Date: 07-12-2026 | Ref: "1900433465" | RefDate: 07-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SBE 1CTN" | View: Invoice Voucher View | Optional: false
+  ** [1900433465 -> Vch 117] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "21ADKPC5405A1ZI" (M/S SRI BRUNDABAN ENTERPRISES)
+  TALLY Ledgers: GST Purchase=-5696.7 | Input IGST=-284.84 | Round Off -(+/-)=-0.46 || PARTY=5982
+  ** [1900433465 -> Vch 117] Bill ref mismatch: "" (On Account, 5982) vs "1900433465"
+  !! Line 1: Tally="AJ CG 21051/1 06/09 MRP319/-" | 30 Pairs=Box @ 189.89 = 5696.7 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 21051/1 06/09 MRP319/-" vs PDF="CG 21051/1 SZ-6X9-(30 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Linked Sales SKIL-118 (07-12-2026 -> M/s Sri Brundabana Enterprises, Rayagada): Qty=30 (diff 0), Taxable=₹5696.44, Gross=₹5981 (vs Purch ₹5982, margin=₹-1)
+
+-------------------------------------------------------------------------
+PDF Inv: 1900433494 | Date: 07.12.2026 | File: 116 - 1900433494 - SBE RGDA - 07-12-26.pdf [PURCHASES FOLDER (07-15 Dec)]
+  Ship-To: M/S SRI BRUNDABAN ENTERPRISES (GSTIN: 21ADKPC5405A1ZI, Code: 93095) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 3 CTN (sum=3), 84 PRS (sum=84), Taxable=16846.56 (sum=16846.56), IGST(5%)=842.33, RO=0.11, Grand=17689 | IRN:YES
+  TALLY Vch: #116 | Date: 07-12-2026 | Ref: "1900433494" | RefDate: 07-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SBE 3CTNS" | View: Invoice Voucher View | Optional: false
+  ** [1900433494 -> Vch 116] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "21ADKPC5405A1ZI" (M/S SRI BRUNDABAN ENTERPRISES)
+  TALLY Ledgers: GST Purchase=-16846.56 | Input IGST=-842.33 | Round Off -(+/-)=-0.11 || PARTY=17689
+  ** [1900433494 -> Vch 116] Bill ref mismatch: "" (On Account, 17689) vs "1900433494"
+  !! Line 1: Tally="AJ ATL 591/86 04/07 MRP239/-" | 30 Pairs=Box @ 142.3 = 4269 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ ATL 591/86 04/07 MRP239/-" vs PDF="ATL 591/86 SZ-4X7-(30 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ ATL 591/80 04/07 MRP239/-" | 30 Pairs=Box @ 142.3 = 4269 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ ATL 591/80 04/07 MRP239/-" vs PDF="ATL 591/80 SZ-4X7-(30 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ SG 449/6 WHITE-TEAL 06/10 MRP599/-" | 24 Pairs=Box @ 346.19 = 8308.56 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ SG 449/6 WHITE-TEAL 06/10 MRP599/-" vs PDF="SG 449/6 WHITE+TEAL (6X10)"
+       -> PURCH_LED="GST Purchase"
+  OK Linked Sales SKIL-117 (07-12-2026 -> M/s Sri Brundabana Enterprises, Rayagada): Qty=84 (diff 0), Taxable=₹17092.94, Gross=₹17948 (vs Purch ₹17689, margin=₹259)
+
+-------------------------------------------------------------------------
+PDF Inv: 1900433803 | Date: 09.12.2026 | File: 126 - 1900433803 - SF SKLM - 09-12-26.pdf [PURCHASES FOLDER (07-15 Dec)]
+  Ship-To: M/S.SHREE FOOTWEAR (GSTIN: 37AEBPP0086L1Z9, Code: 93087) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 10 CTN (sum=10), 312 PRS (sum=312), Taxable=44612.64 (sum=44612.64), IGST(5%)=2230.63, RO=-0.27, Grand=46843 | IRN:YES
+  TALLY Vch: #126 | Date: 12-12-2026 | Ref: "1900433803" | RefDate: 09-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SF 10CTNS" | View: Invoice Voucher View | Optional: false
+  !! [1900433803 -> Vch 126] Date mismatch: Tally 12-12-2026 vs PDF 09.12.2026
+  ** [1900433803 -> Vch 126] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AEBPP0086L1Z9" (M/S.SHREE FOOTWEAR)
+  TALLY Ledgers: GST Purchase=-44612.64 | Input IGST=-2230.63 | Round Off -(+/-)=0.27 || PARTY=46843
+  ** [1900433803 -> Vch 126] Bill ref mismatch: "" (On Account, 46843) vs "1900433803"
+  !! Line 1: Tally="AJ CEL 1023 S.GRN 05/07 MRP123/-" | 60 Pairs=Box @ 73.23 = 4393.8 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CEL 1023 S.GRN 05/07 MRP123/-" vs PDF="1CEL 1023 S.GREEN SZ-5X7 (60)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ CG 37 BLACK 06/10 MRP319/-" | 48 Pairs=Box @ 184.37 = 8849.76 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 37 BLACK 06/10 MRP319/-" vs PDF="1CG 37( A ) BLACK/BEIZE/MEHENDI 6X10#(24"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ CG 37 AQUA 06/10 MRP321/-" | 24 Pairs=Box @ 185.53 = 4452.72 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 37 AQUA 06/10 MRP321/-" vs PDF="1CG 37 AQUA 6X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 4: Tally="AJ CG 37 BEIGE 07/10 MRP319/-" | 24 Pairs=Box @ 184.37 = 4424.88 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 37 BEIGE 07/10 MRP319/-" vs PDF="1CG 37 BEIZE 7X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 5: Tally="AJ CG 48 N.BLUE/SKY 06/10 MRP319/-" | 24 Pairs=Box @ 184.37 = 4424.88 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 48 N.BLUE/SKY 06/10 MRP319/-" vs PDF="1CG 48 N.BLUE / SKY 6X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 6: Tally="AJ CG 48 N.BLUE/SKY 07/10 MRP319/-" | 24 Pairs=Box @ 184.37 = 4424.88 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 48 N.BLUE/SKY 07/10 MRP319/-" vs PDF="1CG 48 N.BLUE / SKY 7X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 7: Tally="AJ CG 62 BLACK 06/10 MRP319/-" | 24 Pairs=Box @ 184.39 = 4425.36 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 62 BLACK 06/10 MRP319/-" vs PDF="1CG 62 BLACK 6X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 8: Tally="AJ CG 62 F.GREEN 06/10 MRP319/-" | 24 Pairs=Box @ 184.39 = 4425.36 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 62 F.GREEN 06/10 MRP319/-" vs PDF="1CG 62 F.GREEN 6X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 9: Tally="AJ CPL 1001 ONION 05/08 MRP133/-" | 60 Pairs=Box @ 79.85 = 4791 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CPL 1001 ONION 05/08 MRP133/-" vs PDF="1CPL 1001 ONION SZ-5X8 (60)/J1"
+       -> PURCH_LED="GST Purchase"
+  OK Linked Sales SKIL-127 (12-12-2026 -> M/S.SHREE FOOTWEAR): Qty=312 (diff 0), Taxable=₹45628.57, Gross=₹47910 (vs Purch ₹46843, margin=₹1067)
+
+-------------------------------------------------------------------------
+PDF Inv: 1900433835 | Date: 09.12.2026 | File: 123 - 1900433835 - SF SKLM - 09-12-26.pdf [PURCHASES FOLDER (07-15 Dec)]
+  Ship-To: M/S.SHREE FOOTWEAR (GSTIN: 37AEBPP0086L1Z9, Code: 93087) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 9 CTN (sum=9), 258 PRS (sum=258), Taxable=43530.66 (sum=43530.66), IGST(5%)=2176.53, RO=-0.19, Grand=45707 | IRN:YES
+  TALLY Vch: #123 | Date: 12-12-2026 | Ref: "1900433835" | RefDate: 09-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SF 9 CTNS" | View: Invoice Voucher View | Optional: false
+  !! [1900433835 -> Vch 123] Date mismatch: Tally 12-12-2026 vs PDF 09.12.2026
+  ** [1900433835 -> Vch 123] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AEBPP0086L1Z9" (M/S.SHREE FOOTWEAR)
+  TALLY Ledgers: GST Purchase=-43530.66 | Input IGST=-2176.53 | Round Off -(+/-)=0.19 || PARTY=45707
+  !! Line 1: Tally="AJ ATL 591/86 04/07 MRP239/-" | 30 Pairs=Box @ 142.3 = 4269 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ ATL 591/86 04/07 MRP239/-" vs PDF="ATL 591/86 SZ-4X7-(30 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ CG 37 BROWN 07/10 MRP319/-" | 24 Pairs=Box @ 184.37 = 4424.88 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 37 BROWN 07/10 MRP319/-" vs PDF="1CG 37 BROWN 7X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ CG 48 N.BLUE/RED 07/10 MRP319/-" | 24 Pairs=Box @ 184.37 = 4424.88 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 48 N.BLUE/RED 07/10 MRP319/-" vs PDF="1CG 48 N.BLUE / RED 7X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 4: Tally="AJ PUG 8518/9 06/09 MRP296/-" | 60 Pairs=Box @ 176.2 = 10572 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ PUG 8518/9 06/09 MRP296/-" vs PDF="PUG 8518/9 SZ-6X9-(30PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 5: Tally="AJ PUL 9295/73 05/08 MRP274/-" | 30 Pairs=Box @ 163.1 = 4893 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ PUL 9295/73 05/08 MRP274/-" vs PDF="PUL 9295/73 SZ-5X8-(30PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 6: Tally="AJ PUL 9295/83 05/08 MRP274/-" | 60 Pairs=Box @ 163.1 = 9786 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ PUL 9295/83 05/08 MRP274/-" vs PDF="PUL 9295/83 SZ-5X8-(30PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 7: Tally="AJ PUL 9353/9 04/07 MRP289/-" | 30 Pairs=Box @ 172.03 = 5160.9 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ PUL 9353/9 04/07 MRP289/-" vs PDF="PUL 9353/9 SZ-4X7-(30PR)"
+       -> PURCH_LED="GST Purchase"
+  OK Linked Sales SKIL-124 (12-12-2026 -> M/S.SHREE FOOTWEAR): Qty=258 (diff 0), Taxable=₹43792.6, Gross=₹45982 (vs Purch ₹45707, margin=₹275)
+
+-------------------------------------------------------------------------
+PDF Inv: 1900433863 | Date: 09.12.2026 | File: 124 - 1900433863 - SF SKLM - 09-12-26.pdf [PURCHASES FOLDER (07-15 Dec)]
+  Ship-To: M/S.SHREE FOOTWEAR (GSTIN: 37AEBPP0086L1Z9, Code: 93087) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 3 CTN (sum=3), 90 PRS (sum=90), Taxable=16554.3 (sum=16554.3), IGST(5%)=827.72, RO=-0.02, Grand=17382 | IRN:YES
+  TALLY Vch: #124 | Date: 12-12-2026 | Ref: "1900433863" | RefDate: 09-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SF 3CTNS" | View: Invoice Voucher View | Optional: false
+  !! [1900433863 -> Vch 124] Date mismatch: Tally 12-12-2026 vs PDF 09.12.2026
+  ** [1900433863 -> Vch 124] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AEBPP0086L1Z9" (M/S.SHREE FOOTWEAR)
+  TALLY Ledgers: GST Purchase=-16554.3 | Input IGST=-827.72 | Round Off -(+/-)=0.02 || PARTY=17382
+  !! Line 1: Tally="AJ PUG 8468/0 06/10 MRP299/-" | 30 Pairs=Box @ 177.98 = 5339.4 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ PUG 8468/0 06/10 MRP299/-" vs PDF="PUG 8468/0 SZ-6X10-(30PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ PUG 8483/1 06/09 MRP329/-" | 30 Pairs=Box @ 195.84 = 5875.2 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ PUG 8483/1 06/09 MRP329/-" vs PDF="PUG 8483/1 SZ-6X9-(30PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ PUG 8511/1 07/10 MRP299/-" | 30 Pairs=Box @ 177.99 = 5339.7 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ PUG 8511/1 07/10 MRP299/-" vs PDF="PUG 8511/1 SZ-7X10-(30PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Linked Sales SKIL-125 (12-12-2026 -> M/S.SHREE FOOTWEAR): Qty=90 (diff 0), Taxable=₹16553.44, Gross=₹17381 (vs Purch ₹17382, margin=₹-1)
+
+-------------------------------------------------------------------------
+PDF Inv: 1900433970 | Date: 09.12.2026 | File: 125 - 1900433970 - SF SKLM - 09-12-26.pdf [PURCHASES FOLDER (07-15 Dec)]
+  Ship-To: M/S.SHREE FOOTWEAR (GSTIN: 37AEBPP0086L1Z9, Code: 93087) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 25 CTN (sum=25), 1260 PRS (sum=1260), Taxable=107914.2 (sum=107914.2), IGST(5%)=5395.71, RO=0.09, Grand=113310 | IRN:YES
+  TALLY Vch: #125 | Date: 12-12-2026 | Ref: "1900433970" | RefDate: 09-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SF 25 CTNS" | View: Invoice Voucher View | Optional: false
+  !! [1900433970 -> Vch 125] Date mismatch: Tally 12-12-2026 vs PDF 09.12.2026
+  ** [1900433970 -> Vch 125] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AEBPP0086L1Z9" (M/S.SHREE FOOTWEAR)
+  TALLY Ledgers: GST Purchase=-107914.2 | Input IGST=-5395.71 | Round Off -(+/-)=-0.09 || PARTY=113310
+  !! Line 1: Tally="AJ CUSHION 024 BEIGE 06/10 MRP146/-" | 240 Pairs=Box @ 86.92 = 20860.8 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BEIGE 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BEIZE SZ-6X10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" | 300 Pairs=Box @ 81.57 = 24471 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-04X05 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" | 480 Pairs=Box @ 86.92 = 41721.6 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-6X10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 4: Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" | 240 Pairs=Box @ 86.92 = 20860.8 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X9 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Linked Sales SKIL-126 (12-12-2026 -> M/S.SHREE FOOTWEAR): Qty=1260 (diff 0), Taxable=₹107895, Gross=₹113290 (vs Purch ₹113310, margin=₹-20)
+
+-------------------------------------------------------------------------
+PDF Inv: 1900434930 | Date: 14.12.2026 | File: 129 - 1900434930 - Delight VZM - 14-12-26.pdf [PURCHASES FOLDER (07-15 Dec)]
+  Ship-To: DELIGHT FOOT WEAR (GSTIN: 37AVCPK2090B1ZZ, Code: 93086) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 10 CTN (sum=10), 504 PRS (sum=504), Taxable=43165.68 (sum=43165.68), IGST(5%)=2158.28, RO=0.04, Grand=45324 | IRN:YES
+  TALLY Vch: #129 | Date: 16-12-2026 | Ref: "1900434930" | RefDate: 14-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "DELIGHT 10CTNS" | View: Invoice Voucher View | Optional: false
+  !! [1900434930 -> Vch 129] Date mismatch: Tally 16-12-2026 vs PDF 14.12.2026
+  ** [1900434930 -> Vch 129] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AVCPK2090B1ZZ" (DELIGHT FOOT WEAR)
+  TALLY Ledgers: GST Purchase=-43165.68 | Input IGST=-2158.28 | Round Off -(+/-)=-0.04 || PARTY=45324
+  ** [1900434930 -> Vch 129] Bill ref mismatch: "" (On Account, 45324) vs "1900434930"
+  !! Line 1: Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" | 120 Pairs=Box @ 81.57 = 9788.4 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-04X05 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" | 384 Pairs=Box @ 86.92 = 33377.28 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-6X10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Linked Sales SKIL-130 (16-12-2026 -> DELIGHT FOOT WEAR): Qty=504 (diff 0), Taxable=₹43158, Gross=₹45316 (vs Purch ₹45324, margin=₹-8)
+
+-------------------------------------------------------------------------
+PDF Inv: 1900435056 | Date: 15.12.2026 | File: 127 - 1900435056 - Sharvani VZAG - 15-12-26.pdf [PURCHASES FOLDER (07-15 Dec)]
+  Ship-To: SRI SHARVANI TRADERS (GSTIN: 37ARWPY2407N1ZR, Code: 93170) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 10 CTN (sum=10), 600 PRS (sum=600), Taxable=46110 (sum=46110), IGST(5%)=2305.5, RO=0, Grand=48415.5 | IRN:NO
+  TALLY Vch: #127 | Date: 15-12-2026 | Ref: "1900435056" | RefDate: 15-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SHARVANI 10CTNS" | View: Invoice Voucher View | Optional: false
+  ** [1900435056 -> Vch 127] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37ARWPY2407N1ZR" (SRI SHARVANI TRADERS)
+  TALLY Ledgers: GST Purchase=-46110 | Input IGST=-2305.5 | Round Off -(+/-)=-0.5 || PARTY=48416
+  !! [1900435056 -> Vch 127] GRAND TOTAL mismatch: Tally ₹48416 vs PDF ₹48415.5 (diff ₹0.5)
+  ** [1900435056 -> Vch 127] ROUND-OFF mismatch: Tally ₹0.5 vs PDF ₹0
+  ** [1900435056 -> Vch 127] Bill ref mismatch: "" (On Account, 48416) vs "1900435056"
+  !! Line 1: Tally="AJ CARINA/2 04 MRP128/-" | 120 Pairs=Box @ 76.85 = 9222 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CARINA/2 04 MRP128/-" vs PDF="1CARINA/2 (PVSK) SZ-4 (60)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ CARINA/2 05 MRP128/-" | 120 Pairs=Box @ 76.85 = 9222 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CARINA/2 05 MRP128/-" vs PDF="1CARINA/2 (PVSK) SZ-5 (60)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ CARINA/2 06 MRP128/-" | 120 Pairs=Box @ 76.85 = 9222 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CARINA/2 06 MRP128/-" vs PDF="1CARINA/2 (PVSK) SZ-6 (60)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 4: Tally="AJ CARINA/2 07 MRP128/-" | 120 Pairs=Box @ 76.85 = 9222 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CARINA/2 07 MRP128/-" vs PDF="1CARINA/2 (PVSK) SZ-7 (60)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 5: Tally="AJ CARINA/2 08 MRP128/-" | 120 Pairs=Box @ 76.85 = 9222 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CARINA/2 08 MRP128/-" vs PDF="1CARINA/2 (PVSK) SZ-8 (60)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Linked Sales SKIL-128 (15-12-2026 -> SRI SHARVANI TRADERS): Qty=600 (diff 0), Taxable=₹45712.5, Gross=₹47998 (vs Purch ₹48416, margin=₹-418)
+
+-------------------------------------------------------------------------
+PDF Inv: 1900435542 | Date: 16.12.2026 | File: Invoice for -SKIL LIFESTYLE - 2026-12-16T192731.007.PDF [ROOT (NEW 16-19 Dec)]
+  Ship-To: M/S.SHREE FOOTWEAR (GSTIN: 37AEBPP0086L1Z9, Code: 93087) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 10 CTN (sum=10), 360 PRS (sum=360), Taxable=76932 (sum=76932), IGST(5%)=3846.6, RO=0.4, Grand=80779 | IRN:YES
+  TALLY Vch: #128 | Date: 16-12-2026 | Ref: "1900435542" | RefDate: 16-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SF 10CTNS" | View: Invoice Voucher View | Optional: false
+  ** [1900435542 -> Vch 128] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AEBPP0086L1Z9" (M/S.SHREE FOOTWEAR)
+  TALLY Ledgers: GST Purchase=-76932 | Input IGST=-3846.6 | Round Off -(+/-)=-0.4 || PARTY=80779
+  ** [1900435542 -> Vch 128] Bill ref mismatch: "" (On Account, 80779) vs "1900435542"
+  !! Line 1: Tally="AJ AT 395/4 BRN 06/10 MRP359/-" | 180 Pairs=Box @ 213.7 = 38466 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ AT 395/4 BRN 06/10 MRP359/-" vs PDF="AT 395/4(BROWN) SZ-6X10 (36 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ AT 395/41 TAN 06/10 MRP359/-" | 180 Pairs=Box @ 213.7 = 38466 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ AT 395/41 TAN 06/10 MRP359/-" vs PDF="AT 395/41(TAN) SZ-6X10 (36 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Linked Sales SKIL-129 (16-12-2026 -> M/S.SHREE FOOTWEAR): Qty=360 (diff 0), Taxable=₹76927.5, Gross=₹80774 (vs Purch ₹80779, margin=₹-5)
+
+-------------------------------------------------------------------------
+PDF Inv: 1900436144 | Date: 17.12.2026 | File: Invoice for -SKIL LIFESTYLE - 2026-12-17T184153.113.PDF [ROOT (NEW 16-19 Dec)]
+  Ship-To: NANDINI FOOTWEAR (GSTIN: 37AYRPS9697L1ZU, Code: 93280) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 20 CTN (sum=20), 1068 PRS (sum=1068), Taxable=90153.96 (sum=90153.96), IGST(5%)=4507.71, RO=0.33, Grand=94662 | IRN:NO
+  ** [1900436144] PDF WARNING (Ajanta supplier typo): "1AJ CUSHION 024 BL + BZ SZ-10 (48)/B1" shows (48) in name but billed Pack=60 x 2 CTN = 120 PRS
+  TALLY Vch: #130 | Date: 17-12-2026 | Ref: "1900436144" | RefDate: 17-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "NANDINI 20 CTNS" | View: Invoice Voucher View | Optional: false
+  ** [1900436144 -> Vch 130] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AYRPS9697L1ZU" (NANDINI FOOTWEAR)
+  TALLY Ledgers: GST Purchase=-90153.96 | Input IGST=-4507.71 | Round Off -(+/-)=-0.33 || PARTY=94662
+  ** [1900436144 -> Vch 130] Bill ref mismatch: "" (On Account, 94662) vs "1900436144"
+  !! Line 1: Tally="AJ CUSHION 024 BEIGE 04/05 MRP137/-" | 120 Pairs=Box @ 81.57 = 9788.4 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BEIGE 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BEIZE SZ-04X05 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ CUSHION 024 BLB 10 MRP146/-" | 120 Pairs=Box @ 86.92 = 10430.4 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 10 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ CUSHION 024 BLB 05 MRP137/-" | 60 Pairs=Box @ 81.57 = 4894.2 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 05 MRP137/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-5 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 4: Tally="AJ CUSHION 024 BLB 06/09 MRP146/-" | 240 Pairs=Box @ 86.92 = 20860.8 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 06/09 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-6X9 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 5: Tally="AJ CUSHION 024 BLUE 10 MRP146/-" | 48 Pairs=Box @ 86.92 = 4172.16 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 10 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 6: Tally="AJ CUSHION 024 BLUE 04 MRP137/-" | 60 Pairs=Box @ 81.57 = 4894.2 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 04 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-4 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 7: Tally="AJ CUSHION 024 BLUE 05 MRP137/-" | 60 Pairs=Box @ 81.57 = 4894.2 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-5 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 8: Tally="AJ CUSHION 024 BLUE 06 MRP146/-" | 96 Pairs=Box @ 86.92 = 8344.32 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 9: Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" | 48 Pairs=Box @ 86.92 = 4172.16 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X9 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 10: Tally="AJ CUSHION 024 BLUE 07 MRP146/-" | 48 Pairs=Box @ 86.92 = 4172.16 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 07 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-7 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 11: Tally="AJ CUSHION 024 BLUE 08 MRP146/-" | 48 Pairs=Box @ 86.92 = 4172.16 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 08 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-8 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 12: Tally="AJ CARINA/2 PINK 04/07 MRP131/-" | 60 Pairs=Box @ 77.99 = 4679.4 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CARINA/2 PINK 04/07 MRP131/-" vs PDF="1CARINA/2 (PINK) SZ-4X7 (60)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 13: Tally="AJ CARINA/2 SKY 04/07 MRP131/-" | 60 Pairs=Box @ 77.99 = 4679.4 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CARINA/2 SKY 04/07 MRP131/-" vs PDF="1CARINA/2 (SKY) SZ-4X7 (60)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Linked Sales SKIL-131 (17-12-2026 -> NANDINI FOOTWEAR): Qty=1068 (diff 0), Taxable=₹90137.25, Gross=₹94644 (vs Purch ₹94662, margin=₹-18)
+
+-------------------------------------------------------------------------
+PDF Inv: 1900436281 | Date: 18.12.2026 | File: Invoice for -SKIL LIFESTYLE (2).PDF [ROOT (NEW 16-19 Dec)]
+  Ship-To: SRI SHARVANI TRADERS (GSTIN: 37ARWPY2407N1ZR, Code: 93170) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 40 CTN (sum=40), 2088 PRS (sum=2088), Taxable=176994.96 (sum=176994.96), IGST(5%)=8849.74, RO=0.3, Grand=185845 | IRN:YES
+  TALLY Vch: #131 | Date: 18-12-2026 | Ref: "1900436281" | RefDate: 18-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SHARVANI 40CTNS" | View: Invoice Voucher View | Optional: false
+  ** [1900436281 -> Vch 131] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37ARWPY2407N1ZR" (SRI SHARVANI TRADERS)
+  TALLY Ledgers: GST Purchase=-176994.96 | Input IGST=-8849.74 | Round Off -(+/-)=-0.3 || PARTY=185845
+  ** [1900436281 -> Vch 131] Bill ref mismatch: "" (On Account, 185845) vs "1900436281"
+  !! Line 1: Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" | 180 Pairs=Box @ 81.57 = 14682.6 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-04X05 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" | 144 Pairs=Box @ 86.92 = 12516.48 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-6X10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ CUSHION 024 BLUE 02/05 MRP137/-" | 180 Pairs=Box @ 81.57 = 14682.6 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 02/05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-02X05 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 4: Tally="AJ CUSHION 024 BLUE 04/05 MRP137/-" | 480 Pairs=Box @ 81.57 = 39153.6 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-04X05 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 5: Tally="AJ CUSHION 024 BLUE 10 MRP146/-" | 48 Pairs=Box @ 86.92 = 4172.16 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 10 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 6: Tally="AJ CUSHION 024 BLUE 06 MRP146/-" | 144 Pairs=Box @ 86.92 = 12516.48 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 7: Tally="AJ CUSHION 024 BLUE 06/10 MRP146/-" | 480 Pairs=Box @ 86.92 = 41721.6 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 8: Tally="AJ CUSHION 024 BLUE 06/08 MRP146/-" | 192 Pairs=Box @ 86.92 = 16688.64 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/08 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X8 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 9: Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" | 192 Pairs=Box @ 86.92 = 16688.64 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X9 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 10: Tally="AJ CUSHION 024 BLUE 07 MRP146/-" | 48 Pairs=Box @ 86.92 = 4172.16 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 07 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-7 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  ii No linked Sales voucher yet in Tally for ref 1900436281
+
+-------------------------------------------------------------------------
+PDF Inv: 1900436337 | Date: 18.12.2026 | File: Invoice for -SKIL LIFESTYLE (3).PDF [ROOT (NEW 16-19 Dec)]
+  Ship-To: DELIGHT FOOT WEAR (GSTIN: 37AVCPK2090B1ZZ, Code: 93086) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 6 CTN (sum=6), 144 PRS (sum=144), Taxable=26660.64 (sum=26660.64), IGST(5%)=1333.03, RO=0.33, Grand=27994 | IRN:NO
+  TALLY Vch: #132 | Date: 18-12-2026 | Ref: "1900436337" | RefDate: 18-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "DELIGHT 6CTNS" | View: Invoice Voucher View | Optional: false
+  ** [1900436337 -> Vch 132] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AVCPK2090B1ZZ" (DELIGHT FOOT WEAR)
+  TALLY Ledgers: GST Purchase=-26660.64 | Input IGST=-1333.03 | Round Off -(+/-)=-0.33 || PARTY=27994
+  ** [1900436337 -> Vch 132] Bill ref mismatch: "" (On Account, 27994) vs "1900436337"
+  !! Line 1: Tally="AJ CG 37 BLK-BGE-MHD 06/09 MRP321/-" | 24 Pairs=Box @ 185.53 = 4452.72 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 37 BLK-BGE-MHD 06/09 MRP321/-" vs PDF="1CG 37( A ) BLACK/BEIZE/MEHENDI 6X9#(24"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ CG 37 BLK-YLW-MHD 06/10 MRP321/-" | 24 Pairs=Box @ 185.53 = 4452.72 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 37 BLK-YLW-MHD 06/10 MRP321/-" vs PDF="1CG 37( A ) BLK/YELLOW/MEHENDI 6X10#(24"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ CG 40 N.BLUE 07/10 MRP319/-" | 24 Pairs=Box @ 184.37 = 4424.88 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 40 N.BLUE 07/10 MRP319/-" vs PDF="1CG 40 N.BLUE 7X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 4: Tally="AJ CG 48 DP.SKY 06/10 MRP319/-" | 24 Pairs=Box @ 184.37 = 4424.88 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 48 DP.SKY 06/10 MRP319/-" vs PDF="1CG 48 (A) DP.SKY 6X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 5: Tally="AJ CG 50 MOSS GREEN 06/10 MRP290/-" | 24 Pairs=Box @ 184.37 = 4424.88 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 50 MOSS GREEN 06/10 MRP290/-" vs PDF="1CG 50 MOSS GREEN 6X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 6: Tally="AJ CG 59 N.BLUE 06/10 MRP323/-" | 24 Pairs=Box @ 186.69 = 4480.56 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 59 N.BLUE 06/10 MRP323/-" vs PDF="1CG 59 N.BLUE 6X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  ii No linked Sales voucher yet in Tally for ref 1900436337
+
+-------------------------------------------------------------------------
+PDF Inv: 1900436376 | Date: 18.12.2026 | File: Invoice for -SKIL LIFESTYLE (4).PDF [ROOT (NEW 16-19 Dec)]
+  Ship-To: DELIGHT FOOT WEAR (GSTIN: 37AVCPK2090B1ZZ, Code: 93086) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 2 CTN (sum=2), 66 PRS (sum=66), Taxable=11946.78 (sum=11946.78), IGST(5%)=597.34, RO=-0.12, Grand=12544 | IRN:NO
+  TALLY Vch: #133 | Date: 18-12-2026 | Ref: "1900436376" | RefDate: 18-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "DELIGHT 2CTNS" | View: Invoice Voucher View | Optional: false
+  ** [1900436376 -> Vch 133] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AVCPK2090B1ZZ" (DELIGHT FOOT WEAR)
+  TALLY Ledgers: GST Purchase=-11946.78 | Input IGST=-597.34 | Round Off -(+/-)=0.12 || PARTY=12544
+  ** [1900436376 -> Vch 133] Bill ref mismatch: "" (On Account, 12544) vs "1900436376"
+  !! Line 1: Tally="AJ CG 21020/73 06/09 MRP300/-" | 36 Pairs=Box @ 178.58 = 6428.88 | HSN(M:640411, V:640411) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 21020/73 06/09 MRP300/-" vs PDF="CG 21028/73 SZ-6X9-(36 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ PUG 8500/9 06/10 MRP309/-" | 30 Pairs=Box @ 183.93 = 5517.9 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ PUG 8500/9 06/10 MRP309/-" vs PDF="PUG 8500/9 SZ-6X10-(30PR)"
+       -> PURCH_LED="GST Purchase"
+  ii No linked Sales voucher yet in Tally for ref 1900436376
+
+-------------------------------------------------------------------------
+PDF Inv: 1900436416 | Date: 18.12.2026 | File: Invoice for -SKIL LIFESTYLE (5).PDF [ROOT (NEW 16-19 Dec)]
+  Ship-To: DELIGHT FOOT WEAR (GSTIN: 37AVCPK2090B1ZZ, Code: 93086) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 11 CTN (sum=11), 372 PRS (sum=372), Taxable=67945.02 (sum=67945.02), IGST(5%)=3397.25, RO=-0.27, Grand=71342 | IRN:NO
+  ii [1900436416] PDF INFO: Model "AT 358" has multiple HSNs from Ajanta: 640419, 640220
+  TALLY Vch: #134 | Date: 18-12-2026 | Ref: "1900436416" | RefDate: 18-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "DELIGHT 11CTNS" | View: Invoice Voucher View | Optional: false
+  ** [1900436416 -> Vch 134] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AVCPK2090B1ZZ" (DELIGHT FOOT WEAR)
+  TALLY Ledgers: GST Purchase=-67945.02 | Input IGST=-3397.25 | Round Off -(+/-)=0.27 || PARTY=71342
+  ** [1900436416 -> Vch 134] Bill ref mismatch: "" (On Account, 71342) vs "1900436416"
+  !! Line 1: Tally="AJ AT 358/8 06/10 MRP397/-" | 36 Pairs=Box @ 236.31 = 8507.16 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ AT 358/8 06/10 MRP397/-" vs PDF="AT 358/8 SZ-6X10-(36PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ AT 358/73 06/09 MRP401/-" | 36 Pairs=Box @ 238.7 = 8593.2 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ AT 358/73 06/09 MRP401/-" vs PDF="AT 358/73 SZ-6X9-(36PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ AT 378/9 06/09 MRP267/-" | 36 Pairs=Box @ 158.94 = 5721.84 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ AT 378/9 06/09 MRP267/-" vs PDF="AT 378/9 SZ-6X9-(36 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 4: Tally="AJ AT 378/8 06/10 MRP267/-" | 36 Pairs=Box @ 158.94 = 5721.84 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ AT 378/8 06/10 MRP267/-" vs PDF="AT 378/8 SZ-6X10-(36 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 5: Tally="AJ CG 21028M/9 06/10 MRP259/-" | 36 Pairs=Box @ 154.17 = 5550.12 | HSN(M:640411, V:640411) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 21028M/9 06/10 MRP259/-" vs PDF="CG 21028M/9 SZ-6X10-(36 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 6: Tally="AJ CG 40 BEIGE 06/10 MRP319/-" | 24 Pairs=Box @ 184.37 = 4424.88 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CG 40 BEIGE 06/10 MRP319/-" vs PDF="1CG 40 BEIZE 6X10#(24 PR)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 7: Tally="AJ CK 127/9 06/10 MRP291/-" | 36 Pairs=Box @ 173.22 = 6235.92 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CK 127/9 06/10 MRP291/-" vs PDF="CK 127/9 SZ-6X10-(36 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 8: Tally="AJ CK 127/8 06/10 MRP289/-" | 36 Pairs=Box @ 172.03 = 6193.08 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CK 127/8 06/10 MRP289/-" vs PDF="CK 127/8 SZ-6X10-(36 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 9: Tally="AJ CK 127/73 06/10 MRP289/-" | 36 Pairs=Box @ 172.03 = 6193.08 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CK 127/73 06/10 MRP289/-" vs PDF="CK 127/73 SZ-6X10-(36 PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 10: Tally="AJ PUG 8500/73 06/10 MRP309/-" | 30 Pairs=Box @ 183.93 = 5517.9 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> HSN_MASTER="640220" (src:As per Company/Stock Group) vs PDF="640419"
+       -> HSN_VCH="640220" vs PDF="640419"
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ PUG 8500/73 06/10 MRP309/-" vs PDF="PUG 8500/73 SZ-6X10-(30PR)"
+       -> PURCH_LED="GST Purchase"
+  !! Line 11: Tally="AJ PUG 8518/9 06/09 MRP296/-" | 30 Pairs=Box @ 176.2 = 5286 | HSN(M:640419, V:640419) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ PUG 8518/9 06/09 MRP296/-" vs PDF="PUG 8518/9 SZ-6X9-(30PR)"
+       -> PURCH_LED="GST Purchase"
+  ii No linked Sales voucher yet in Tally for ref 1900436416
+
+-------------------------------------------------------------------------
+PDF Inv: 1900436423 | Date: 18.12.2026 | File: Invoice for -SKIL LIFESTYLE (6).PDF [ROOT (NEW 16-19 Dec)]
+  Ship-To: SRI SHARVANI TRADERS (GSTIN: 37ARWPY2407N1ZR, Code: 93170) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 27 CTN (sum=27), 1392 PRS (sum=1392), Taxable=118424.64 (sum=118424.64), IGST(5%)=5921.23, RO=0.13, Grand=124346 | IRN:NO
+  TALLY Vch: #135 | Date: 18-12-2026 | Ref: "1900436423" | RefDate: 18-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SHARVANI 27CTNS" | View: Invoice Voucher View | Optional: false
+  ** [1900436423 -> Vch 135] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37ARWPY2407N1ZR" (SRI SHARVANI TRADERS)
+  TALLY Ledgers: GST Purchase=-118424.64 | Input IGST=-5921.23 | Round Off -(+/-)=-0.13 || PARTY=124346
+  ** [1900436423 -> Vch 135] Bill ref mismatch: "" (On Account, 124346) vs "1900436423"
+  !! Line 1: Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" | 120 Pairs=Box @ 81.57 = 9788.4 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-04X05 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" | 96 Pairs=Box @ 86.92 = 8344.32 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-6X10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ CUSHION 024 BLUE 02/05 MRP137/-" | 120 Pairs=Box @ 81.57 = 9788.4 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 02/05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-02X05 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 4: Tally="AJ CUSHION 024 BLUE 06 MRP146/-" | 96 Pairs=Box @ 86.92 = 8344.32 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 5: Tally="AJ CUSHION 024 BLUE 06/10 MRP146/-" | 384 Pairs=Box @ 86.92 = 33377.28 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 6: Tally="AJ CUSHION 024 BLUE 06/08 MRP146/-" | 192 Pairs=Box @ 86.92 = 16688.64 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/08 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X8 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 7: Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" | 144 Pairs=Box @ 86.92 = 12516.48 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X9 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 8: Tally="AJ CUSHION 024 BLUE 04/05 MRP137/-" | 240 Pairs=Box @ 81.57 = 19576.8 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-04X05 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  ii No linked Sales voucher yet in Tally for ref 1900436423
+
+-------------------------------------------------------------------------
+PDF Inv: 1900436441 | Date: 19.12.2026 | File: Invoice for -SKIL LIFESTYLE.PDF [ROOT (NEW 16-19 Dec)]
+  Ship-To: SRI SHARVANI TRADERS (GSTIN: 37ARWPY2407N1ZR, Code: 93170) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 47 CTN (sum=47), 2472 PRS (sum=2472), Taxable=208229.04 (sum=208229.04), IGST(5%)=10411.46, RO=0, Grand=218640.5 | IRN:YES
+  TALLY Vch: #136 | Date: 19-12-2026 | Ref: "1900436441" | RefDate: 19-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SHARVANI 47CTNS" | View: Invoice Voucher View | Optional: false
+  ** [1900436441 -> Vch 136] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37ARWPY2407N1ZR" (SRI SHARVANI TRADERS)
+  TALLY Ledgers: GST Purchase=-208229.04 | Input IGST=-10411.46 | Round Off -(+/-)=-0.5 || PARTY=218641
+  !! [1900436441 -> Vch 136] GRAND TOTAL mismatch: Tally ₹218641 vs PDF ₹218640.5 (diff ₹0.5)
+  ** [1900436441 -> Vch 136] ROUND-OFF mismatch: Tally ₹0.5 vs PDF ₹0
+  ** [1900436441 -> Vch 136] Bill ref mismatch: "" (On Account, 218641) vs "1900436441"
+  !! Line 1: Tally="AJ CUSHION 024 BLUE 04/05 MRP137/-" | 480 Pairs=Box @ 81.57 = 39153.6 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-04X05 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ CUSHION 024 BLUE 10 MRP146/-" | 48 Pairs=Box @ 86.92 = 4172.16 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 10 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 3: Tally="AJ CUSHION 024 BLUE 05 MRP137/-" | 360 Pairs=Box @ 81.57 = 29365.2 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-5 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 4: Tally="AJ CUSHION 024 BLUE 06/10 MRP146/-" | 96 Pairs=Box @ 86.92 = 8344.32 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 5: Tally="AJ CUSHION 024 BLUE 06/08 MRP146/-" | 528 Pairs=Box @ 86.92 = 45893.76 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/08 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X8 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 6: Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" | 576 Pairs=Box @ 86.92 = 50065.92 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X9 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 7: Tally="AJ CUSHION 024 BLUE 07 MRP146/-" | 144 Pairs=Box @ 86.92 = 12516.48 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLUE 07 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-7 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 8: Tally="AJ CARINA/2 PINK 05/08 MRP131/-" | 120 Pairs=Box @ 77.99 = 9358.8 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CARINA/2 PINK 05/08 MRP131/-" vs PDF="1CARINA/2 (PINK) SZ-5X8 (60)/J1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 9: Tally="AJ CARINA/2 SKY 05/08 MRP131/-" | 120 Pairs=Box @ 77.99 = 9358.8 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CARINA/2 SKY 05/08 MRP131/-" vs PDF="1CARINA/2 (SKY) SZ-5X8 (60)/J1"
+       -> PURCH_LED="GST Purchase"
+  ii No linked Sales voucher yet in Tally for ref 1900436441
+
+-------------------------------------------------------------------------
+PDF Inv: 1900436442 | Date: 19.12.2026 | File: Invoice for -SKIL LIFESTYLE (1).PDF [ROOT (NEW 16-19 Dec)]
+  Ship-To: SRI LAXMI NARASIMHA AGENCIES (GSTIN: 37KBKPS2557F1Z2, Code: 93237) | Bill-To GSTIN: 37AFZFS2777J1ZV
+  PDF Totals: 13 CTN (sum=13), 660 PRS (sum=660), Taxable=56404.2 (sum=56404.2), IGST(5%)=2820.21, RO=-0.41, Grand=59224 | IRN:NO
+  TALLY Vch: #137 | Date: 19-12-2026 | Ref: "1900436442" | RefDate: 19-12-2026 | Party: "Ajanta Shoes India Pvt. Ltd." (GSTIN: 19AAECB6793N1ZV) | PoS: "Andhra Pradesh" | State: "West Bengal" | Consignee: "SKIL LIFESTYLE LLP" (37AFZFS2777J1ZV)
+  TALLY Narration: "SLNA 13CTNS" | View: Invoice Voucher View | Optional: false
+  ** [1900436442 -> Vch 137] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37KBKPS2557F1Z2" (SRI LAXMI NARASIMHA AGENCIES)
+  TALLY Ledgers: GST Purchase=-56404.2 | Input IGST=-2820.21 | Round Off -(+/-)=0.41 || PARTY=59224
+  ** [1900436442 -> Vch 137] Bill ref mismatch: "" (On Account, 59224) vs "1900436442"
+  !! Line 1: Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" | 180 Pairs=Box @ 81.57 = 14682.6 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-04X05 (60)/B1"
+       -> PURCH_LED="GST Purchase"
+  !! Line 2: Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" | 480 Pairs=Box @ 86.92 = 41721.6 | HSN(M:640220, V:640220) GST:0% | Godown:Main Location
+       -> GST_MASTER=0% (expected 5%)
+       -> NAME_DIFF Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-6X10 (48)/B1"
+       -> PURCH_LED="GST Purchase"
+  ii No linked Sales voucher yet in Tally for ref 1900436442
+
+=========================================================================
+PART 2: GENERAL TALLY ACCOUNTING AUDIT (ALL 374 VOUCHERS, 50 LEDGERS, 741 ITEMS)
+=========================================================================
+
+--- 2A. VOUCHER SUMMARY ---
+By Type: {"Payment":43,"Receipt":29,"Purchase":137,"Sales":131,"Debit Note":17,"Credit Note":17}
+Cancelled: 0 | Optional: 0 | Deleted: 0
+
+--- 2B. DOUBLE-ENTRY BALANCE & DATE CHECKS ---
+Unbalanced active vouchers: 0 | Zero-amount: 0
+
+--- 2C. VOUCHER NUMBERING GAPS & DUPLICATES ---
+  Payment: 43 vchs, range 1..45, GAPS: 34, 35
+  Receipt: 29 vchs, range 1..29 (contiguous)
+  Purchase: 137 vchs, range 1..137 (contiguous)
+  Sales: 131 vchs, range 1..131 (contiguous)
+  Debit Note: 17 vchs, range 1..17 (contiguous)
+  Credit Note: 17 vchs, range 1..17 (contiguous)
+
+--- 2D. DUPLICATE & MISSING REFERENCES ---
+Missing Ref counts: Purchase=0, Sales=0
+
+--- 2E. 2-STEP LEDGER CLOSING BALANCE VERIFICATION ---
+  [Ledger | Parent | Tally Open | Sum Dr | Sum Cr | Calc Close | Tally Close | Status]
+  OK | Union Bank Current A/c (Bank Accounts) | Op:0.00 | Dr:4446426.00 | Cr:4171922.65 | Calc:274503.35 Dr | Tally:274503.35 Dr
+  OK | Sahil Kumar Capital A/c (Capital Account) | Op:0.00 | Dr:0.00 | Cr:100000.00 | Calc:100000.00 Cr | Tally:100000.00 Cr
+  OK | Sisinti Lokanatha Patro Capital A/c (Capital Account) | Op:0.00 | Dr:0.00 | Cr:100000.00 | Calc:100000.00 Cr | Tally:100000.00 Cr
+  OK | Input CGST (Current Assets) | Op:0.00 | Dr:675.00 | Cr:0.00 | Calc:675.00 Dr | Tally:675.00 Dr
+  OK | Input IGST (Current Assets) | Op:0.00 | Dr:417938.05 | Cr:27296.22 | Calc:390641.83 Dr | Tally:390641.83 Dr
+  OK | Input SGST (Current Assets) | Op:0.00 | Dr:675.00 | Cr:0.00 | Calc:675.00 Dr | Tally:675.00 Dr
+  OK | Cash Discount Received (Direct Incomes) | Op:0.00 | Dr:0.00 | Cr:182292.86 | Calc:182292.86 Cr | Tally:182292.86 Cr
+  OK | Incentive Received (Direct Incomes) | Op:0.00 | Dr:0.00 | Cr:358985.72 | Calc:358985.72 Cr | Tally:358985.72 Cr
+  OK | Rate Difference Received (Direct Incomes) | Op:0.00 | Dr:0.00 | Cr:4645.67 | Calc:4645.67 Cr | Tally:4645.67 Cr
+  OK | Output CGST (Duties & Taxes) | Op:0.00 | Dr:14238.90 | Cr:135356.01 | Calc:121117.11 Cr | Tally:121117.11 Cr
+  OK | Output IGST (Duties & Taxes) | Op:0.00 | Dr:0.00 | Cr:119702.32 | Calc:119702.32 Cr | Tally:119702.32 Cr
+  OK | Output SGST (Duties & Taxes) | Op:0.00 | Dr:2102.90 | Cr:135356.01 | Calc:133253.11 Cr | Tally:133253.11 Cr
+  OK | CA Professional Expenses (Indirect Expenses) | Op:0.00 | Dr:22100.00 | Cr:0.00 | Calc:22100.00 Dr | Tally:22100.00 Dr
+  OK | Cash Discount Allowed (Indirect Expenses) | Op:0.00 | Dr:198589.06 | Cr:0.00 | Calc:198589.06 Dr | Tally:198589.06 Dr
+  OK | Eastern Power Electricity Charges (Indirect Expenses) | Op:0.00 | Dr:1770.65 | Cr:0.00 | Calc:1770.65 Dr | Tally:1770.65 Dr
+  OK | Marketing Expenses (Indirect Expenses) | Op:0.00 | Dr:1000.00 | Cr:0.00 | Calc:1000.00 Dr | Tally:1000.00 Dr
+  OK | Nakkina Ravi Kumar Salary A/c (Indirect Expenses) | Op:0.00 | Dr:40000.00 | Cr:0.00 | Calc:40000.00 Dr | Tally:40000.00 Dr
+  OK | Office Rent A/c (Indirect Expenses) | Op:0.00 | Dr:37500.00 | Cr:0.00 | Calc:37500.00 Dr | Tally:37500.00 Dr
+  OK | Partner Renumeration - Sahil Kumar (Indirect Expenses) | Op:0.00 | Dr:90000.00 | Cr:0.00 | Calc:90000.00 Dr | Tally:90000.00 Dr
+  OK | Round Off -(+/-) (Indirect Expenses) | Op:0.00 | Dr:36.35 | Cr:28.70 | Calc:7.65 Dr | Tally:7.65 Dr
+  OK | Sadar Exp (Indirect Expenses) | Op:0.00 | Dr:30.00 | Cr:0.00 | Calc:30.00 Dr | Tally:30.00 Dr
+  OK | Uday Singh Sekhawat Salary (Indirect Expenses) | Op:0.00 | Dr:14686.00 | Cr:0.00 | Calc:14686.00 Dr | Tally:14686.00 Dr
+  !! MISMATCH | Profit & Loss A/c (Primary) | Op:0.00 | Dr:0.00 | Cr:0.00 | Calc:0.00 | Tally:198974.73 Cr DIFF=-198974.73
+  OK | GST Purchase (Purchase Accounts) | Op:0.00 | Dr:8358762.22 | Cr:0.00 | Calc:8358762.22 Dr | Tally:8358762.22 Dr
+  OK | GST Sales (Sales Accounts) | Op:0.00 | Dr:57115.50 | Cr:7808274.44 | Calc:7751158.94 Cr | Tally:7751158.94 Cr
+  OK | Ajanta Shoes India Pvt. Ltd. (Sundry Creditors) | Op:0.00 | Dr:3563220.47 | Cr:6916954.50 | Calc:3353734.03 Cr | Tally:3353734.03 Cr
+  OK | Cubix Footcare (Sundry Creditors) | Op:0.00 | Dr:0.00 | Cr:704144.00 | Calc:704144.00 Cr | Tally:704144.00 Cr
+  OK | XPANIA FOOTCARE LLP (Sundry Creditors) | Op:0.00 | Dr:500000.00 | Cr:1155609.00 | Calc:655609.00 Cr | Tally:655609.00 Cr
+  OK | ALAKA SHOES (Sundry Debtors) | Op:0.00 | Dr:561751.00 | Cr:400000.00 | Calc:161751.00 Dr | Tally:161751.00 Dr
+  OK | DELIGHT FOOT WEAR (Sundry Debtors) | Op:0.00 | Dr:414007.00 | Cr:216135.00 | Calc:197872.00 Dr | Tally:197872.00 Dr
+  OK | FAMOUS FOOT WEAR (Sundry Debtors) | Op:0.00 | Dr:313266.00 | Cr:65029.00 | Calc:248237.00 Dr | Tally:248237.00 Dr
+  OK | JYOTHI FOOT WEAR (Sundry Debtors) | Op:0.00 | Dr:510478.00 | Cr:128845.00 | Calc:381633.00 Dr | Tally:381633.00 Dr
+  OK | K G N FOOTWARE (Sundry Debtors) | Op:0.00 | Dr:369804.00 | Cr:207721.00 | Calc:162083.00 Dr | Tally:162083.00 Dr [MULTI: Receipt#18(03-11-2026,4 lines)]
+  OK | M/S SRI BRUNDABAN ENTERPRISES, MALKANGIRI (Sundry Debtors) | Op:0.00 | Dr:100402.00 | Cr:4781.00 | Calc:95621.00 Dr | Tally:95621.00 Dr
+  OK | M/s Sri Brundabana Enterprises, Rayagada (Sundry Debtors) | Op:0.00 | Dr:1423172.00 | Cr:1436215.00 | Calc:13043.00 Cr | Tally:13043.00 Cr
+  OK | M/S SUSHILA BOOT HOUSE (Sundry Debtors) | Op:0.00 | Dr:170306.00 | Cr:150000.00 | Calc:20306.00 Dr | Tally:20306.00 Dr
+  OK | M/S. RAJAN TRADERS (Sundry Debtors) | Op:0.00 | Dr:110382.00 | Cr:80000.00 | Calc:30382.00 Dr | Tally:30382.00 Dr
+  OK | M/S.SHREE FOOTWEAR (Sundry Debtors) | Op:0.00 | Dr:2176212.00 | Cr:1118884.00 | Calc:1057328.00 Dr | Tally:1057328.00 Dr
+  OK | MAHAVIR SHOE HOUSE (Sundry Debtors) | Op:0.00 | Dr:408993.00 | Cr:408993.00 | Calc:0.00 | Tally:0.00
+  OK | MK ENTERPRISES, RENGALI (Sundry Debtors) | Op:0.00 | Dr:148739.00 | Cr:0.00 | Calc:148739.00 Dr | Tally:148739.00 Dr
+  OK | NANDINI FOOTWEAR (Sundry Debtors) | Op:0.00 | Dr:94644.00 | Cr:0.00 | Calc:94644.00 Dr | Tally:94644.00 Dr
+  OK | SALIM KHAN KGN, RAJAM (Sundry Debtors) | Op:0.00 | Dr:50000.00 | Cr:50000.00 | Calc:0.00 | Tally:0.00
+  OK | SHREE ADITYA FOOT FASHION (Sundry Debtors) | Op:0.00 | Dr:110672.00 | Cr:0.00 | Calc:110672.00 Dr | Tally:110672.00 Dr
+  OK | SRI LAKSHMI GAYATRI CHAPPELS (Sundry Debtors) | Op:0.00 | Dr:473090.00 | Cr:0.00 | Calc:473090.00 Dr | Tally:473090.00 Dr
+  OK | SRI LAXMI NARASIMHA AGENCIES (Sundry Debtors) | Op:0.00 | Dr:105159.00 | Cr:0.00 | Calc:105159.00 Dr | Tally:105159.00 Dr
+  OK | SRI SHARVANI TRADERS (Sundry Debtors) | Op:0.00 | Dr:806036.00 | Cr:238383.00 | Calc:567653.00 Dr | Tally:567653.00 Dr
+  OK | SRI VENKATESWARA FOOTWEAR AND GENERAL (Sundry Debtors) | Op:0.00 | Dr:104784.00 | Cr:0.00 | Calc:104784.00 Dr | Tally:104784.00 Dr
+  OK | VENKATESWARA TRADERS - PARAMOUNT FOOTWEAR (Sundry Debtors) | Op:0.00 | Dr:206791.00 | Cr:0.00 | Calc:206791.00 Dr | Tally:206791.00 Dr
+Ledger closing balance mismatches: 1
+
+--- 2F. ABNORMAL LEDGER BALANCES & GSTIN / STATE TYPO CHECKS ---
+  ** DEBTOR WITH CR (ADVANCE) BALANCE: M/s Sri Brundabana Enterprises, Rayagada = ₹13043.00 Cr
+  ** MISSING GSTIN: SALIM KHAN KGN, RAJAM (Sundry Debtors, RegType: Unregistered/Consumer, State: Andhra Pradesh)
+
+--- 2G. GST AUDIT ON ALL PURCHASE, SALES, DEBIT NOTE & CREDIT NOTE VOUCHERS ---
+  [DN/CN] 08-12-2026 Debit Note  #15  | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:51966.66 Tax:2598.34 (5%) | Gross:54565.00 | Narr:"Being Slab Discount received for Nov Month."
+  [DN/CN] 08-12-2026 Debit Note  #16  | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:65478.10 Tax:3273.90 (5%) | Gross:68752.00 | Narr:"Being received for 3.78% Retail Discount"
+  [DN/CN] 14-12-2026 Debit Note  #17  | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:51967.00 Tax:2598.36 (5%) | Gross:54565.36 | Narr:"Being received for 3% missing CD for Nov month"
+  [DN/CN] 16-12-2026 Credit Note #15  | M/S.SHREE FOOTWEAR           | Ref:- | Base:29413.00 Tax:0.00 (0%) | Gross:29413.00 | Narr:"Being 5% Cash Discount allowed on taxable value of November Ajanta sales invoices (SKIL-080, SKIL-089, SKIL-099, SKIL-103 to SKIL-108, SKIL-111 to SKIL-113) dt. 12-11-2026 to 30-11-2026 amounting to Rs. 5,88,260.36."
+  [DN/CN] 16-12-2026 Credit Note #16  | M/s Sri Brundabana Enterpris | Ref:- | Base:15777.00 Tax:0.00 (0%) | Gross:15777.00 | Narr:"Being 5% Cash Discount allowed on taxable value of November sales invoices (SKIL-090, SKIL-092, SKIL-096) dt. 19-11-2026 amounting to Rs. 3,15,531.11."
+  [DN/CN] 17-12-2026 Credit Note #17  | SRI SHARVANI TRADERS         | Ref:- | Base:38383.00 Tax:0.00 (0%) | Gross:38383.00 | Narr:"Being 5% Cash Discount allowed on taxable value of sales invoices (SKIL-040, SKIL-042, SKIL-043, SKIL-047, SKIL-072, SKIL-078, SKIL-083, SKIL-084, SKIL-128) dt. 28-09-2026 to 15-12-2026 amounting to Rs. 7,67,654.01."
+  [DN/CN] 02-11-2026 Debit Note  #10  | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:223.81 Tax:11.19 (5%) | Gross:235.00 | Narr:"Being rate difference rebate received from Ajanta Shoes on September 2026 purchases (invoices 1900412399 to 1900416912) as per Ajanta Credit Note #160007394 dt 02.11.2026."
+  [DN/CN] 02-11-2026 Debit Note  #11  | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:1780.00 Tax:89.00 (5%) | Gross:1869.00 | Narr:"Being rate difference rebate received from Ajanta Shoes on October 2026 purchases (invoices 1900422215 to 1900424231) as per Ajanta Credit Note #160007395 dt 02.11.2026."
+  [DN/CN] 13-11-2026 Credit Note #9   | JYOTHI FOOT WEAR             | Ref:- | Base:3726.00 Tax:0.00 (0%) | Gross:3726.00 | Narr:"Being 5% Cash Discount allowed on taxable value of sales invoice #SKIL-041 dt. 28-09-2026 amounting to Rs. 74,523.00."
+  [DN/CN] 17-11-2026 Credit Note #10  | M/S.SHREE FOOTWEAR           | Ref:- | Base:6434.00 Tax:0.00 (0%) | Gross:6434.00 | Narr:"Being 5% Cash Discount allowed on taxable value of October sales invoices (SKIL-057, SKIL-070, SKIL-073, SKIL-074, SKIL-075, SKIL-076) dt. 31-10-2026 amounting to Rs. 1,28,672.07."
+  [DN/CN] 17-11-2026 Credit Note #11  | M/s Sri Brundabana Enterpris | Ref:- | Base:4974.00 Tax:0.00 (0%) | Gross:4974.00 | Narr:"Being 5% Cash Discount allowed on taxable value of October sales invoices (SKIL-059 to SKIL-061) dt. 26-10-2026 amounting to Rs. 99,478.78."
+  [DN/CN] 17-11-2026 Credit Note #12  | M/S SRI BRUNDABAN ENTERPRISE | Ref:- | Base:4781.00 Tax:0.00 (0%) | Gross:4781.00 | Narr:"Being 5% Cash Discount allowed on taxable value of September sales invoices (SKIL-048, SKIL-050, SKIL-052) dt. 30-09-2026 amounting to Rs. 95,621.23."
+  [DN/CN] 18-11-2026 Debit Note  #12  | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:56318.10 Tax:2815.90 (5%) | Gross:59134.00 | Narr:"Being 3.78% Retail Scheme discount received from Ajanta Shoes on October 2026 purchases (HW+FTW Retail Scheme) as per Ajanta Credit Note #160007483 dt 13.11.2026."
+  [DN/CN] 23-11-2026 Debit Note  #13  | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:35207.62 Tax:1760.38 (5%) | Gross:36968.00 | Narr:"160007955"
+  [DN/CN] 25-11-2026 Debit Note  #14  | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:44696.55 Tax:2234.83 (5%) | Gross:46931.38 | Narr:"Ajanta Credit Note #160008017 ? 3% Cash Discount Credit Note Month of Oct'26"
+  [DN/CN] 26-11-2026 Credit Note #13  | FAMOUS FOOT WEAR             | Ref:- | Base:1858.00 Tax:0.00 (0%) | Gross:1858.00 | Narr:"Being 3% CD given on taxable amount of 65,029/-"
+  [DN/CN] 26-11-2026 Credit Note #14  | JYOTHI FOOT WEAR             | Ref:- | Base:2410.00 Tax:0.00 (0%) | Gross:2410.00 | Narr:"Being 5% CD given on SKIL-024 to 026 and SKIL-030 taxable amount"
+  [DN/CN] 01-10-2026 Credit Note #5   | M/s Sri Brundabana Enterpris | Ref:- | Base:4984.09 Tax:0.00 (0%) | Gross:4984.00 | Narr:"Being 5% Cash Discount allowed on taxable value of September sales invoices (SKIL-038, SKIL-039, SKIL-044 to 046) dt. 27-09-2026 to 29-09-2026 amounting to Rs. 99,682.08."
+  [DN/CN] 01-10-2026 Credit Note #6   | M/S.SHREE FOOTWEAR           | Ref:- | Base:6498.04 Tax:0.00 (0%) | Gross:6498.00 | Narr:"Being 5% Cash Discount allowed on taxable value of September sales invoices (SKIL-031 to 034, SKIL-036, SKIL-037, SKIL-049, SKIL-051, SKIL-053) dt. 16-09-2026 to 30-09-2026 amounting to Rs. 1,29,961.23."
+  [DN/CN] 12-10-2026 Debit Note  #8   | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:19170.48 Tax:958.52 (5%) | Gross:20129.00 | Narr:"Being slab discount received from Ajanta Shoes for September 2026 (Non-Bengal HW+FTW Slab Scheme) as per Ajanta Credit Note #160006436 dt 12.10.2026."
+  [DN/CN] 16-10-2026 Debit Note  #9   | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:29919.68 Tax:1495.98 (5%) | Gross:31415.66 | Narr:"Being 3% Cash Discount received from Ajanta Shoes on September 2026 purchases as per Ajanta Credit Note #160007004 dt 16.10.2026."
+  [DN/CN] 23-10-2026 Credit Note #7   | MAHAVIR SHOE HOUSE           | Ref:- | Base:19475.00 Tax:0.00 (0%) | Gross:19475.00 | Narr:"Being Credit Note issued to MAHAVIR SHOE HOUSE towards 5% Cash Discount on total value of sales invoices (SKIL-035 dt. 19-09-2026 & SKIL-054 dt. 08-10-2026) amounting to Rs. 4,08,993.00."
+  [DN/CN] 31-10-2026 Credit Note #8   | DELIGHT FOOT WEAR            | Ref:1900423838 | Base:57115.50 Tax:2855.80 (5%) | Gross:59971.00 | Narr:"DELIGHT CANCELLED 13 CTNs"
+  [DN/CN] 16-09-2026 Debit Note  #1   | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:24501.90 Tax:1225.10 (5%) | Gross:25727.00 | Narr:"Being discount received from Ajanta Shoes towards Non-Bengal Scratch Coupon Scheme for August 2026 as per credit note #160005179 dt 16.09.2026."
+  [DN/CN] 16-09-2026 Debit Note  #2   | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:35763.92 Tax:1788.20 (5%) | Gross:37552.12 | Narr:"Being 3% Cash Discount received from Ajanta Shoes on August 2026 purchases as per credit note #160005126 dt 16.09.2026."
+  [DN/CN] 16-09-2026 Debit Note  #3   | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:43710.48 Tax:2185.52 (5%) | Gross:45896.00 | Narr:"Being 3.78% Retail Scheme discount received from Ajanta Shoes on August 2026 purchases as per credit note #160005123 dt 16.09.2026."
+  [DN/CN] 16-09-2026 Debit Note  #4   | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:2641.86 Tax:132.09 (5%) | Gross:2773.95 | Narr:"Being rate difference rebate received from Ajanta Shoes on article UL 979E/CH+M (invoices 1900405893 & 1900402693) as per credit note #160005127 dt 16.09.2026."
+  [DN/CN] 19-09-2026 Credit Note #1   | K G N FOOTWARE               | Ref:- | Base:5420.66 Tax:0.00 (0%) | Gross:5421.00 | Narr:"Being Credit Note issued to K G N FOOTWARE towards 5% Cash Discount on total value of August sales invoices (SKIL-004 to SKIL-006)."
+  [DN/CN] 22-09-2026 Credit Note #2   | M/S.SHREE FOOTWEAR           | Ref:- | Base:26538.97 Tax:0.00 (0%) | Gross:26539.00 | Narr:"Being Credit Note issued to M/S.SHREE FOOTWEAR towards 5% Cash Discount on total value of August sales invoices (SKIL-011 to SKIL-020)."
+  [DN/CN] 30-09-2026 Credit Note #3   | DELIGHT FOOT WEAR            | Ref:- | Base:7436.30 Tax:0.00 (0%) | Gross:7436.00 | Narr:"Being Commercial Credit Note issued to DELIGHT FOOT WEAR towards 5% Cash Discount on taxable value of August sales invoice #SKIL-002 dt 12.08.2026 as per settlement agreement."
+  [DN/CN] 30-09-2026 Credit Note #4   | M/s Sri Brundabana Enterpris | Ref:- | Base:20480.00 Tax:0.00 (0%) | Gross:20480.00 | Narr:"Being Credit Note issued to M/s Sri Brundabana Enterprises towards 5% Cash Discount on taxable value of August invoices (SKIL-001, SKIL-003, SKIL-007 to 010, SKIL-021, SKIL-022)."
+  [DN/CN] 30-09-2026 Debit Note  #5   | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:37699.05 Tax:1884.95 (5%) | Gross:39584.00 | Narr:"Being 3.78% Retail Scheme discount received from Ajanta Shoes on September 2026 purchases as per credit note #160005610 dt 30.09.2026."
+  [DN/CN] 30-09-2026 Debit Note  #6   | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:24933.33 Tax:1246.67 (5%) | Gross:26180.00 | Narr:"Being scheme discount received from Ajanta Shoes for September 2026 as per credit note #160005580 dt 30.09.2026."
+  [DN/CN] 30-09-2026 Debit Note  #7   | Ajanta Shoes India Pvt. Ltd. | Ref:- | Base:19945.71 Tax:997.29 (5%) | Gross:20943.00 | Narr:"Being Cash Discount received from Ajanta Shoes on September 2026 purchases as per credit note #160005562 dt 30.09.2026."
+GST / Tax-head / rate issues flagged: 0
+
+--- 2H. STOCK ITEM MASTER AUDIT (HSN, GST, UNITS, DUPLICATES, NEGATIVE STOCK) ---
+HSN Distribution across 741 items: {"640199":6,"640220":350,"640299":192,"640411":8,"640419":185}
+Missing HSN items: 0
+Invalid HSN format items: 0
+Non-5% GST items: 740
+  !! GST=0%: "AJ 313/23 FUSIA 04/08 MRP499/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ ANOMA 02 CYAN 05/07 MRP155/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640220, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ ANOMA 17 F.GREEN 05/07 MRP155/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640220, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 303/1 06/10 MRP211/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640199, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 303/1 10 MRP211/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 317/0 BL+GR 06/09 MRP397/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640220, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 343/8 06/10 MRP195/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 357/73 06/10 MRP236/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640199, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 357/9 06/10 MRP236/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640199, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 358/73 06/09 MRP401/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640220, Taxability: , CloseQty: 36)
+  !! GST=0%: "AJ AT 358/73 OLIVE 06/10 MRP397/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640220, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 358/8 06/10 MRP397/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 36)
+  !! GST=0%: "AJ AT 378/8 06/10 MRP267/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 36)
+  !! GST=0%: "AJ AT 378/8 GREY 06/10 MRP267/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 378/9 06/09 MRP267/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 36)
+  !! GST=0%: "AJ AT 378/9 06/10 MRP259/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 379/73 OLV 06/10 MRP229/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 379/8 GREY 06/09 MRP229/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 379/8 GREY 06/10 MRP229/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 379/9 06/10 MRP229/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 386/1 06/10 MRP304/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 386/8 06/10 MRP295/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640220, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 386/9 06/10 MRP295/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 395/41 TAN 06/10 MRP359/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 395/4 BRN 06/10 MRP359/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 397/73 06/10 MRP289/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 397/9 06/10 MRP289/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ AT 8460/1 BLK 06/10 MRP305/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ ATL 379/86 03/08 MRP226/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  !! GST=0%: "AJ ATL 576/9 04/07 MRP242/-" (Group: AJANTA SHOES (INDIA) PRIVATE LIMITED, HSN: 640419, Taxability: , CloseQty: 0)
+  ... and 710 more
+Near-duplicate stock item names (same alphanumeric key): 0
+Negative closing stock items: 0
+Positive closing stock items: 32
+  (From 18-19 Dec new Purchases not yet billed out: 32 | OLDER leftover stock: 0)
+Models with >1 HSN across variants: 5
+  ii MODEL "AJ AT": {"640199":3,"640220":4,"640419":18}
+  ii MODEL "AJ CG": {"640220":71,"640411":4,"640419":6}
+  ii MODEL "AJ CS": {"640411":4,"640419":4}
+  ii MODEL "AJ PG": {"640199":3,"640419":2}
+  ii MODEL "AJ PUG": {"640220":1,"640419":73}
+
+Stock Groups config:
+  Group "AJANTA SHOES (INDIA) PRIVATE LIMITED" (parent: Primary) | HSN: "640220" (src:Specify Details Here) | GST: 5% (Taxable, src:Specify Details Here)
+  Group "CUBIX FOOTCARE" (parent: Primary) | HSN: "640299" (src:Specify Details Here) | GST: 5% (Taxable, src:Specify Details Here)
+  Group "XPANIA FOOTCARE LLP" (parent: Primary) | HSN: "640299" (src:Specify Details Here) | GST: 5% (Taxable, src:Specify Details Here)
+
+--- 2I. ALL PURCHASES <-> SALES BACK-TO-BACK RECONCILIATION ---
+  ** SOLD BELOW PURCHASE: Ref "1900402692" | P#4 (12-08-2026) ₹52441 vs S#SKIL-004 (12-08-2026) ₹52432 | Diff: ₹-9 (K G N FOOTWARE)
+  ** SOLD BELOW PURCHASE: Ref "1900402693" | P#5 (12-08-2026) ₹56045 vs S#SKIL-005 (12-08-2026) ₹55796 | Diff: ₹-249 (K G N FOOTWARE)
+  ** SOLD BELOW PURCHASE: Ref "1900402797" | P#7 (12-08-2026) ₹84269 vs S#SKIL-007 (12-08-2026) ₹84051 | Diff: ₹-218 (M/s Sri Brundabana Enterprises, Rayagada)
+  ** SOLD BELOW PURCHASE: Ref "1900404091" | P#11 (13-08-2026) ₹70996 vs S#SKIL-011 (13-08-2026) ₹70660 | Diff: ₹-336 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900404784" | P#13 (17-08-2026) ₹156024 vs S#SKIL-013 (17-08-2026) ₹155995 | Diff: ₹-29 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900405148" | P#15 (19-08-2026) ₹53717 vs S#SKIL-015 (19-08-2026) ₹53715 | Diff: ₹-2 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900405158" | P#17 (19-08-2026) ₹33922 vs S#SKIL-017 (19-08-2026) ₹33840 | Diff: ₹-82 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900405361" | P#18 (20-08-2026) ₹14742 vs S#SKIL-018 (20-08-2026) ₹14737 | Diff: ₹-5 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900405893" | P#19 (21-08-2026) ₹75569 vs S#SKIL-019 (21-08-2026) ₹74216 | Diff: ₹-1353 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900410889" | P#24 (11-09-2026) ₹22894 vs S#SKIL-024 (11-09-2026) ₹22890 | Diff: ₹-4 (JYOTHI FOOT WEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900410890" | P#27 (11-09-2026) ₹53438 vs S#SKIL-027 (11-09-2026) ₹53430 | Diff: ₹-8 (K G N FOOTWARE)
+  ** SOLD BELOW PURCHASE: Ref "1900410928" | P#25 (11-09-2026) ₹18857 vs S#SKIL-025 (11-09-2026) ₹18855 | Diff: ₹-2 (JYOTHI FOOT WEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900410971" | P#29 (11-09-2026) ₹34146 vs S#SKIL-029 (11-09-2026) ₹34144 | Diff: ₹-2 (K G N FOOTWARE)
+  ** SOLD BELOW PURCHASE: Ref "1900416574" | P#41 (28-09-2026) ₹78264 vs S#SKIL-041 (28-09-2026) ₹78249 | Diff: ₹-15 (JYOTHI FOOT WEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900416575" | P#40 (28-09-2026) ₹302019 vs S#SKIL-040 (28-09-2026) ₹301964 | Diff: ₹-55 (SRI SHARVANI TRADERS)
+  ** SOLD BELOW PURCHASE: Ref "1900417275" | P#47 (29-09-2026) ₹43808 vs S#SKIL-047 (29-09-2026) ₹43801 | Diff: ₹-7 (SRI SHARVANI TRADERS)
+  ** SOLD BELOW PURCHASE: Ref "1900423284" | P#67 (30-10-2026) ₹315751 vs S#SKIL-067 (30-10-2026) ₹315696 | Diff: ₹-55 (SRI LAKSHMI GAYATRI CHAPPELS)
+  ** SOLD BELOW PURCHASE: Ref "1900423490" | P#68 (31-10-2026) ₹81128 vs S#SKIL-068 (31-10-2026) ₹81114 | Diff: ₹-14 (K G N FOOTWARE)
+  ** SOLD BELOW PURCHASE: Ref "1900423507" | P#69 (31-10-2026) ₹10278 vs S#SKIL-069 (31-10-2026) ₹10275 | Diff: ₹-3 (K G N FOOTWARE)
+  ** SOLD BELOW PURCHASE: Ref "1900423667" | P#70 (31-10-2026) ₹36562 vs S#SKIL-070 (31-10-2026) ₹36556 | Diff: ₹-6 (M/S.SHREE FOOTWEAR)
+  !! QTY MISMATCH: Ref "1900423838" | P#71 (672) vs S#SKIL-078,SKIL-071 (1344) | P₹59983 S₹119942
+  ** SOLD BELOW PURCHASE: Ref "1900424102" | P#72 (31-10-2026) ₹145323 vs S#SKIL-072 (31-10-2026) ₹145300 | Diff: ₹-23 (SRI SHARVANI TRADERS)
+  ** SOLD BELOW PURCHASE: Ref "1900426119" | P#78 (12-11-2026) ₹118027 vs S#SKIL-079 (12-11-2026) ₹118001 | Diff: ₹-26 (JYOTHI FOOT WEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900426120" | P#79 (12-11-2026) ₹54086 vs S#SKIL-080 (12-11-2026) ₹54076 | Diff: ₹-10 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900426153" | P#80 (12-11-2026) ₹41990 vs S#SKIL-081 (12-11-2026) ₹41858 | Diff: ₹-132 (SRI LAXMI NARASIMHA AGENCIES)
+  ** SOLD BELOW PURCHASE: Ref "1900426475" | P#82 (13-11-2026) ₹34456 vs S#SKIL-083 (13-11-2026) ₹34448 | Diff: ₹-8 (SRI SHARVANI TRADERS)
+  ** SOLD BELOW PURCHASE: Ref "1900427149" | P#83 (16-11-2026) ₹82223 vs S#SKIL-084 (16-11-2026) ₹82202 | Diff: ₹-21 (SRI SHARVANI TRADERS)
+  ** SOLD BELOW PURCHASE: Ref "1900427150" | P#85 (16-11-2026) ₹50463 vs S#SKIL-086 (16-11-2026) ₹50454 | Diff: ₹-9 (JYOTHI FOOT WEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900427151" | P#84 (16-11-2026) ₹54086 vs S#SKIL-085 (16-11-2026) ₹54076 | Diff: ₹-10 (SRI LAXMI NARASIMHA AGENCIES)
+  ** SOLD BELOW PURCHASE: Ref "1900428077" | P#87 (19-11-2026) ₹20122 vs S#SKIL-088 (19-11-2026) ₹19951 | Diff: ₹-171 (K G N FOOTWARE)
+  ** SOLD BELOW PURCHASE: Ref "1900428078" | P#88 (19-11-2026) ₹30183 vs S#SKIL-089 (19-11-2026) ₹29926 | Diff: ₹-257 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900428080" | P#94 (19-11-2026) ₹72573 vs S#SKIL-095 (19-11-2026) ₹72518 | Diff: ₹-55 (DELIGHT FOOT WEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900428134" | P#91 (19-11-2026) ₹33095 vs S#SKIL-092 (19-11-2026) ₹33093 | Diff: ₹-2 (M/s Sri Brundabana Enterprises, Rayagada)
+  ** SOLD BELOW PURCHASE: Ref "1900428206" | P#92 (19-11-2026) ₹17974 vs S#SKIL-093 (19-11-2026) ₹17929 | Diff: ₹-45 (DELIGHT FOOT WEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900428997" | P#96 (23-11-2026) ₹9542 vs S#SKIL-097 (23-11-2026) ₹9540 | Diff: ₹-2 (SRI VENKATESWARA FOOTWEAR AND GENERAL)
+  ** SOLD BELOW PURCHASE: Ref "1900429136" | P#98 (23-11-2026) ₹97016 vs S#SKIL-099 (23-11-2026) ₹97008 | Diff: ₹-8 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900429137" | P#97 (23-11-2026) ₹50601 vs S#SKIL-098 (23-11-2026) ₹49598 | Diff: ₹-1003 (SRI VENKATESWARA FOOTWEAR AND GENERAL)
+  ** SOLD BELOW PURCHASE: Ref "1900429263" | P#99 (23-11-2026) ₹32182 vs S#SKIL-100 (23-11-2026) ₹32176 | Diff: ₹-6 (SRI VENKATESWARA FOOTWEAR AND GENERAL)
+  ** SOLD BELOW PURCHASE: Ref "1900429264" | P#101 (23-11-2026) ₹59983 vs S#SKIL-102 (23-11-2026) ₹59971 | Diff: ₹-12 (DELIGHT FOOT WEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900429266" | P#100 (23-11-2026) ₹120891 vs S#SKIL-101 (23-11-2026) ₹120866 | Diff: ₹-25 (JYOTHI FOOT WEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900430187" | P#104 (26-11-2026) ₹46082 vs S#SKIL-103 (26-11-2026) ₹46073 | Diff: ₹-9 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900430267" | P#105 (26-11-2026) ₹20256 vs S#SKIL-104 (26-11-2026) ₹20250 | Diff: ₹-6 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900430385" | P#106 (26-11-2026) ₹72367 vs S#SKIL-105 (26-11-2026) ₹72354 | Diff: ₹-13 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900431416" | P#109 (28-11-2026) ₹92332 vs S#SKIL-110 (28-11-2026) ₹92312 | Diff: ₹-20 (JYOTHI FOOT WEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900433445" | P#115 (07-12-2026) ₹18769 vs S#SKIL-116 (07-12-2026) ₹18727 | Diff: ₹-42 (M/s Sri Brundabana Enterprises, Rayagada)
+  ** SOLD BELOW PURCHASE: Ref "1900433970" | P#125 (12-12-2026) ₹113310 vs S#SKIL-126 (12-12-2026) ₹113290 | Diff: ₹-20 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900434930" | P#129 (16-12-2026) ₹45324 vs S#SKIL-130 (16-12-2026) ₹45316 | Diff: ₹-8 (DELIGHT FOOT WEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900435056" | P#127 (15-12-2026) ₹48416 vs S#SKIL-128 (15-12-2026) ₹47998 | Diff: ₹-418 (SRI SHARVANI TRADERS)
+  ** SOLD BELOW PURCHASE: Ref "1900435542" | P#128 (16-12-2026) ₹80779 vs S#SKIL-129 (16-12-2026) ₹80774 | Diff: ₹-5 (M/S.SHREE FOOTWEAR)
+  ** SOLD BELOW PURCHASE: Ref "1900436144" | P#130 (17-12-2026) ₹94662 vs S#SKIL-131 (17-12-2026) ₹94644 | Diff: ₹-18 (NANDINI FOOTWEAR)
+  ** UNSOLD PURCHASE: Ref "1900436281" | #131 (18-12-2026) | Ajanta Shoes India Pvt. Ltd. | Qty:2088 | ₹185845
+  ** UNSOLD PURCHASE: Ref "1900436337" | #132 (18-12-2026) | Ajanta Shoes India Pvt. Ltd. | Qty:144 | ₹27994
+  ** UNSOLD PURCHASE: Ref "1900436376" | #133 (18-12-2026) | Ajanta Shoes India Pvt. Ltd. | Qty:66 | ₹12544
+  ** UNSOLD PURCHASE: Ref "1900436416" | #134 (18-12-2026) | Ajanta Shoes India Pvt. Ltd. | Qty:372 | ₹71342
+  ** UNSOLD PURCHASE: Ref "1900436423" | #135 (18-12-2026) | Ajanta Shoes India Pvt. Ltd. | Qty:1392 | ₹124346
+  ** UNSOLD PURCHASE: Ref "1900436441" | #136 (19-12-2026) | Ajanta Shoes India Pvt. Ltd. | Qty:2472 | ₹218641
+  ** UNSOLD PURCHASE: Ref "1900436442" | #137 (19-12-2026) | Ajanta Shoes India Pvt. Ltd. | Qty:660 | ₹59224
+Back-to-back summary: Unsold Purchases=7 | Sales w/o Purchase Ref=0 | Qty Mismatches=1 | Sold Below Purchase (>₹1)=49
+
+--- 2J. AJANTA STATEMENT (01-10 to 16-12-2026) VS TALLY ---
+Tally Ajanta balance as of 16-12-2026: ₹2559136.03 Cr (Ajanta Statement 16-12-2026: ₹2,478,357.53 Dr) -> DIFF = ₹80778.5
+Tally Ajanta balance as of 19-12-2026: ₹3353734.03 Cr (Tally Ledger Closing: ₹3353734.03)
+Ajanta entries after 16-12-2026 (8):
+  17-12-2026 | Purchase #130 | Ref: 1900436144 | 94662.00
+  18-12-2026 | Purchase #131 | Ref: 1900436281 | 185845.00
+  18-12-2026 | Purchase #132 | Ref: 1900436337 | 27994.00
+  18-12-2026 | Purchase #133 | Ref: 1900436376 | 12544.00
+  18-12-2026 | Purchase #134 | Ref: 1900436416 | 71342.00
+  18-12-2026 | Purchase #135 | Ref: 1900436423 | 124346.00
+  19-12-2026 | Purchase #136 | Ref: 1900436441 | 218641.00
+  19-12-2026 | Purchase #137 | Ref: 1900436442 | 59224.00
+Ajanta Statement docs (01-10 to 16-12): 77 unique | Potentially missing in Tally: 4
+  ?? Stmt Doc check: 30.10.2026 | 1900423285 | RV
+  ?? Stmt Doc check: 08.12.2026 | 160008270 | DG
+  ?? Stmt Doc check: 08.12.2026 | 160008321 | DG
+  ?? Stmt Doc check: 14.12.2026 | 160008338 | DG
+
+=========================================================================
+SUMMARY OF PART 1 AJANTA ISSUES (153 items):
+=========================================================================
+ - [1900433445 -> Vch 115] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "21ADKPC5405A1ZI" (M/S SRI BRUNDABAN ENTERPRISES)
+ - [1900433445 -> Vch 115] Bill ref mismatch: "" (On Account, 18769) vs "1900433445"
+ - [1900433445 -> Vch 115] Line "AJ DIVA 108 S.GREEN 04/07 MRP122/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ DIVA 108 S.GREEN 04/07 MRP122/-" vs PDF="1DIVA 108 S.GREEN SZ-4X7 (60)/J1" | PURCH_LED="GST Purchase"
+ - [1900433445 -> Vch 115] Line "AJ TOPZ 101 06/09 MRP149/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ TOPZ 101 06/09 MRP149/-" vs PDF="1TOPZ 101 BLUE SZ-6X9-(48-PR)/B1" | PURCH_LED="GST Purchase"
+ - [1900433445 -> Vch 115] Line "AJ TOPZ 101 04/05 MRP139/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ TOPZ 101 04/05 MRP139/-" vs PDF="1TOPZ 101 SZ SZ-4X5-(60-PR)/B1" | PURCH_LED="GST Purchase"
+ - [1900433445 -> Vch 115] Line "AJ TOPZ 101 06/10 MRP149/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ TOPZ 101 06/10 MRP149/-" vs PDF="1TOPZ 101 SZ SZ-6X10-(48-PR)/B1" | PURCH_LED="GST Purchase"
+ - [1900433445 -> Sales SKIL-116] Sale BELOW Purchase or Qty mismatch! Sale ₹18727 (216 prs) vs Purch ₹18769 (216 prs), diff ₹-42
+ - [1900433465 -> Vch 117] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "21ADKPC5405A1ZI" (M/S SRI BRUNDABAN ENTERPRISES)
+ - [1900433465 -> Vch 117] Bill ref mismatch: "" (On Account, 5982) vs "1900433465"
+ - [1900433465 -> Vch 117] Line "AJ CG 21051/1 06/09 MRP319/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 21051/1 06/09 MRP319/-" vs PDF="CG 21051/1 SZ-6X9-(30 PR)" | PURCH_LED="GST Purchase"
+ - [1900433465 -> Sales SKIL-118] Sale BELOW Purchase or Qty mismatch! Sale ₹5981 (30 prs) vs Purch ₹5982 (30 prs), diff ₹-1
+ - [1900433494 -> Vch 116] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "21ADKPC5405A1ZI" (M/S SRI BRUNDABAN ENTERPRISES)
+ - [1900433494 -> Vch 116] Bill ref mismatch: "" (On Account, 17689) vs "1900433494"
+ - [1900433494 -> Vch 116] Line "AJ ATL 591/86 04/07 MRP239/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ ATL 591/86 04/07 MRP239/-" vs PDF="ATL 591/86 SZ-4X7-(30 PR)" | PURCH_LED="GST Purchase"
+ - [1900433494 -> Vch 116] Line "AJ ATL 591/80 04/07 MRP239/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ ATL 591/80 04/07 MRP239/-" vs PDF="ATL 591/80 SZ-4X7-(30 PR)" | PURCH_LED="GST Purchase"
+ - [1900433494 -> Vch 116] Line "AJ SG 449/6 WHITE-TEAL 06/10 MRP599/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ SG 449/6 WHITE-TEAL 06/10 MRP599/-" vs PDF="SG 449/6 WHITE+TEAL (6X10)" | PURCH_LED="GST Purchase"
+ - [1900433803 -> Vch 126] Date mismatch: Tally 12-12-2026 vs PDF 09.12.2026
+ - [1900433803 -> Vch 126] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AEBPP0086L1Z9" (M/S.SHREE FOOTWEAR)
+ - [1900433803 -> Vch 126] Bill ref mismatch: "" (On Account, 46843) vs "1900433803"
+ - [1900433803 -> Vch 126] Line "AJ CEL 1023 S.GRN 05/07 MRP123/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CEL 1023 S.GRN 05/07 MRP123/-" vs PDF="1CEL 1023 S.GREEN SZ-5X7 (60)/J1" | PURCH_LED="GST Purchase"
+ - [1900433803 -> Vch 126] Line "AJ CG 37 BLACK 06/10 MRP319/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 37 BLACK 06/10 MRP319/-" vs PDF="1CG 37( A ) BLACK/BEIZE/MEHENDI 6X10#(24" | PURCH_LED="GST Purchase"
+ - [1900433803 -> Vch 126] Line "AJ CG 37 AQUA 06/10 MRP321/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 37 AQUA 06/10 MRP321/-" vs PDF="1CG 37 AQUA 6X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900433803 -> Vch 126] Line "AJ CG 37 BEIGE 07/10 MRP319/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 37 BEIGE 07/10 MRP319/-" vs PDF="1CG 37 BEIZE 7X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900433803 -> Vch 126] Line "AJ CG 48 N.BLUE/SKY 06/10 MRP319/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 48 N.BLUE/SKY 06/10 MRP319/-" vs PDF="1CG 48 N.BLUE / SKY 6X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900433803 -> Vch 126] Line "AJ CG 48 N.BLUE/SKY 07/10 MRP319/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 48 N.BLUE/SKY 07/10 MRP319/-" vs PDF="1CG 48 N.BLUE / SKY 7X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900433803 -> Vch 126] Line "AJ CG 62 BLACK 06/10 MRP319/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 62 BLACK 06/10 MRP319/-" vs PDF="1CG 62 BLACK 6X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900433803 -> Vch 126] Line "AJ CG 62 F.GREEN 06/10 MRP319/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 62 F.GREEN 06/10 MRP319/-" vs PDF="1CG 62 F.GREEN 6X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900433803 -> Vch 126] Line "AJ CPL 1001 ONION 05/08 MRP133/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CPL 1001 ONION 05/08 MRP133/-" vs PDF="1CPL 1001 ONION SZ-5X8 (60)/J1" | PURCH_LED="GST Purchase"
+ - [1900433835 -> Vch 123] Date mismatch: Tally 12-12-2026 vs PDF 09.12.2026
+ - [1900433835 -> Vch 123] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AEBPP0086L1Z9" (M/S.SHREE FOOTWEAR)
+ - [1900433835 -> Vch 123] Line "AJ ATL 591/86 04/07 MRP239/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ ATL 591/86 04/07 MRP239/-" vs PDF="ATL 591/86 SZ-4X7-(30 PR)" | PURCH_LED="GST Purchase"
+ - [1900433835 -> Vch 123] Line "AJ CG 37 BROWN 07/10 MRP319/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 37 BROWN 07/10 MRP319/-" vs PDF="1CG 37 BROWN 7X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900433835 -> Vch 123] Line "AJ CG 48 N.BLUE/RED 07/10 MRP319/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 48 N.BLUE/RED 07/10 MRP319/-" vs PDF="1CG 48 N.BLUE / RED 7X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900433835 -> Vch 123] Line "AJ PUG 8518/9 06/09 MRP296/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ PUG 8518/9 06/09 MRP296/-" vs PDF="PUG 8518/9 SZ-6X9-(30PR)" | PURCH_LED="GST Purchase"
+ - [1900433835 -> Vch 123] Line "AJ PUL 9295/73 05/08 MRP274/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ PUL 9295/73 05/08 MRP274/-" vs PDF="PUL 9295/73 SZ-5X8-(30PR)" | PURCH_LED="GST Purchase"
+ - [1900433835 -> Vch 123] Line "AJ PUL 9295/83 05/08 MRP274/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ PUL 9295/83 05/08 MRP274/-" vs PDF="PUL 9295/83 SZ-5X8-(30PR)" | PURCH_LED="GST Purchase"
+ - [1900433835 -> Vch 123] Line "AJ PUL 9353/9 04/07 MRP289/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ PUL 9353/9 04/07 MRP289/-" vs PDF="PUL 9353/9 SZ-4X7-(30PR)" | PURCH_LED="GST Purchase"
+ - [1900433863 -> Vch 124] Date mismatch: Tally 12-12-2026 vs PDF 09.12.2026
+ - [1900433863 -> Vch 124] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AEBPP0086L1Z9" (M/S.SHREE FOOTWEAR)
+ - [1900433863 -> Vch 124] Line "AJ PUG 8468/0 06/10 MRP299/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ PUG 8468/0 06/10 MRP299/-" vs PDF="PUG 8468/0 SZ-6X10-(30PR)" | PURCH_LED="GST Purchase"
+ - [1900433863 -> Vch 124] Line "AJ PUG 8483/1 06/09 MRP329/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ PUG 8483/1 06/09 MRP329/-" vs PDF="PUG 8483/1 SZ-6X9-(30PR)" | PURCH_LED="GST Purchase"
+ - [1900433863 -> Vch 124] Line "AJ PUG 8511/1 07/10 MRP299/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ PUG 8511/1 07/10 MRP299/-" vs PDF="PUG 8511/1 SZ-7X10-(30PR)" | PURCH_LED="GST Purchase"
+ - [1900433863 -> Sales SKIL-125] Sale BELOW Purchase or Qty mismatch! Sale ₹17381 (90 prs) vs Purch ₹17382 (90 prs), diff ₹-1
+ - [1900433970 -> Vch 125] Date mismatch: Tally 12-12-2026 vs PDF 09.12.2026
+ - [1900433970 -> Vch 125] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AEBPP0086L1Z9" (M/S.SHREE FOOTWEAR)
+ - [1900433970 -> Vch 125] Line "AJ CUSHION 024 BEIGE 06/10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BEIGE 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BEIZE SZ-6X10 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900433970 -> Vch 125] Line "AJ CUSHION 024 BLB 04/05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-04X05 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900433970 -> Vch 125] Line "AJ CUSHION 024 BLB 06/10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-6X10 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900433970 -> Vch 125] Line "AJ CUSHION 024 BLUE 06/09 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X9 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900433970 -> Sales SKIL-126] Sale BELOW Purchase or Qty mismatch! Sale ₹113290 (1260 prs) vs Purch ₹113310 (1260 prs), diff ₹-20
+ - [1900434930 -> Vch 129] Date mismatch: Tally 16-12-2026 vs PDF 14.12.2026
+ - [1900434930 -> Vch 129] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AVCPK2090B1ZZ" (DELIGHT FOOT WEAR)
+ - [1900434930 -> Vch 129] Bill ref mismatch: "" (On Account, 45324) vs "1900434930"
+ - [1900434930 -> Vch 129] Line "AJ CUSHION 024 BLB 04/05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-04X05 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900434930 -> Vch 129] Line "AJ CUSHION 024 BLB 06/10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-6X10 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900434930 -> Sales SKIL-130] Sale BELOW Purchase or Qty mismatch! Sale ₹45316 (504 prs) vs Purch ₹45324 (504 prs), diff ₹-8
+ - [1900435056 -> Vch 127] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37ARWPY2407N1ZR" (SRI SHARVANI TRADERS)
+ - [1900435056 -> Vch 127] GRAND TOTAL mismatch: Tally ₹48416 vs PDF ₹48415.5 (diff ₹0.5)
+ - [1900435056 -> Vch 127] ROUND-OFF mismatch: Tally ₹0.5 vs PDF ₹0
+ - [1900435056 -> Vch 127] Bill ref mismatch: "" (On Account, 48416) vs "1900435056"
+ - [1900435056 -> Vch 127] Line "AJ CARINA/2 04 MRP128/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CARINA/2 04 MRP128/-" vs PDF="1CARINA/2 (PVSK) SZ-4 (60)/J1" | PURCH_LED="GST Purchase"
+ - [1900435056 -> Vch 127] Line "AJ CARINA/2 05 MRP128/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CARINA/2 05 MRP128/-" vs PDF="1CARINA/2 (PVSK) SZ-5 (60)/J1" | PURCH_LED="GST Purchase"
+ - [1900435056 -> Vch 127] Line "AJ CARINA/2 06 MRP128/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CARINA/2 06 MRP128/-" vs PDF="1CARINA/2 (PVSK) SZ-6 (60)/J1" | PURCH_LED="GST Purchase"
+ - [1900435056 -> Vch 127] Line "AJ CARINA/2 07 MRP128/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CARINA/2 07 MRP128/-" vs PDF="1CARINA/2 (PVSK) SZ-7 (60)/J1" | PURCH_LED="GST Purchase"
+ - [1900435056 -> Vch 127] Line "AJ CARINA/2 08 MRP128/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CARINA/2 08 MRP128/-" vs PDF="1CARINA/2 (PVSK) SZ-8 (60)/J1" | PURCH_LED="GST Purchase"
+ - [1900435056 -> Sales SKIL-128] Sale BELOW Purchase or Qty mismatch! Sale ₹47998 (600 prs) vs Purch ₹48416 (600 prs), diff ₹-418
+ - [1900435542 -> Vch 128] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AEBPP0086L1Z9" (M/S.SHREE FOOTWEAR)
+ - [1900435542 -> Vch 128] Bill ref mismatch: "" (On Account, 80779) vs "1900435542"
+ - [1900435542 -> Vch 128] Line "AJ AT 395/4 BRN 06/10 MRP359/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ AT 395/4 BRN 06/10 MRP359/-" vs PDF="AT 395/4(BROWN) SZ-6X10 (36 PR)" | PURCH_LED="GST Purchase"
+ - [1900435542 -> Vch 128] Line "AJ AT 395/41 TAN 06/10 MRP359/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ AT 395/41 TAN 06/10 MRP359/-" vs PDF="AT 395/41(TAN) SZ-6X10 (36 PR)" | PURCH_LED="GST Purchase"
+ - [1900435542 -> Sales SKIL-129] Sale BELOW Purchase or Qty mismatch! Sale ₹80774 (360 prs) vs Purch ₹80779 (360 prs), diff ₹-5
+ - [1900436144] PDF WARNING (Ajanta supplier typo): "1AJ CUSHION 024 BL + BZ SZ-10 (48)/B1" shows (48) in name but billed Pack=60 x 2 CTN = 120 PRS
+ - [1900436144 -> Vch 130] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AYRPS9697L1ZU" (NANDINI FOOTWEAR)
+ - [1900436144 -> Vch 130] Bill ref mismatch: "" (On Account, 94662) vs "1900436144"
+ - [1900436144 -> Vch 130] Line "AJ CUSHION 024 BEIGE 04/05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BEIGE 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BEIZE SZ-04X05 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Vch 130] Line "AJ CUSHION 024 BLB 10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 10 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-10 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Vch 130] Line "AJ CUSHION 024 BLB 05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 05 MRP137/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-5 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Vch 130] Line "AJ CUSHION 024 BLB 06/09 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 06/09 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-6X9 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Vch 130] Line "AJ CUSHION 024 BLUE 10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 10 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-10 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Vch 130] Line "AJ CUSHION 024 BLUE 04 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 04 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-4 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Vch 130] Line "AJ CUSHION 024 BLUE 05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-5 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Vch 130] Line "AJ CUSHION 024 BLUE 06 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Vch 130] Line "AJ CUSHION 024 BLUE 06/09 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X9 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Vch 130] Line "AJ CUSHION 024 BLUE 07 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 07 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-7 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Vch 130] Line "AJ CUSHION 024 BLUE 08 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 08 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-8 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Vch 130] Line "AJ CARINA/2 PINK 04/07 MRP131/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CARINA/2 PINK 04/07 MRP131/-" vs PDF="1CARINA/2 (PINK) SZ-4X7 (60)/J1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Vch 130] Line "AJ CARINA/2 SKY 04/07 MRP131/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CARINA/2 SKY 04/07 MRP131/-" vs PDF="1CARINA/2 (SKY) SZ-4X7 (60)/J1" | PURCH_LED="GST Purchase"
+ - [1900436144 -> Sales SKIL-131] Sale BELOW Purchase or Qty mismatch! Sale ₹94644 (1068 prs) vs Purch ₹94662 (1068 prs), diff ₹-18
+ - [1900436281 -> Vch 131] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37ARWPY2407N1ZR" (SRI SHARVANI TRADERS)
+ - [1900436281 -> Vch 131] Bill ref mismatch: "" (On Account, 185845) vs "1900436281"
+ - [1900436281 -> Vch 131] Line "AJ CUSHION 024 BLB 04/05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-04X05 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436281 -> Vch 131] Line "AJ CUSHION 024 BLB 06/10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-6X10 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436281 -> Vch 131] Line "AJ CUSHION 024 BLUE 02/05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 02/05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-02X05 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436281 -> Vch 131] Line "AJ CUSHION 024 BLUE 04/05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-04X05 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436281 -> Vch 131] Line "AJ CUSHION 024 BLUE 10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 10 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-10 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436281 -> Vch 131] Line "AJ CUSHION 024 BLUE 06 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436281 -> Vch 131] Line "AJ CUSHION 024 BLUE 06/10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X10 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436281 -> Vch 131] Line "AJ CUSHION 024 BLUE 06/08 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/08 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X8 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436281 -> Vch 131] Line "AJ CUSHION 024 BLUE 06/09 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X9 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436281 -> Vch 131] Line "AJ CUSHION 024 BLUE 07 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 07 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-7 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436337 -> Vch 132] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AVCPK2090B1ZZ" (DELIGHT FOOT WEAR)
+ - [1900436337 -> Vch 132] Bill ref mismatch: "" (On Account, 27994) vs "1900436337"
+ - [1900436337 -> Vch 132] Line "AJ CG 37 BLK-BGE-MHD 06/09 MRP321/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 37 BLK-BGE-MHD 06/09 MRP321/-" vs PDF="1CG 37( A ) BLACK/BEIZE/MEHENDI 6X9#(24" | PURCH_LED="GST Purchase"
+ - [1900436337 -> Vch 132] Line "AJ CG 37 BLK-YLW-MHD 06/10 MRP321/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 37 BLK-YLW-MHD 06/10 MRP321/-" vs PDF="1CG 37( A ) BLK/YELLOW/MEHENDI 6X10#(24" | PURCH_LED="GST Purchase"
+ - [1900436337 -> Vch 132] Line "AJ CG 40 N.BLUE 07/10 MRP319/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 40 N.BLUE 07/10 MRP319/-" vs PDF="1CG 40 N.BLUE 7X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900436337 -> Vch 132] Line "AJ CG 48 DP.SKY 06/10 MRP319/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 48 DP.SKY 06/10 MRP319/-" vs PDF="1CG 48 (A) DP.SKY 6X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900436337 -> Vch 132] Line "AJ CG 50 MOSS GREEN 06/10 MRP290/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 50 MOSS GREEN 06/10 MRP290/-" vs PDF="1CG 50 MOSS GREEN 6X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900436337 -> Vch 132] Line "AJ CG 59 N.BLUE 06/10 MRP323/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 59 N.BLUE 06/10 MRP323/-" vs PDF="1CG 59 N.BLUE 6X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900436376 -> Vch 133] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AVCPK2090B1ZZ" (DELIGHT FOOT WEAR)
+ - [1900436376 -> Vch 133] Bill ref mismatch: "" (On Account, 12544) vs "1900436376"
+ - [1900436376 -> Vch 133] Line "AJ CG 21020/73 06/09 MRP300/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 21020/73 06/09 MRP300/-" vs PDF="CG 21028/73 SZ-6X9-(36 PR)" | PURCH_LED="GST Purchase"
+ - [1900436376 -> Vch 133] Line "AJ PUG 8500/9 06/10 MRP309/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ PUG 8500/9 06/10 MRP309/-" vs PDF="PUG 8500/9 SZ-6X10-(30PR)" | PURCH_LED="GST Purchase"
+ - [1900436416] PDF INFO: Model "AT 358" has multiple HSNs from Ajanta: 640419, 640220
+ - [1900436416 -> Vch 134] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37AVCPK2090B1ZZ" (DELIGHT FOOT WEAR)
+ - [1900436416 -> Vch 134] Bill ref mismatch: "" (On Account, 71342) vs "1900436416"
+ - [1900436416 -> Vch 134] Line "AJ AT 358/8 06/10 MRP397/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ AT 358/8 06/10 MRP397/-" vs PDF="AT 358/8 SZ-6X10-(36PR)" | PURCH_LED="GST Purchase"
+ - [1900436416 -> Vch 134] Line "AJ AT 358/73 06/09 MRP401/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ AT 358/73 06/09 MRP401/-" vs PDF="AT 358/73 SZ-6X9-(36PR)" | PURCH_LED="GST Purchase"
+ - [1900436416 -> Vch 134] Line "AJ AT 378/9 06/09 MRP267/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ AT 378/9 06/09 MRP267/-" vs PDF="AT 378/9 SZ-6X9-(36 PR)" | PURCH_LED="GST Purchase"
+ - [1900436416 -> Vch 134] Line "AJ AT 378/8 06/10 MRP267/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ AT 378/8 06/10 MRP267/-" vs PDF="AT 378/8 SZ-6X10-(36 PR)" | PURCH_LED="GST Purchase"
+ - [1900436416 -> Vch 134] Line "AJ CG 21028M/9 06/10 MRP259/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 21028M/9 06/10 MRP259/-" vs PDF="CG 21028M/9 SZ-6X10-(36 PR)" | PURCH_LED="GST Purchase"
+ - [1900436416 -> Vch 134] Line "AJ CG 40 BEIGE 06/10 MRP319/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CG 40 BEIGE 06/10 MRP319/-" vs PDF="1CG 40 BEIZE 6X10#(24 PR)/J1" | PURCH_LED="GST Purchase"
+ - [1900436416 -> Vch 134] Line "AJ CK 127/9 06/10 MRP291/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CK 127/9 06/10 MRP291/-" vs PDF="CK 127/9 SZ-6X10-(36 PR)" | PURCH_LED="GST Purchase"
+ - [1900436416 -> Vch 134] Line "AJ CK 127/8 06/10 MRP289/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CK 127/8 06/10 MRP289/-" vs PDF="CK 127/8 SZ-6X10-(36 PR)" | PURCH_LED="GST Purchase"
+ - [1900436416 -> Vch 134] Line "AJ CK 127/73 06/10 MRP289/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CK 127/73 06/10 MRP289/-" vs PDF="CK 127/73 SZ-6X10-(36 PR)" | PURCH_LED="GST Purchase"
+ - [1900436416 -> Vch 134] Line "AJ PUG 8500/73 06/10 MRP309/-": HSN_MASTER="640220" (src:As per Company/Stock Group) vs PDF="640419" | HSN_VCH="640220" vs PDF="640419" | GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ PUG 8500/73 06/10 MRP309/-" vs PDF="PUG 8500/73 SZ-6X10-(30PR)" | PURCH_LED="GST Purchase"
+ - [1900436416 -> Vch 134] Line "AJ PUG 8518/9 06/09 MRP296/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ PUG 8518/9 06/09 MRP296/-" vs PDF="PUG 8518/9 SZ-6X9-(30PR)" | PURCH_LED="GST Purchase"
+ - [1900436423 -> Vch 135] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37ARWPY2407N1ZR" (SRI SHARVANI TRADERS)
+ - [1900436423 -> Vch 135] Bill ref mismatch: "" (On Account, 124346) vs "1900436423"
+ - [1900436423 -> Vch 135] Line "AJ CUSHION 024 BLB 04/05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-04X05 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436423 -> Vch 135] Line "AJ CUSHION 024 BLB 06/10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-6X10 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436423 -> Vch 135] Line "AJ CUSHION 024 BLUE 02/05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 02/05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-02X05 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436423 -> Vch 135] Line "AJ CUSHION 024 BLUE 06 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436423 -> Vch 135] Line "AJ CUSHION 024 BLUE 06/10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X10 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436423 -> Vch 135] Line "AJ CUSHION 024 BLUE 06/08 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/08 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X8 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436423 -> Vch 135] Line "AJ CUSHION 024 BLUE 06/09 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X9 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436423 -> Vch 135] Line "AJ CUSHION 024 BLUE 04/05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-04X05 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436441 -> Vch 136] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37ARWPY2407N1ZR" (SRI SHARVANI TRADERS)
+ - [1900436441 -> Vch 136] GRAND TOTAL mismatch: Tally ₹218641 vs PDF ₹218640.5 (diff ₹0.5)
+ - [1900436441 -> Vch 136] ROUND-OFF mismatch: Tally ₹0.5 vs PDF ₹0
+ - [1900436441 -> Vch 136] Bill ref mismatch: "" (On Account, 218641) vs "1900436441"
+ - [1900436441 -> Vch 136] Line "AJ CUSHION 024 BLUE 04/05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-04X05 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436441 -> Vch 136] Line "AJ CUSHION 024 BLUE 10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 10 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-10 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436441 -> Vch 136] Line "AJ CUSHION 024 BLUE 05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 05 MRP137/-" vs PDF="1AJ CUSHION 024 BLUE SZ-5 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436441 -> Vch 136] Line "AJ CUSHION 024 BLUE 06/10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X10 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436441 -> Vch 136] Line "AJ CUSHION 024 BLUE 06/08 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/08 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X8 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436441 -> Vch 136] Line "AJ CUSHION 024 BLUE 06/09 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 06/09 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-6X9 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436441 -> Vch 136] Line "AJ CUSHION 024 BLUE 07 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLUE 07 MRP146/-" vs PDF="1AJ CUSHION 024 BLUE SZ-7 (48)/B1" | PURCH_LED="GST Purchase"
+ - [1900436441 -> Vch 136] Line "AJ CARINA/2 PINK 05/08 MRP131/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CARINA/2 PINK 05/08 MRP131/-" vs PDF="1CARINA/2 (PINK) SZ-5X8 (60)/J1" | PURCH_LED="GST Purchase"
+ - [1900436441 -> Vch 136] Line "AJ CARINA/2 SKY 05/08 MRP131/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CARINA/2 SKY 05/08 MRP131/-" vs PDF="1CARINA/2 (SKY) SZ-5X8 (60)/J1" | PURCH_LED="GST Purchase"
+ - [1900436442 -> Vch 137] Consignee GSTIN mismatch: Tally "37AFZFS2777J1ZV" (SKIL LIFESTYLE LLP) vs PDF Ship-To "37KBKPS2557F1Z2" (SRI LAXMI NARASIMHA AGENCIES)
+ - [1900436442 -> Vch 137] Bill ref mismatch: "" (On Account, 59224) vs "1900436442"
+ - [1900436442 -> Vch 137] Line "AJ CUSHION 024 BLB 04/05 MRP137/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 04/05 MRP137/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-04X05 (60)/B1" | PURCH_LED="GST Purchase"
+ - [1900436442 -> Vch 137] Line "AJ CUSHION 024 BLB 06/10 MRP146/-": GST_MASTER=0% (expected 5%) | NAME_DIFF Tally="AJ CUSHION 024 BLB 06/10 MRP146/-" vs PDF="1AJ CUSHION 024 BL + BZ SZ-6X10 (48)/B1" | PURCH_LED="GST Purchase"

@@ -1,0 +1,1287 @@
+
+====================================================================
+FILE: Invoice for -SKIL LIFESTYLE (1).PDF
+====================================================================
+IRN :
+Acknowledgement No. :
+Inv. No. : 1900436442
+Inv. Date : 19.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+SRI LAXMI NARASIMHA AGENCIES
+6/70, SRI VARI CLASSIC, PAPPULA ROAD,,PAPPULA VEEDHI,
+NELLORE,,SRI POTTI SRIRAMULU NELLORE,ANDHRA
+PRADESH-524002(India)
+GSTIN: 37KBKPS2557F1Z2
+Phone: 9603797798 /
+[code:93237
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378845 (L1)
+Order Date :19.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 19.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL59234560
+1AJ CUSHION 024 BL + BZ SZ-04X05
+(60)/B1
+HSN/SAC: 640220
+60 3 180 137.00 81.57 14,682.60
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL593061048
+1AJ CUSHION 024 BL + BZ SZ-6X10
+(48)/B1
+HSN/SAC: 640220
+48 10 480 146.00 86.92 41,721.60
+-------------------------------------------------------------------------------------------------------------------------------------
+To
+tal
+:
+13 660 56,404.20
+Add:IN:Integrated GST-OP(5.00%) Based On 56404.20 2,820.21
+Less:Sales RO(-) 0.41
+------------------
+Grand Total: Rupees FIFTY NINE THOUSAND TWO HUNDRED
+TWENTY FOUR Only
+59,224.00
+-------------------------------------------------------------------------------------------------------------------------------------
+Private Marker:
+Vehicle No.:
+Destination:
+Billing Remarks:
+-------------------------------------------------------------------------------------------------------------------------------------
+E. & O.E.
+For AJANTA SHOES (INDIA) PVT. LTD.
+Receiver Signature with rubber stamp Aurthorised Signatory
+(Goods once sold can not be returned)
+ALL DISPUTES ARE SUBJECT TO KOLKATA JURISDICTION ONLY
+Interest @18% shall be charged if the bill is not paid within the due date Page: 1
+
+-- 1 of 1 --
+
+
+
+====================================================================
+FILE: Invoice for -SKIL LIFESTYLE (2).PDF
+====================================================================
+IRN : ab4c2065eef3548cf769743b10721d3fd07e4c9052ea645be5fa2efd08153ed1
+Acknowledgement No. : 182624802964680
+Inv. No. : 1900436281
+Inv. Date : 18.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+SRI SHARVANI TRADERS
+THREE FLOORS BUILDING, 32-22-16/1,,MANORAMA THEATRE ROAD,
+ATTCHIYYAMMA,PETA,,VISAKHAPATNAM-530004(India)
+GSTIN: 37ARWPY2407N1ZR
+Phone: 8309456062 /
+[code:93170
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378595 (L1)
+Order Date :18.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 18.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL59234560
+1AJ CUSHION 024 BL + BZ SZ-04X05
+(60)/B1
+HSN/SAC: 640220
+60 3 180 137.00 81.57 14,682.60
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL593061048
+1AJ CUSHION 024 BL + BZ SZ-6X10
+(48)/B1
+HSN/SAC: 640220
+48 3 144 146.00 86.92 12,516.48
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58152560
+1AJ CUSHION 024 BLUE SZ-02X05
+(60)/B1
+HSN/SAC: 640220
+60 3 180 137.00 81.57 14,682.60
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58174560
+1AJ CUSHION 024 BLUE SZ-04X05
+(60)/B1
+HSN/SAC: 640220
+60 8 480 137.00 81.57 39,153.60
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58221048
+1AJ CUSHION 024 BLUE SZ-10 (48)/B1
+HSN/SAC: 640220
+48 1 48 146.00 86.92 4,172.16
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL5823648
+1AJ CUSHION 024 BLUE SZ-6 (48)/B1
+HSN/SAC: 640220
+48 3 144 146.00 86.92 12,516.48
+Page: 1
+Continued....
+
+-- 1 of 3 --
+
+IRN : ab4c2065eef3548cf769743b10721d3fd07e4c9052ea645be5fa2efd08153ed1
+Acknowledgement No. : 182624802964680
+Inv. No. : 1900436281
+Inv. Date : 18.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+SRI SHARVANI TRADERS
+THREE FLOORS BUILDING, 32-22-16/1,,MANORAMA THEATRE ROAD,
+ATTCHIYYAMMA,PETA,,VISAKHAPATNAM-530004(India)
+GSTIN: 37ARWPY2407N1ZR
+Phone: 8309456062 /
+[code:93170
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378595 (L1)
+Order Date :18.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 18.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL582461048
+1AJ CUSHION 024 BLUE SZ-6X10
+(48)/B1
+HSN/SAC: 640220
+48 10 480 146.00 86.92 41,721.60
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58266848
+1AJ CUSHION 024 BLUE SZ-6X8
+(48)/B1
+HSN/SAC: 640220
+48 4 192 146.00 86.92 16,688.64
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58276948
+1AJ CUSHION 024 BLUE SZ-6X9
+(48)/B1
+HSN/SAC: 640220
+48 4 192 146.00 86.92 16,688.64
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL5828748
+1AJ CUSHION 024 BLUE SZ-7 (48)/B1
+HSN/SAC: 640220
+48 1 48 146.00 86.92 4,172.16
+-------------------------------------------------------------------------------------------------------------------------------------
+To
+tal
+:
+40 2,088 176,994.96
+Add:IN:Integrated GST-OP(5.00%) Based On176994.96 8,849.74
+Add:Sales RO(+) 0.30
+------------------
+Grand Total: Rupees ONE LAKH EIGHTY FIVE THOUSAND
+EIGHT HUNDRED FORTY FIVE Only
+185,845.00
+-------------------------------------------------------------------------------------------------------------------------------------
+Page: 2
+Continued....
+
+-- 2 of 3 --
+
+IRN : ab4c2065eef3548cf769743b10721d3fd07e4c9052ea645be5fa2efd08153ed1
+Acknowledgement No. : 182624802964680
+Inv. No. : 1900436281
+Inv. Date : 18.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+SRI SHARVANI TRADERS
+THREE FLOORS BUILDING, 32-22-16/1,,MANORAMA THEATRE ROAD,
+ATTCHIYYAMMA,PETA,,VISAKHAPATNAM-530004(India)
+GSTIN: 37ARWPY2407N1ZR
+Phone: 8309456062 /
+[code:93170
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378595 (L1)
+Order Date :18.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 18.12.2026
+e-Waybill No.:
+e-Waybill Date:
+Private Marker:
+Vehicle No.:
+Destination:
+Billing Remarks:
+-------------------------------------------------------------------------------------------------------------------------------------
+E. & O.E.
+For AJANTA SHOES (INDIA) PVT. LTD.
+Receiver Signature with rubber stamp Aurthorised Signatory
+(Goods once sold can not be returned)
+ALL DISPUTES ARE SUBJECT TO KOLKATA JURISDICTION ONLY
+Interest @18% shall be charged if the bill is not paid within the due date Page: 3
+
+-- 3 of 3 --
+
+
+
+====================================================================
+FILE: Invoice for -SKIL LIFESTYLE (3).PDF
+====================================================================
+IRN :
+Acknowledgement No. :
+Inv. No. : 1900436337
+Inv. Date : 18.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:JalanComplex,JalanIndustrialComplex,,Domjur,Jangalpur,Biprannapara,,Pin-711411,Howrah,Howrah,WestBengal,Ph-
+Ship-To:
+DELIGHT FOOT WEAR
+2-11-2, NEAR POLYSTER HOUSE, VULLU,VEEDHI,
+VIZIANAGARAM,,VIZIANAGARAM-535001(India)
+GSTIN: 37AVCPK2090B1ZZ
+Phone: 9440548998 /
+[code:93086
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378716 (L1)
+Order Date :18.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 18.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+H2E14816924
+1CG 37( A ) BLACK/BEIZE/MEHENDI
+6X9#(24
+HSN/SAC: 640220
+24 1 24 321.00 185.53 4,452.72
+-------------------------------------------------------------------------------------------------------------------------------------
+H2E146861024
+1CG 37( A ) BLK/YELLOW/MEHENDI
+6X10#(24
+HSN/SAC: 640220
+24 1 24 321.00 185.53 4,452.72
+-------------------------------------------------------------------------------------------------------------------------------------
+11362171024
+1CG 40 N.BLUE 7X10#(24 PR)/J1
+HSN/SAC: 640220
+24 1 24 319.00 184.37 4,424.88
+-------------------------------------------------------------------------------------------------------------------------------------
+H2E263961024
+1CG 48 (A) DP.SKY 6X10#(24 PR)/J1
+HSN/SAC: 640220
+24 1 24 319.00 184.37 4,424.88
+-------------------------------------------------------------------------------------------------------------------------------------
+H2YT894361024
+1CG 50 MOSS GREEN 6X10#(24 PR)/J1
+HSN/SAC: 640220
+24 1 24 319.00 184.37 4,424.88
+-------------------------------------------------------------------------------------------------------------------------------------
+H2YT995061024
+1CG 59 N.BLUE 6X10#(24 PR)/J1
+HSN/SAC: 640220
+24 1 24 323.00 186.69 4,480.56
+-------------------------------------------------------------------------------------------------------------------------------------
+To
+tal
+:
+6 144 26,660.64
+Page: 1
+Continued....
+
+-- 1 of 2 --
+
+IRN :
+Acknowledgement No. :
+Inv. No. : 1900436337
+Inv. Date : 18.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:JalanComplex,JalanIndustrialComplex,,Domjur,Jangalpur,Biprannapara,,Pin-711411,Howrah,Howrah,WestBengal,Ph-
+Ship-To:
+DELIGHT FOOT WEAR
+2-11-2, NEAR POLYSTER HOUSE, VULLU,VEEDHI,
+VIZIANAGARAM,,VIZIANAGARAM-535001(India)
+GSTIN: 37AVCPK2090B1ZZ
+Phone: 9440548998 /
+[code:93086
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378716 (L1)
+Order Date :18.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 18.12.2026
+e-Waybill No.:
+e-Waybill Date:
+Add:IN:Integrated GST-OP(5.00%) Based On 26660.64 1,333.03
+Add:Sales RO(+) 0.33
+------------------
+Grand Total: Rupees TWENTY SEVEN THOUSAND NINE
+HUNDRED NINETY FOUR Only
+27,994.00
+-------------------------------------------------------------------------------------------------------------------------------------
+Private Marker:
+Vehicle No.:
+Destination:
+Billing Remarks:
+-------------------------------------------------------------------------------------------------------------------------------------
+E. & O.E.
+For AJANTA SHOES (INDIA) PVT. LTD.
+Receiver Signature with rubber stamp Aurthorised Signatory
+(Goods once sold can not be returned)
+ALL DISPUTES ARE SUBJECT TO KOLKATA JURISDICTION ONLY
+Interest @18% shall be charged if the bill is not paid within the due date Page: 2
+
+-- 2 of 2 --
+
+
+
+====================================================================
+FILE: Invoice for -SKIL LIFESTYLE (4).PDF
+====================================================================
+IRN :
+Acknowledgement No. :
+Inv. No. : 1900436376
+Inv. Date : 18.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-II,BASANTI,MALANCHA,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+DELIGHT FOOT WEAR
+2-11-2, NEAR POLYSTER HOUSE, VULLU,VEEDHI,
+VIZIANAGARAM,,VIZIANAGARAM-535001(India)
+GSTIN: 37AVCPK2090B1ZZ
+Phone: 9440548998 /
+[code:93086
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378716 (L1)
+Order Date :18.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 18.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+H2F168161036
+CG 21028/73 SZ-6X9-(36 PR)
+HSN/SAC: 640411
+36 1 36 300.00 178.58 6,428.88
+-------------------------------------------------------------------------------------------------------------------------------------
+11T1009351030
+PUG 8500/9 SZ-6X10-(30PR)
+HSN/SAC: 640419
+30 1 30 309.00 183.93 5,517.90
+-------------------------------------------------------------------------------------------------------------------------------------
+To
+tal
+:
+2 66 11,946.78
+Add:IN:Integrated GST-OP(5.00%) Based On 11946.78 597.34
+Less:Sales RO(-) 0.12
+------------------
+Grand Total: Rupees TWELVE THOUSAND FIVE HUNDRED
+FORTY FOUR Only
+12,544.00
+-------------------------------------------------------------------------------------------------------------------------------------
+Private Marker:
+Vehicle No.:
+Destination:
+Billing Remarks:
+-------------------------------------------------------------------------------------------------------------------------------------
+E. & O.E.
+For AJANTA SHOES (INDIA) PVT. LTD.
+Receiver Signature with rubber stamp Aurthorised Signatory
+(Goods once sold can not be returned)
+ALL DISPUTES ARE SUBJECT TO KOLKATA JURISDICTION ONLY
+Interest @18% shall be charged if the bill is not paid within the due date Page: 1
+
+-- 1 of 1 --
+
+
+
+====================================================================
+FILE: Invoice for -SKIL LIFESTYLE (5).PDF
+====================================================================
+IRN :
+Acknowledgement No. :
+Inv. No. : 1900436416
+Inv. Date : 18.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:DagaComplex,DagaComplex,,DhulagoriGramPanchayet,Pin-711302,Howrah,Howrah,WestBengal,Ph-
+Ship-To:
+DELIGHT FOOT WEAR
+2-11-2, NEAR POLYSTER HOUSE, VULLU,VEEDHI,
+VIZIANAGARAM,,VIZIANAGARAM-535001(India)
+GSTIN: 37AVCPK2090B1ZZ
+Phone: 9440548998 /
+[code:93086
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378716 (L1)
+Order Date :18.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 18.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+112283261036
+AT 358/8 SZ-6X10-(36PR)
+HSN/SAC: 640419
+36 1 36 397.00 236.31 8,507.16
+-------------------------------------------------------------------------------------------------------------------------------------
+11FR56116936
+AT 358/73 SZ-6X9-(36PR)
+HSN/SAC: 640220
+36 1 36 401.00 238.70 8,593.20
+-------------------------------------------------------------------------------------------------------------------------------------
+11742727X1036
+AT 378/9 SZ-6X9-(36 PR)
+HSN/SAC: 640419
+36 1 36 267.00 158.94 5,721.84
+-------------------------------------------------------------------------------------------------------------------------------------
+11742596X1036
+AT 378/8 SZ-6X10-(36 PR)
+HSN/SAC: 640419
+36 1 36 267.00 158.94 5,721.84
+-------------------------------------------------------------------------------------------------------------------------------------
+H2M313561036
+CG 21028M/9 SZ-6X10-(36 PR)
+HSN/SAC: 640411
+36 1 36 259.00 154.17 5,550.12
+-------------------------------------------------------------------------------------------------------------------------------------
+H2Y83761024
+1CG 40 BEIZE 6X10#(24 PR)/J1
+HSN/SAC: 640220
+24 1 24 319.00 184.37 4,424.88
+-------------------------------------------------------------------------------------------------------------------------------------
+11M46236X1036
+CK 127/9 SZ-6X10-(36 PR)
+HSN/SAC: 640419
+36 1 36 291.00 173.22 6,235.92
+Page: 1
+Continued....
+
+-- 1 of 3 --
+
+IRN :
+Acknowledgement No. :
+Inv. No. : 1900436416
+Inv. Date : 18.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:DagaComplex,DagaComplex,,DhulagoriGramPanchayet,Pin-711302,Howrah,Howrah,WestBengal,Ph-
+Ship-To:
+DELIGHT FOOT WEAR
+2-11-2, NEAR POLYSTER HOUSE, VULLU,VEEDHI,
+VIZIANAGARAM,,VIZIANAGARAM-535001(India)
+GSTIN: 37AVCPK2090B1ZZ
+Phone: 9440548998 /
+[code:93086
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378716 (L1)
+Order Date :18.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 18.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+11M46166X1036
+CK 127/8 SZ-6X10-(36 PR)
+HSN/SAC: 640419
+36 1 36 289.00 172.03 6,193.08
+-------------------------------------------------------------------------------------------------------------------------------------
+11M46376X1036
+CK 127/73 SZ-6X10-(36 PR)
+HSN/SAC: 640419
+36 1 36 289.00 172.03 6,193.08
+-------------------------------------------------------------------------------------------------------------------------------------
+11T1009851030
+PUG 8500/73 SZ-6X10-(30PR)
+HSN/SAC: 640419
+30 1 30 309.00 183.93 5,517.90
+-------------------------------------------------------------------------------------------------------------------------------------
+11T57616930
+PUG 8518/9 SZ-6X9-(30PR)
+HSN/SAC: 640419
+30 1 30 296.00 176.20 5,286.00
+-------------------------------------------------------------------------------------------------------------------------------------
+To
+tal
+:
+11 372 67,945.02
+Add:IN:Integrated GST-OP(5.00%) Based On 67945.02 3,397.25
+Less:Sales RO(-) 0.27
+------------------
+Grand Total: Rupees SEVENTY ONE THOUSAND THREE
+HUNDRED FORTY TWO Only
+71,342.00
+-------------------------------------------------------------------------------------------------------------------------------------
+Private Marker:
+Vehicle No.:
+Destination:
+Page: 2
+Continued....
+
+-- 2 of 3 --
+
+IRN :
+Acknowledgement No. :
+Inv. No. : 1900436416
+Inv. Date : 18.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:DagaComplex,DagaComplex,,DhulagoriGramPanchayet,Pin-711302,Howrah,Howrah,WestBengal,Ph-
+Ship-To:
+DELIGHT FOOT WEAR
+2-11-2, NEAR POLYSTER HOUSE, VULLU,VEEDHI,
+VIZIANAGARAM,,VIZIANAGARAM-535001(India)
+GSTIN: 37AVCPK2090B1ZZ
+Phone: 9440548998 /
+[code:93086
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378716 (L1)
+Order Date :18.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 18.12.2026
+e-Waybill No.:
+e-Waybill Date:
+Billing Remarks:
+-------------------------------------------------------------------------------------------------------------------------------------
+E. & O.E.
+For AJANTA SHOES (INDIA) PVT. LTD.
+Receiver Signature with rubber stamp Aurthorised Signatory
+(Goods once sold can not be returned)
+ALL DISPUTES ARE SUBJECT TO KOLKATA JURISDICTION ONLY
+Interest @18% shall be charged if the bill is not paid within the due date Page: 3
+
+-- 3 of 3 --
+
+
+
+====================================================================
+FILE: Invoice for -SKIL LIFESTYLE (6).PDF
+====================================================================
+IRN :
+Acknowledgement No. :
+Inv. No. : 1900436423
+Inv. Date : 18.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+SRI SHARVANI TRADERS
+THREE FLOORS BUILDING, 32-22-16/1,,MANORAMA THEATRE ROAD,
+ATTCHIYYAMMA,PETA,,VISAKHAPATNAM-530004(India)
+GSTIN: 37ARWPY2407N1ZR
+Phone: 8309456062 /
+[code:93170
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378678 (L1)
+Order Date :18.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 18.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL59234560
+1AJ CUSHION 024 BL + BZ SZ-04X05
+(60)/B1
+HSN/SAC: 640220
+60 2 120 137.00 81.57 9,788.40
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL593061048
+1AJ CUSHION 024 BL + BZ SZ-6X10
+(48)/B1
+HSN/SAC: 640220
+48 2 96 146.00 86.92 8,344.32
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58152560
+1AJ CUSHION 024 BLUE SZ-02X05
+(60)/B1
+HSN/SAC: 640220
+60 2 120 137.00 81.57 9,788.40
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL5823648
+1AJ CUSHION 024 BLUE SZ-6 (48)/B1
+HSN/SAC: 640220
+48 2 96 146.00 86.92 8,344.32
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL582461048
+1AJ CUSHION 024 BLUE SZ-6X10
+(48)/B1
+HSN/SAC: 640220
+48 8 384 146.00 86.92 33,377.28
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58266848
+1AJ CUSHION 024 BLUE SZ-6X8
+(48)/B1
+HSN/SAC: 640220
+48 4 192 146.00 86.92 16,688.64
+Page: 1
+Continued....
+
+-- 1 of 2 --
+
+IRN :
+Acknowledgement No. :
+Inv. No. : 1900436423
+Inv. Date : 18.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+SRI SHARVANI TRADERS
+THREE FLOORS BUILDING, 32-22-16/1,,MANORAMA THEATRE ROAD,
+ATTCHIYYAMMA,PETA,,VISAKHAPATNAM-530004(India)
+GSTIN: 37ARWPY2407N1ZR
+Phone: 8309456062 /
+[code:93170
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378678 (L1)
+Order Date :18.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 18.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58276948
+1AJ CUSHION 024 BLUE SZ-6X9
+(48)/B1
+HSN/SAC: 640220
+48 3 144 146.00 86.92 12,516.48
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58174560
+1AJ CUSHION 024 BLUE SZ-04X05
+(60)/B1
+HSN/SAC: 640220
+60 4 240 137.00 81.57 19,576.80
+-------------------------------------------------------------------------------------------------------------------------------------
+To
+tal
+:
+27 1,392 118,424.64
+Add:IN:Integrated GST-OP(5.00%) Based On118424.64 5,921.23
+Add:Sales RO(+) 0.13
+------------------
+Grand Total: Rupees ONE LAKH TWENTY FOUR THOUSAND
+THREE HUNDRED FORTY SIX Only
+124,346.00
+-------------------------------------------------------------------------------------------------------------------------------------
+Private Marker:
+Vehicle No.:
+Destination:
+Billing Remarks:
+-------------------------------------------------------------------------------------------------------------------------------------
+E. & O.E.
+For AJANTA SHOES (INDIA) PVT. LTD.
+Receiver Signature with rubber stamp Aurthorised Signatory
+(Goods once sold can not be returned)
+ALL DISPUTES ARE SUBJECT TO KOLKATA JURISDICTION ONLY
+Interest @18% shall be charged if the bill is not paid within the due date Page: 2
+
+-- 2 of 2 --
+
+
+
+====================================================================
+FILE: Invoice for -SKIL LIFESTYLE - 2026-12-16T192731.007.PDF
+====================================================================
+IRN : fba6ada5e5d486eee69b58e8bbfe030f9d2868b65432c0154980bdc3e9f6ccbd
+Acknowledgement No. : 182624780017284
+Inv. No. : 1900435542
+Inv. Date : 16.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-II,BASANTI,MALANCHA,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+M/S.SHREE FOOTWEAR
+SY NO 287/7, 287/8, PEDDAPADU ROAD,,PATRUNIVALASA
+PANCHAYAT, SRIKAKULAM,,SRIKAKULAM-532001(India)
+GSTIN: 37AEBPP0086L1Z9
+Phone: 7989536155 /
+[code:93087
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378132 (L1)
+Order Date :16.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 16.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+DLA009561036
+AT 395/4(BROWN) SZ-6X10 (36 PR)
+HSN/SAC: 640419
+36 5 180 359.00 213.70 38,466.00
+-------------------------------------------------------------------------------------------------------------------------------------
+DLA009761036
+AT 395/41(TAN) SZ-6X10 (36 PR)
+HSN/SAC: 640419
+36 5 180 359.00 213.70 38,466.00
+-------------------------------------------------------------------------------------------------------------------------------------
+To
+tal
+:
+10 360 76,932.00
+Add:IN:Integrated GST-OP(5.00%) Based On 76932.00 3,846.60
+Add:Sales RO(+) 0.40
+------------------
+Grand Total: Rupees EIGHTY THOUSAND SEVEN HUNDRED
+SEVENTY NINE Only
+80,779.00
+-------------------------------------------------------------------------------------------------------------------------------------
+Private Marker:
+Vehicle No.:
+Destination:
+Billing Remarks:
+-------------------------------------------------------------------------------------------------------------------------------------
+E. & O.E.
+For AJANTA SHOES (INDIA) PVT. LTD.
+Receiver Signature with rubber stamp Aurthorised Signatory
+(Goods once sold can not be returned)
+ALL DISPUTES ARE SUBJECT TO KOLKATA JURISDICTION ONLY
+Interest @18% shall be charged if the bill is not paid within the due date Page: 1
+
+-- 1 of 1 --
+
+
+
+====================================================================
+FILE: Invoice for -SKIL LIFESTYLE - 2026-12-17T184153.113.PDF
+====================================================================
+IRN :
+Acknowledgement No. :
+Inv. No. : 1900436144
+Inv. Date : 17.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+NANDINI FOOTWEAR
+14-7-3, HANUMAN PET, GOPAL RAO STREET,,VIJAYAWSSADA,
+KRISHNA,,ANDHRA PRADESH-520003(India)
+GSTIN: 37AYRPS9697L1ZU
+Phone: 9885475462 /
+[code:93280
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378523 (L1)
+Order Date :17.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 17.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58354560
+1AJ CUSHION 024 BEIZE SZ-04X05
+(60)/B1
+HSN/SAC: 640220
+60 2 120 137.00 81.57 9,788.40
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL59281060
+1AJ CUSHION 024 BL + BZ SZ-10
+(48)/B1
+HSN/SAC: 640220
+60 2 120 146.00 86.92 10,430.40
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL5927560
+1AJ CUSHION 024 BL + BZ SZ-5 (60)/B1
+HSN/SAC: 640220
+60 1 60 137.00 81.57 4,894.20
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL59336948
+1AJ CUSHION 024 BL + BZ SZ-6X9
+(48)/B1
+HSN/SAC: 640220
+48 5 240 146.00 86.92 20,860.80
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58221048
+1AJ CUSHION 024 BLUE SZ-10 (48)/B1
+HSN/SAC: 640220
+48 1 48 146.00 86.92 4,172.16
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL5820460
+1AJ CUSHION 024 BLUE SZ-4 (60)/B1
+HSN/SAC: 640220
+60 1 60 137.00 81.57 4,894.20
+Page: 1
+Continued....
+
+-- 1 of 3 --
+
+IRN :
+Acknowledgement No. :
+Inv. No. : 1900436144
+Inv. Date : 17.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+NANDINI FOOTWEAR
+14-7-3, HANUMAN PET, GOPAL RAO STREET,,VIJAYAWSSADA,
+KRISHNA,,ANDHRA PRADESH-520003(India)
+GSTIN: 37AYRPS9697L1ZU
+Phone: 9885475462 /
+[code:93280
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378523 (L1)
+Order Date :17.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 17.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL5821560
+1AJ CUSHION 024 BLUE SZ-5 (60)/B1
+HSN/SAC: 640220
+60 1 60 137.00 81.57 4,894.20
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL5823648
+1AJ CUSHION 024 BLUE SZ-6 (48)/B1
+HSN/SAC: 640220
+48 2 96 146.00 86.92 8,344.32
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58276948
+1AJ CUSHION 024 BLUE SZ-6X9
+(48)/B1
+HSN/SAC: 640220
+48 1 48 146.00 86.92 4,172.16
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL5828748
+1AJ CUSHION 024 BLUE SZ-7 (48)/B1
+HSN/SAC: 640220
+48 1 48 146.00 86.92 4,172.16
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL5830848
+1AJ CUSHION 024 BLUE SZ-8 (48)/B1
+HSN/SAC: 640220
+48 1 48 146.00 86.92 4,172.16
+-------------------------------------------------------------------------------------------------------------------------------------
+H12A20944760
+1CARINA/2 (PINK) SZ-4X7 (60)/J1
+HSN/SAC: 640220
+60 1 60 131.00 77.99 4,679.40
+-------------------------------------------------------------------------------------------------------------------------------------
+H12A21124760
+1CARINA/2 (SKY) SZ-4X7 (60)/J1
+HSN/SAC: 640220
+60 1 60 131.00 77.99 4,679.40
+-------------------------------------------------------------------------------------------------------------------------------------
+Page: 2
+Continued....
+
+-- 2 of 3 --
+
+IRN :
+Acknowledgement No. :
+Inv. No. : 1900436144
+Inv. Date : 17.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+NANDINI FOOTWEAR
+14-7-3, HANUMAN PET, GOPAL RAO STREET,,VIJAYAWSSADA,
+KRISHNA,,ANDHRA PRADESH-520003(India)
+GSTIN: 37AYRPS9697L1ZU
+Phone: 9885475462 /
+[code:93280
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378523 (L1)
+Order Date :17.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 17.12.2026
+e-Waybill No.:
+e-Waybill Date:
+To
+tal
+:
+20 1,068 90,153.96
+Add:IN:Integrated GST-OP(5.00%) Based On 90153.96 4,507.71
+Add:Sales RO(+) 0.33
+------------------
+Grand Total: Rupees NINETY FOUR THOUSAND SIX HUNDRED
+SIXTY TWO Only
+94,662.00
+-------------------------------------------------------------------------------------------------------------------------------------
+Private Marker:
+Vehicle No.:
+Destination:
+Billing Remarks:
+-------------------------------------------------------------------------------------------------------------------------------------
+E. & O.E.
+For AJANTA SHOES (INDIA) PVT. LTD.
+Receiver Signature with rubber stamp Aurthorised Signatory
+(Goods once sold can not be returned)
+ALL DISPUTES ARE SUBJECT TO KOLKATA JURISDICTION ONLY
+Interest @18% shall be charged if the bill is not paid within the due date Page: 3
+
+-- 3 of 3 --
+
+
+
+====================================================================
+FILE: Invoice for -SKIL LIFESTYLE.PDF
+====================================================================
+IRN : a2403322dc5e388311bf5b4fdbb008120551e55e3f4a220c487c265f7ea43551
+Acknowledgement No. : 182624810574640
+Inv. No. : 1900436441
+Inv. Date : 19.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+SRI SHARVANI TRADERS
+THREE FLOORS BUILDING, 32-22-16/1,,MANORAMA THEATRE ROAD,
+ATTCHIYYAMMA,PETA,,VISAKHAPATNAM-530004(India)
+GSTIN: 37ARWPY2407N1ZR
+Phone: 8309456062 /
+[code:93170
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378826 (L1)
+Order Date :19.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 19.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58174560
+1AJ CUSHION 024 BLUE SZ-04X05
+(60)/B1
+HSN/SAC: 640220
+60 8 480 137.00 81.57 39,153.60
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58221048
+1AJ CUSHION 024 BLUE SZ-10 (48)/B1
+HSN/SAC: 640220
+48 1 48 146.00 86.92 4,172.16
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL5821560
+1AJ CUSHION 024 BLUE SZ-5 (60)/B1
+HSN/SAC: 640220
+60 6 360 137.00 81.57 29,365.20
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL582461048
+1AJ CUSHION 024 BLUE SZ-6X10
+(48)/B1
+HSN/SAC: 640220
+48 2 96 146.00 86.92 8,344.32
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58266848
+1AJ CUSHION 024 BLUE SZ-6X8
+(48)/B1
+HSN/SAC: 640220
+48 11 528 146.00 86.92 45,893.76
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL58276948
+1AJ CUSHION 024 BLUE SZ-6X9
+(48)/B1
+HSN/SAC: 640220
+48 12 576 146.00 86.92 50,065.92
+Page: 1
+Continued....
+
+-- 1 of 2 --
+
+IRN : a2403322dc5e388311bf5b4fdbb008120551e55e3f4a220c487c265f7ea43551
+Acknowledgement No. : 182624810574640
+Inv. No. : 1900436441
+Inv. Date : 19.12.2026
+TAX INVOICE CUM CHALLAN
+AJANTA SHOES (INDIA) PRIVATE LIMITED
+CIN:U25190WB2011PTC166511
+GSTIN: 19AAECB6793N1ZV
+PAN: AAECB6793N
+Regd. Office-"Ajanta House",79/2 A.J.C.Bose Road,Kolkata-700014,Ph.033-22271841/58/73/93
+Website:www.ajantashoes.com,Mail-sales@ajantashoes.com
+SalesWorks:Boralighat-I,BasantiRoad,Boralighat,,Pin-743502,24Paraganas(S),24Paraganas(S),WestBengal,Ph-
+Ship-To:
+SRI SHARVANI TRADERS
+THREE FLOORS BUILDING, 32-22-16/1,,MANORAMA THEATRE ROAD,
+ATTCHIYYAMMA,PETA,,VISAKHAPATNAM-530004(India)
+GSTIN: 37ARWPY2407N1ZR
+Phone: 8309456062 /
+[code:93170
+Bill-To:
+SKIL LIFESTYLE
+SHOP NO-7A, D.NO.28-10-4,,VASAVI PLAZA,FLOOR NO-3,THEATRE
+ROAD,JAGADAMBA JN,VISAKHAPATNAM-530020(India)
+GSTIN: 37AFZFS2777J1ZV
+Phone: 9348343310 /
+[Code:93081]
+Order No. :300378826 (L1)
+Order Date :19.12.2026
+Dealer Code:93081
+PO No. : DECEMBER
+PO Date : 19.12.2026
+e-Waybill No.:
+e-Waybill Date:
+-------------------------------------------------------------------------------------------------------------------------------------
+Brand/Product . Size Pack Carton Pair MRP Rate Amount(Rs.)
+-------------------------------------------------------------------------------------------------------------------------------------
+H2UL5828748
+1AJ CUSHION 024 BLUE SZ-7 (48)/B1
+HSN/SAC: 640220
+48 3 144 146.00 86.92 12,516.48
+-------------------------------------------------------------------------------------------------------------------------------------
+H12A20965860
+1CARINA/2 (PINK) SZ-5X8 (60)/J1
+HSN/SAC: 640220
+60 2 120 131.00 77.99 9,358.80
+-------------------------------------------------------------------------------------------------------------------------------------
+H12A21145860
+1CARINA/2 (SKY) SZ-5X8 (60)/J1
+HSN/SAC: 640220
+60 2 120 131.00 77.99 9,358.80
+-------------------------------------------------------------------------------------------------------------------------------------
+To
+tal
+:
+47 2,472 208,229.04
+Add:IN:Integrated GST-OP(5.00%) Based On208229.04 10,411.46
+------------------
+Grand Total: Rupees TWO LAKH EIGHTEEN THOUSAND SIX
+HUNDRED FORTY FIFTY Paise Only
+218,640.50
+-------------------------------------------------------------------------------------------------------------------------------------
+Private Marker:
+Vehicle No.:
+Destination:
+Billing Remarks:
+-------------------------------------------------------------------------------------------------------------------------------------
+E. & O.E.
+For AJANTA SHOES (INDIA) PVT. LTD.
+Receiver Signature with rubber stamp Aurthorised Signatory
+(Goods once sold can not be returned)
+ALL DISPUTES ARE SUBJECT TO KOLKATA JURISDICTION ONLY
+Interest @18% shall be charged if the bill is not paid within the due date Page: 2
+
+-- 2 of 2 --
+
+

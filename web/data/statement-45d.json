@@ -3,11 +3,11 @@
     "company": "SKIL LIFESTYLE LLP",
     "location": "Rayagada, Odisha",
     "group": "Sundry Debtors",
-    "periodStartIso": "2026-11-02",
-    "periodEndIso": "2026-12-17",
-    "periodLabel": "02/11/2026 to 17/12/2026",
+    "periodStartIso": "2026-11-06",
+    "periodEndIso": "2026-12-21",
+    "periodLabel": "06/11/2026 to 21/12/2026",
     "durationDays": 45,
-    "generatedAt": "2026-12-17T14:57:19.427Z",
+    "generatedAt": "2026-12-21T12:37:49.054Z",
     "rows": [
       {
         "partyName": "M/S.SHREE FOOTWEAR",
@@ -342,10 +342,18 @@
             "amount": 29413,
             "modeHint": "5% CD",
             "narration": "Being 5% Cash Discount allowed on taxable value of November Ajanta sales invoices (SKIL-080, SKIL-089, SKIL-099, SKIL-103 to SKIL-108, SKIL-111 to SKIL-113) dt. 12-11-2026 to 30-11-2026 amounting to Rs. 5,88,260.36."
+          },
+          {
+            "date": "2026-12-17",
+            "voucherType": "Receipt",
+            "voucherNumber": "30",
+            "amount": 350000,
+            "modeHint": "Bank",
+            "narration": ""
           }
         ],
-        "paymentsTotal45d": 535847,
-        "closingBalance": 1057328
+        "paymentsTotal45d": 885847,
+        "closingBalance": 707328
       },
       {
         "partyName": "SRI SHARVANI TRADERS",
@@ -429,9 +437,33 @@
             "amount": 47998,
             "cartons": 10,
             "narration": "SHARVANI 10CTNS"
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-132",
+            "amount": 185809,
+            "cartons": 40,
+            "narration": "SHARVANI 40CTNS"
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-136",
+            "amount": 124323,
+            "cartons": 27,
+            "narration": "SHARVANI 27CTNS"
+          },
+          {
+            "date": "2026-12-19",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-137",
+            "amount": 218599,
+            "cartons": 47,
+            "narration": "SHARVANI 47CTNS"
           }
         ],
-        "billsTotal45d": 224619,
+        "billsTotal45d": 753350,
         "payments45d": [
           {
             "date": "2026-12-02",
@@ -448,10 +480,18 @@
             "amount": 38383,
             "modeHint": "5% CD",
             "narration": "Being 5% Cash Discount allowed on taxable value of sales invoices (SKIL-040, SKIL-042, SKIL-043, SKIL-047, SKIL-072, SKIL-078, SKIL-083, SKIL-084, SKIL-128) dt. 28-09-2026 to 15-12-2026 amounting to Rs. 7,67,654.01."
+          },
+          {
+            "date": "2026-12-21",
+            "voucherType": "Receipt",
+            "voucherNumber": "33",
+            "amount": 400000,
+            "modeHint": "Bank",
+            "narration": "CLG:000529 (SSHXNB200); CLG:000528 (S82YNB200); CLG:000527 (SS6ZNB200); CLG:000526 (S840OB200)"
           }
         ],
-        "paymentsTotal45d": 238383,
-        "closingBalance": 567653
+        "paymentsTotal45d": 638383,
+        "closingBalance": 696384
       },
       {
         "partyName": "SRI LAKSHMI GAYATRI CHAPPELS",
@@ -616,6 +656,151 @@
         "closingBalance": 381633
       },
       {
+        "partyName": "DELIGHT FOOT WEAR",
+        "city": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "gstin": "37AVCPK2090B1ZZ",
+        "mobile": "9440548998",
+        "openingBalance": 0,
+        "openingBills": [],
+        "openingBillsSum": 0,
+        "bills45d": [
+          {
+            "date": "2026-11-19",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-093",
+            "amount": 17929,
+            "cartons": 4,
+            "narration": "DELIGHT 4CTN"
+          },
+          {
+            "date": "2026-11-19",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-094",
+            "amount": 2138,
+            "cartons": null,
+            "narration": "DELIGHT 1CB"
+          },
+          {
+            "date": "2026-11-19",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-095",
+            "amount": 72518,
+            "cartons": 15,
+            "narration": "DELIGHT 15CTNS"
+          },
+          {
+            "date": "2026-11-23",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-102",
+            "amount": 59971,
+            "cartons": 13,
+            "narration": "DELIGHT 13CTNS"
+          },
+          {
+            "date": "2026-12-16",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-130",
+            "amount": 45316,
+            "cartons": 10,
+            "narration": "DELIGHT 10CTNS"
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-133",
+            "amount": 28830,
+            "cartons": 6,
+            "narration": "DELIGHT 6CTNS"
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-134",
+            "amount": 12544,
+            "cartons": 2,
+            "narration": "DELIGHT 2CTNS"
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-135",
+            "amount": 71479,
+            "cartons": 11,
+            "narration": "DELIGHT 11CTNS"
+          }
+        ],
+        "billsTotal45d": 310725,
+        "payments45d": [],
+        "paymentsTotal45d": 0,
+        "closingBalance": 310725
+      },
+      {
+        "partyName": "K G N FOOTWARE",
+        "city": "Parvathipuram",
+        "state": "Andhra Pradesh",
+        "gstin": "37CPZPK0089M1ZW",
+        "mobile": "9491390786",
+        "openingBalance": 142132,
+        "openingBills": [
+          {
+            "date": "2026-09-11",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-028",
+            "originalAmount": 57056,
+            "remainingAmount": 16599,
+            "cartons": 11
+          },
+          {
+            "date": "2026-09-11",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-029",
+            "originalAmount": 34144,
+            "remainingAmount": 34144,
+            "cartons": 6
+          },
+          {
+            "date": "2026-10-31",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-068",
+            "originalAmount": 81114,
+            "remainingAmount": 81114,
+            "cartons": 18
+          },
+          {
+            "date": "2026-10-31",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-069",
+            "originalAmount": 10275,
+            "remainingAmount": 10275,
+            "cartons": 2
+          }
+        ],
+        "openingBillsSum": 142132,
+        "bills45d": [
+          {
+            "date": "2026-11-19",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-088",
+            "amount": 19951,
+            "cartons": 4,
+            "narration": "KGN 4CTNs"
+          },
+          {
+            "date": "2026-12-21",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-139",
+            "amount": 142766,
+            "cartons": 30,
+            "narration": "KGN 30CTN"
+          }
+        ],
+        "billsTotal45d": 162717,
+        "payments45d": [],
+        "paymentsTotal45d": 0,
+        "closingBalance": 304849
+      },
+      {
         "partyName": "FAMOUS FOOT WEAR",
         "city": "Vizianagaram",
         "state": "Andhra Pradesh",
@@ -714,150 +899,52 @@
         "closingBalance": 206791
       },
       {
-        "partyName": "DELIGHT FOOT WEAR",
-        "city": "Vizianagaram",
+        "partyName": "SRI LAXMI NARASIMHA AGENCIES",
+        "city": "Nellore",
         "state": "Andhra Pradesh",
-        "gstin": "37AVCPK2090B1ZZ",
-        "mobile": "9440548998",
+        "gstin": "37KBKPS2557F1Z2",
+        "mobile": "9603797798",
         "openingBalance": 0,
         "openingBills": [],
         "openingBillsSum": 0,
         "bills45d": [
           {
-            "date": "2026-11-19",
+            "date": "2026-11-12",
             "voucherType": "Sales",
-            "voucherNumber": "SKIL-093",
-            "amount": 17929,
-            "cartons": 4,
-            "narration": "DELIGHT 4CTN"
+            "voucherNumber": "SKIL-081",
+            "amount": 41858,
+            "cartons": 9,
+            "narration": "SLNA 9CTNS"
           },
           {
-            "date": "2026-11-19",
+            "date": "2026-11-13",
             "voucherType": "Sales",
-            "voucherNumber": "SKIL-094",
-            "amount": 2138,
-            "cartons": null,
-            "narration": "DELIGHT 1CB"
+            "voucherNumber": "SKIL-082",
+            "amount": 9225,
+            "cartons": 2,
+            "narration": "SLNA 2 CTNS"
           },
           {
-            "date": "2026-11-19",
+            "date": "2026-11-16",
             "voucherType": "Sales",
-            "voucherNumber": "SKIL-095",
-            "amount": 72518,
-            "cartons": 15,
-            "narration": "DELIGHT 15CTNS"
+            "voucherNumber": "SKIL-085",
+            "amount": 54076,
+            "cartons": 12,
+            "narration": "SLNA 12CTNS"
           },
           {
-            "date": "2026-11-23",
+            "date": "2026-12-19",
             "voucherType": "Sales",
-            "voucherNumber": "SKIL-102",
-            "amount": 59971,
+            "voucherNumber": "SKIL-138",
+            "amount": 59214,
             "cartons": 13,
-            "narration": "DELIGHT 13CTNS"
-          },
-          {
-            "date": "2026-12-16",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-130",
-            "amount": 45316,
-            "cartons": 10,
-            "narration": "DELIGHT 10CTNS"
+            "narration": "SLNA 13CTNS"
           }
         ],
-        "billsTotal45d": 197872,
+        "billsTotal45d": 164373,
         "payments45d": [],
         "paymentsTotal45d": 0,
-        "closingBalance": 197872
-      },
-      {
-        "partyName": "K G N FOOTWARE",
-        "city": "Parvathipuram",
-        "state": "Andhra Pradesh",
-        "gstin": "37CPZPK0089M1ZW",
-        "mobile": "9491390786",
-        "openingBalance": 242132,
-        "openingBills": [
-          {
-            "date": "2026-08-12",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-005",
-            "originalAmount": 55796,
-            "remainingAmount": 507,
-            "cartons": 10
-          },
-          {
-            "date": "2026-08-12",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-006",
-            "originalAmount": 5606,
-            "remainingAmount": 5606,
-            "cartons": 1
-          },
-          {
-            "date": "2026-09-11",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-027",
-            "originalAmount": 53430,
-            "remainingAmount": 53430,
-            "cartons": 11
-          },
-          {
-            "date": "2026-09-11",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-028",
-            "originalAmount": 57056,
-            "remainingAmount": 57056,
-            "cartons": 11
-          },
-          {
-            "date": "2026-09-11",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-029",
-            "originalAmount": 34144,
-            "remainingAmount": 34144,
-            "cartons": 6
-          },
-          {
-            "date": "2026-10-31",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-068",
-            "originalAmount": 81114,
-            "remainingAmount": 81114,
-            "cartons": 18
-          },
-          {
-            "date": "2026-10-31",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-069",
-            "originalAmount": 10275,
-            "remainingAmount": 10275,
-            "cartons": 2
-          }
-        ],
-        "openingBillsSum": 242132,
-        "bills45d": [
-          {
-            "date": "2026-11-19",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-088",
-            "amount": 19951,
-            "cartons": 4,
-            "narration": "KGN 4CTNs"
-          }
-        ],
-        "billsTotal45d": 19951,
-        "payments45d": [
-          {
-            "date": "2026-11-03",
-            "voucherType": "Receipt",
-            "voucherNumber": "18",
-            "amount": 100000,
-            "modeHint": "Bank",
-            "narration": ""
-          }
-        ],
-        "paymentsTotal45d": 100000,
-        "closingBalance": 162083
+        "closingBalance": 164373
       },
       {
         "partyName": "ALAKA SHOES",
@@ -923,70 +1010,6 @@
         "payments45d": [],
         "paymentsTotal45d": 0,
         "closingBalance": 148739
-      },
-      {
-        "partyName": "SHREE ADITYA FOOT FASHION",
-        "city": "Vizianagaram",
-        "state": "Andhra Pradesh",
-        "gstin": "37CSMPS5108M1Z1",
-        "mobile": "08143183837",
-        "openingBalance": 110672,
-        "openingBills": [
-          {
-            "date": "2026-10-10",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-055",
-            "originalAmount": 110672,
-            "remainingAmount": 110672,
-            "cartons": null
-          }
-        ],
-        "openingBillsSum": 110672,
-        "bills45d": [],
-        "billsTotal45d": 0,
-        "payments45d": [],
-        "paymentsTotal45d": 0,
-        "closingBalance": 110672
-      },
-      {
-        "partyName": "SRI LAXMI NARASIMHA AGENCIES",
-        "city": "Nellore",
-        "state": "Andhra Pradesh",
-        "gstin": "37KBKPS2557F1Z2",
-        "mobile": "9603797798",
-        "openingBalance": 0,
-        "openingBills": [],
-        "openingBillsSum": 0,
-        "bills45d": [
-          {
-            "date": "2026-11-12",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-081",
-            "amount": 41858,
-            "cartons": 9,
-            "narration": "SLNA 9CTNS"
-          },
-          {
-            "date": "2026-11-13",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-082",
-            "amount": 9225,
-            "cartons": 2,
-            "narration": "SLNA 2 CTNS"
-          },
-          {
-            "date": "2026-11-16",
-            "voucherType": "Sales",
-            "voucherNumber": "SKIL-085",
-            "amount": 54076,
-            "cartons": 12,
-            "narration": "SLNA 12CTNS"
-          }
-        ],
-        "billsTotal45d": 105159,
-        "payments45d": [],
-        "paymentsTotal45d": 0,
-        "closingBalance": 105159
       },
       {
         "partyName": "SRI VENKATESWARA FOOTWEAR AND GENERAL",
@@ -1151,6 +1174,21 @@
         "closingBalance": 30382
       },
       {
+        "partyName": "MAHAVIR SHOE HOUSE",
+        "city": "Dhenkanal",
+        "state": "Odisha",
+        "gstin": "21BGYPB6336B1ZO",
+        "mobile": "",
+        "openingBalance": 0,
+        "openingBills": [],
+        "openingBillsSum": 0,
+        "bills45d": [],
+        "billsTotal45d": 0,
+        "payments45d": [],
+        "paymentsTotal45d": 0,
+        "closingBalance": 0
+      },
+      {
         "partyName": "M/S SUSHILA BOOT HOUSE",
         "city": "Brajrajnagar",
         "state": "Odisha",
@@ -1178,24 +1216,17 @@
             "amount": 50000,
             "modeHint": "Bank",
             "narration": ""
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Receipt",
+            "voucherNumber": "31",
+            "amount": 20306,
+            "modeHint": "Bank",
+            "narration": ""
           }
         ],
-        "paymentsTotal45d": 50000,
-        "closingBalance": 20306
-      },
-      {
-        "partyName": "MAHAVIR SHOE HOUSE",
-        "city": "Dhenkanal",
-        "state": "Odisha",
-        "gstin": "21BGYPB6336B1ZO",
-        "mobile": "",
-        "openingBalance": 0,
-        "openingBills": [],
-        "openingBillsSum": 0,
-        "bills45d": [],
-        "billsTotal45d": 0,
-        "payments45d": [],
-        "paymentsTotal45d": 0,
+        "paymentsTotal45d": 70306,
         "closingBalance": 0
       },
       {
@@ -1211,6 +1242,39 @@
         "billsTotal45d": 0,
         "payments45d": [],
         "paymentsTotal45d": 0,
+        "closingBalance": 0
+      },
+      {
+        "partyName": "SHREE ADITYA FOOT FASHION",
+        "city": "Vizianagaram",
+        "state": "Andhra Pradesh",
+        "gstin": "37CSMPS5108M1Z1",
+        "mobile": "08143183837",
+        "openingBalance": 110672,
+        "openingBills": [
+          {
+            "date": "2026-10-10",
+            "voucherType": "Sales",
+            "voucherNumber": "SKIL-055",
+            "originalAmount": 110672,
+            "remainingAmount": 110672,
+            "cartons": null
+          }
+        ],
+        "openingBillsSum": 110672,
+        "bills45d": [],
+        "billsTotal45d": 0,
+        "payments45d": [
+          {
+            "date": "2026-12-21",
+            "voucherType": "Receipt",
+            "voucherNumber": "32",
+            "amount": 110672,
+            "modeHint": "Bank",
+            "narration": ""
+          }
+        ],
+        "paymentsTotal45d": 110672,
         "closingBalance": 0
       },
       {
@@ -1300,11 +1364,11 @@
     "company": "SKIL LIFESTYLE LLP",
     "location": "Rayagada, Odisha",
     "group": "Sundry Creditors",
-    "periodStartIso": "2026-11-02",
-    "periodEndIso": "2026-12-17",
-    "periodLabel": "02/11/2026 to 17/12/2026",
+    "periodStartIso": "2026-11-06",
+    "periodEndIso": "2026-12-21",
+    "periodLabel": "06/11/2026 to 21/12/2026",
     "durationDays": 45,
-    "generatedAt": "2026-12-17T14:57:19.428Z",
+    "generatedAt": "2026-12-21T12:37:49.055Z",
     "rows": [
       {
         "partyName": "Ajanta Shoes India Pvt. Ltd.",
@@ -1312,14 +1376,14 @@
         "state": "West Bengal",
         "gstin": "19AAECB6793N1ZV",
         "mobile": "",
-        "openingBalance": 1223106.77,
+        "openingBalance": 1221002.77,
         "openingBills": [
           {
             "date": "2026-10-28",
             "voucherType": "Purchase",
             "voucherNumber": "66",
             "originalAmount": 518508,
-            "remainingAmount": 476854.77,
+            "remainingAmount": 474750.77,
             "cartons": 109
           },
           {
@@ -1411,7 +1475,7 @@
             "cartons": 1
           }
         ],
-        "openingBillsSum": 1223106.77,
+        "openingBillsSum": 1221002.77,
         "bills45d": [
           {
             "date": "2026-11-12",
@@ -1764,26 +1828,74 @@
             "amount": 94662,
             "cartons": 20,
             "narration": "NANDINI 20 CTNS"
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Purchase",
+            "voucherNumber": "131",
+            "amount": 185845,
+            "cartons": 40,
+            "narration": "SHARVANI 40CTNS"
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Purchase",
+            "voucherNumber": "132",
+            "amount": 27994,
+            "cartons": 6,
+            "narration": "DELIGHT 6CTNS"
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Purchase",
+            "voucherNumber": "133",
+            "amount": 12544,
+            "cartons": 2,
+            "narration": "DELIGHT 2CTNS"
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Purchase",
+            "voucherNumber": "134",
+            "amount": 71342,
+            "cartons": 11,
+            "narration": "DELIGHT 11CTNS"
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Purchase",
+            "voucherNumber": "135",
+            "amount": 124346,
+            "cartons": 27,
+            "narration": "SHARVANI 27CTNS"
+          },
+          {
+            "date": "2026-12-19",
+            "voucherType": "Purchase",
+            "voucherNumber": "136",
+            "amount": 218641,
+            "cartons": 47,
+            "narration": "SHARVANI 47CTNS"
+          },
+          {
+            "date": "2026-12-19",
+            "voucherType": "Purchase",
+            "voucherNumber": "137",
+            "amount": 59224,
+            "cartons": 13,
+            "narration": "SLNA 13CTNS"
+          },
+          {
+            "date": "2026-12-21",
+            "voucherType": "Purchase",
+            "voucherNumber": "138",
+            "amount": 142795,
+            "cartons": 30,
+            "narration": "KGN 30CTN"
           }
         ],
-        "billsTotal45d": 2353711,
+        "billsTotal45d": 3196442,
         "payments45d": [
-          {
-            "date": "2026-11-02",
-            "voucherType": "Debit Note",
-            "voucherNumber": "10",
-            "amount": 235,
-            "modeHint": "",
-            "narration": "Being rate difference rebate received from Ajanta Shoes on September 2026 purchases (invoices 1900412399 to 1900416912) as per Ajanta Credit Note #160007394 dt 02.11.2026."
-          },
-          {
-            "date": "2026-11-02",
-            "voucherType": "Debit Note",
-            "voucherNumber": "11",
-            "amount": 1869,
-            "modeHint": "",
-            "narration": "Being rate difference rebate received from Ajanta Shoes on October 2026 purchases (invoices 1900422215 to 1900424231) as per Ajanta Credit Note #160007395 dt 02.11.2026."
-          },
           {
             "date": "2026-11-18",
             "voucherType": "Debit Note",
@@ -1863,10 +1975,34 @@
             "amount": 54565.36,
             "modeHint": "5% CD",
             "narration": "Being received for 3% missing CD for Nov month"
+          },
+          {
+            "date": "2026-12-17",
+            "voucherType": "Debit Note",
+            "voucherNumber": "18",
+            "amount": 40824,
+            "modeHint": "",
+            "narration": "Being Non-Bengal HW+FTW Slab Discount @ 2.22% for Nov-26 as per Ajanta Credit Note #160008651 dt 17.12.2026."
+          },
+          {
+            "date": "2026-12-18",
+            "voucherType": "Payment",
+            "voucherNumber": "46",
+            "amount": 518508,
+            "modeHint": "Bank",
+            "narration": ""
+          },
+          {
+            "date": "2026-12-21",
+            "voucherType": "Payment",
+            "voucherNumber": "48",
+            "amount": 150000,
+            "modeHint": "Bank",
+            "narration": ""
           }
         ],
-        "paymentsTotal45d": 923019.74,
-        "closingBalance": 2653798.03
+        "paymentsTotal45d": 1630247.74,
+        "closingBalance": 2787197.03
       },
       {
         "partyName": "Cubix Footcare",
@@ -1963,22 +2099,14 @@
         "state": "Kerala",
         "gstin": "32AAAFX4582E1ZB",
         "mobile": "9961388877",
-        "openingBalance": 700089,
+        "openingBalance": 600089,
         "openingBills": [
-          {
-            "date": "2026-09-09",
-            "voucherType": "Purchase",
-            "voucherNumber": "23",
-            "originalAmount": 170306,
-            "remainingAmount": 70306,
-            "cartons": 20
-          },
           {
             "date": "2026-09-19",
             "voucherType": "Purchase",
             "voucherNumber": "35",
             "originalAmount": 267292,
-            "remainingAmount": 267292,
+            "remainingAmount": 237598,
             "cartons": 31
           },
           {
@@ -2006,7 +2134,7 @@
             "cartons": 13
           }
         ],
-        "openingBillsSum": 700089,
+        "openingBillsSum": 600089,
         "bills45d": [
           {
             "date": "2026-12-04",
@@ -2028,14 +2156,6 @@
         "billsTotal45d": 355520,
         "payments45d": [
           {
-            "date": "2026-11-04",
-            "voucherType": "Payment",
-            "voucherNumber": "32",
-            "amount": 100000,
-            "modeHint": "Bank",
-            "narration": ""
-          },
-          {
             "date": "2026-11-30",
             "voucherType": "Payment",
             "voucherNumber": "40",
@@ -2052,7 +2172,7 @@
             "narration": ""
           }
         ],
-        "paymentsTotal45d": 400000,
+        "paymentsTotal45d": 300000,
         "closingBalance": 655609
       }
     ]

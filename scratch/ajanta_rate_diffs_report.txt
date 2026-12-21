@@ -1,0 +1,201 @@
+Total Ajanta Purchases: 122
+No linked Sales: 0 | Multiple linked Sales: 1
+
+=== OVERALL AJANTA TOTALS ===
+Linked Ajanta Bills: 122
+Purchase Taxable: ₹67,23,565.26 | Sales Taxable: ₹68,08,365.46 | Net Diff: ₹84,800.20 (1.261%)
+Purchase Gross:   ₹70,59,749.50 | Sales Gross:   ₹71,48,785.00 | Net Diff: ₹89,035.50 (1.261%)
+
+Bill Taxable Diff Distribution:
+  Flat (±₹1): 30
+  Positive (>+₹1): 38
+  Negative (<-₹1): 54
+  Major (|diff| >= ₹500 or |%| >= 1%): 29
+  Loss <= -₹100: 9
+
+=== QTY MISMATCHES (BILL LEVEL) ===
+Count: 1
+{
+  ref: '1900423838',
+  pVch: '71',
+  sVch: 'SKIL-078,SKIL-071',
+  customer: 'SRI SHARVANI TRADERS/DELIGHT FOOT WEAR',
+  pQty: 672,
+  sQty: 1344,
+  pDate: '20261031'
+}
+
+=== ITEM NAME MISMATCHES / MISSING ON ONE SIDE ===
+Count: 0
+
+=== ALL MAJOR BILL-LEVEL DIFFERENCES (|TaxDiff| >= ₹500 OR |%| >= 1%, sorted by TaxDiff asc) ===
+  P# 19 21-08-2026 -> SKIL-019 | Ref:1900405893 | M/S.SHREE FOOTWEAR           | P:₹  71,970.36 | S:₹  70,681.83 | Diff:₹-1,288.53 (-1.79%)
+  P# 97 23-11-2026 -> SKIL-098 | Ref:1900429137 | SRI VENKATESWARA FOOTWEAR AN | P:₹  48,191.16 | S:₹  47,236.43 | Diff:₹  -954.73 (-1.98%)
+  P# 49 30-09-2026 -> SKIL-049 | Ref:1900417853 | M/S.SHREE FOOTWEAR           | P:₹   8,283.12 | S:₹   8,414.25 | Diff:+₹   131.13 (+1.58%)
+  P# 57 31-10-2026 -> SKIL-057 | Ref:1900424350 | M/S.SHREE FOOTWEAR           | P:₹   4,424.88 | S:₹   4,557.15 | Diff:+₹   132.27 (+2.99%)
+  P#116 07-12-2026 -> SKIL-117 | Ref:1900433494 | M/s Sri Brundabana Enterpris | P:₹  16,846.56 | S:₹  17,092.94 | Diff:+₹   246.38 (+1.46%)
+  P# 38 27-09-2026 -> SKIL-038 | Ref:1900415903 | M/s Sri Brundabana Enterpris | P:₹   9,959.52 | S:₹  10,257.00 | Diff:+₹   297.48 (+2.99%)
+  P# 31 16-09-2026 -> SKIL-031 | Ref:1900412399 | M/S.SHREE FOOTWEAR           | P:₹  19,989.00 | S:₹  20,357.25 | Diff:+₹   368.25 (+1.84%)
+  P# 64 28-10-2026 -> SKIL-064 | Ref:1900422267 | ALAKA SHOES                  | P:₹  28,378.62 | S:₹  28,775.10 | Diff:+₹   396.48 (+1.40%)
+  P# 20 11-08-2026 -> SKIL-020 | Ref:1900403625 | M/S.SHREE FOOTWEAR           | P:₹  33,098.40 | S:₹  33,521.02 | Diff:+₹   422.62 (+1.28%)
+  P#102 25-11-2026 -> SKIL-106 | Ref:1900429720 | M/S.SHREE FOOTWEAR           | P:₹  20,829.00 | S:₹  21,292.95 | Diff:+₹   463.95 (+2.23%)
+  P# 76 31-10-2026 -> SKIL-076 | Ref:1900424427 | M/S.SHREE FOOTWEAR           | P:₹  20,984.64 | S:₹  21,489.37 | Diff:+₹   504.73 (+2.41%)
+  P# 52 30-09-2026 -> SKIL-052 | Ref:1900417925 | M/S SRI BRUNDABAN ENTERPRISE | P:₹  61,896.78 | S:₹  62,410.59 | Diff:+₹   513.81 (+0.83%)
+  P# 59 26-10-2026 -> SKIL-059 | Ref:1900421530 | M/s Sri Brundabana Enterpris | P:₹  17,699.52 | S:₹  18,228.60 | Diff:+₹   529.08 (+2.99%)
+  P# 75 31-10-2026 -> SKIL-075 | Ref:1900424392 | M/S.SHREE FOOTWEAR           | P:₹  17,699.52 | S:₹  18,228.60 | Diff:+₹   529.08 (+2.99%)
+  P# 63 27-10-2026 -> SKIL-063 | Ref:1900422025 | SRI LAKSHMI GAYATRI CHAPPELS | P:₹  71,071.44 | S:₹  71,728.87 | Diff:+₹   657.43 (+0.93%)
+  P# 66 28-10-2026 -> SKIL-066 | Ref:1900422215 | ALAKA SHOES                  | P:₹4,93,817.16 | S:₹4,94,547.52 | Diff:+₹   730.36 (+0.15%)
+  P# 44 29-09-2026 -> SKIL-044 | Ref:1900416912 | M/s Sri Brundabana Enterpris | P:₹  36,525.72 | S:₹  37,314.37 | Diff:+₹   788.65 (+2.16%)
+  P#132 18-12-2026 -> SKIL-133 | Ref:1900436337 | DELIGHT FOOT WEAR            | P:₹  26,660.64 | S:₹  27,457.05 | Diff:+₹   796.41 (+2.99%)
+  P# 48 30-09-2026 -> SKIL-048 | Ref:1900417852 | M/S SRI BRUNDABAN ENTERPRISE | P:₹  26,716.80 | S:₹  27,514.20 | Diff:+₹   797.40 (+2.98%)
+  P#111 30-11-2026 -> SKIL-112 | Ref:1900432196 | M/S.SHREE FOOTWEAR           | P:₹  48,920.40 | S:₹  49,843.05 | Diff:+₹   922.65 (+1.89%)
+  P#126 12-12-2026 -> SKIL-127 | Ref:1900433803 | M/S.SHREE FOOTWEAR           | P:₹  44,612.64 | S:₹  45,628.57 | Diff:+₹ 1,015.93 (+2.28%)
+  P#  1 12-08-2026 -> SKIL-001 | Ref:1900402723 | M/s Sri Brundabana Enterpris | P:₹  41,332.56 | S:₹  42,371.54 | Diff:+₹ 1,038.98 (+2.51%)
+  P# 89 19-11-2026 -> SKIL-090 | Ref:1900428079 | M/s Sri Brundabana Enterpris | P:₹  94,510.56 | S:₹  95,585.83 | Diff:+₹ 1,075.27 (+1.14%)
+  P# 21 31-08-2026 -> SKIL-021 | Ref:1900408353 | M/s Sri Brundabana Enterpris | P:₹1,50,038.88 | S:₹1,51,384.87 | Diff:+₹ 1,345.99 (+0.90%)
+  P#  3 12-08-2026 -> SKIL-003 | Ref:1900402782 | M/s Sri Brundabana Enterpris | P:₹  59,077.92 | S:₹  60,464.31 | Diff:+₹ 1,386.39 (+2.35%)
+  P# 62 27-10-2026 -> SKIL-062 | Ref:1900421995 | SRI LAKSHMI GAYATRI CHAPPELS | P:₹  75,519.12 | S:₹  78,170.70 | Diff:+₹ 2,651.58 (+3.51%)
+  P#  2 12-08-2026 -> SKIL-002 | Ref:1900402722 | DELIGHT FOOT WEAR            | P:₹1,45,384.32 | S:₹1,48,727.81 | Diff:+₹ 3,343.49 (+2.30%)
+  P# 95 19-11-2026 -> SKIL-096 | Ref:1900428205 | M/s Sri Brundabana Enterpris | P:₹1,79,168.70 | S:₹1,88,427.66 | Diff:+₹ 9,258.96 (+5.17%)
+  P# 71 31-10-2026 -> SKIL-078,SKIL-071 | Ref:1900423838 | SRI SHARVANI TRADERS / DELIG | P:₹  57,126.24 | S:₹1,14,231.00 | Diff:+₹57,104.76 (+99.96%)
+
+=== ALL NEGATIVE BILLS (TaxDiff < -₹100, sorted worst first) ===
+  P# 19 21-08-2026 -> SKIL-019 | Ref:1900405893 | M/S.SHREE FOOTWEAR           | P:₹  71,970.36 | S:₹  70,681.83 | Diff:₹-1,288.53 (-1.79%)
+  P# 97 23-11-2026 -> SKIL-098 | Ref:1900429137 | SRI VENKATESWARA FOOTWEAR AN | P:₹  48,191.16 | S:₹  47,236.43 | Diff:₹  -954.73 (-1.98%)
+  P#127 15-12-2026 -> SKIL-128 | Ref:1900435056 | SRI SHARVANI TRADERS         | P:₹  46,110.00 | S:₹  45,712.50 | Diff:₹  -397.50 (-0.86%)
+  P# 11 13-08-2026 -> SKIL-011 | Ref:1900404091 | M/S.SHREE FOOTWEAR           | P:₹  67,615.32 | S:₹  67,295.12 | Diff:₹  -320.20 (-0.47%)
+  P# 88 19-11-2026 -> SKIL-089 | Ref:1900428078 | M/S.SHREE FOOTWEAR           | P:₹  28,746.00 | S:₹  28,500.74 | Diff:₹  -245.26 (-0.85%)
+  P#  5 12-08-2026 -> SKIL-005 | Ref:1900402693 | K G N FOOTWARE               | P:₹  53,376.30 | S:₹  53,138.63 | Diff:₹  -237.67 (-0.45%)
+  P#  7 12-08-2026 -> SKIL-007 | Ref:1900402797 | M/s Sri Brundabana Enterpris | P:₹  80,256.60 | S:₹  80,048.80 | Diff:₹  -207.80 (-0.26%)
+  P# 87 19-11-2026 -> SKIL-088 | Ref:1900428077 | K G N FOOTWARE               | P:₹  19,164.00 | S:₹  19,000.50 | Diff:₹  -163.50 (-0.85%)
+  P# 80 12-11-2026 -> SKIL-081 | Ref:1900426153 | SRI LAXMI NARASIMHA AGENCIES | P:₹  39,990.24 | S:₹  39,864.36 | Diff:₹  -125.88 (-0.31%)
+
+=== ALL LINE-ITEM RATE DIFFERENCES >= ₹2.00/PAIR OR >= 1.5% (sorted by |rateDiff| desc) ===
+Total matched lines: 765 | Lines with |rateDiff| >= ₹2/pair or >= 1.5%: 150
+
+--- NEGATIVE MAJOR LINE RATE DIFFS (Sales Rate < Purchase Rate): 6 lines ---
+  P# 19 21-08-2026 -> SKIL-019 | M/S.SHREE FOOTWEAR     | AJ CG 21028/4 06/10 MRP259/-         | Qty P:36/S:36 | P@₹189.89 -> S@₹154.17 (Δ-35.72 / -18.81%) | AmtΔ:₹-1,285.97
+  P# 97 23-11-2026 -> SKIL-098 | SRI VENKATESWARA FOOTW | AJ PUG 8482/1 06/09 MRP309.75/-      | Qty P:90/S:90 | P@₹194.94 -> S@₹184.38 (Δ-10.56 / -5.42%) | AmtΔ:₹-950.85
+  P# 11 13-08-2026 -> SKIL-011 | M/S.SHREE FOOTWEAR     | AJ PUG 8482E/9 06/10 MRP309.75/-     | Qty P:30/S:30 | P@₹194.94 -> S@₹184.38 (Δ-10.56 / -5.42%) | AmtΔ:₹-316.95
+  P#  2 12-08-2026 -> SKIL-002 | DELIGHT FOOT WEAR      | AJ CG 40 SKY 07/10 MRP319/-          | Qty P:24/S:24 | P@₹184.37 -> S@₹172.62 (Δ-11.75 / -6.37%) | AmtΔ:₹-282.03
+  P#  5 12-08-2026 -> SKIL-005 | K G N FOOTWARE         | AJ PUL 979E/CH+MR 04/07 MRP229.75/-  | Qty P:30/S:30 | P@₹144.60 -> S@₹136.76 (Δ-7.84 / -5.42%) | AmtΔ:₹-235.31
+  P#  7 12-08-2026 -> SKIL-007 | M/s Sri Brundabana Ent | AJ PGA 1907E/4 05/09 MRP199.75/-     | Qty P:30/S:30 | P@₹125.72 -> S@₹118.90 (Δ-6.82 / -5.42%) | AmtΔ:₹-204.60
+
+--- POSITIVE MAJOR LINE RATE DIFFS (Sales Rate > Purchase Rate): 144 lines ---
+  P# 95 19-11-2026 -> SKIL-096 | M/s Sri Brundabana Ent | AJ SPL 2035/8 GREY-PINK 05/08 MRP699/- | Qty P:30/S:30 | P@₹356.54 -> S@₹416.07 (Δ+59.53 / +16.70%) | AmtΔ:+₹1,785.86
+  P# 95 19-11-2026 -> SKIL-096 | M/s Sri Brundabana Ent | AJ SSL 5127/3 BEIGE 05/08 MRP699/-   | Qty P:24/S:24 | P@₹377.25 -> S@₹416.07 (Δ+38.82 / +10.29%) | AmtΔ:+₹931.65
+  P# 95 19-11-2026 -> SKIL-096 | M/s Sri Brundabana Ent | AJ SSL 5127/9 BLUE 05/09 MRP699/-    | Qty P:24/S:24 | P@₹377.25 -> S@₹416.07 (Δ+38.82 / +10.29%) | AmtΔ:+₹931.65
+  P# 95 19-11-2026 -> SKIL-096 | M/s Sri Brundabana Ent | AJ SSL 5127/2 CHERRY 05/09 MRP699/-  | Qty P:24/S:24 | P@₹377.25 -> S@₹416.07 (Δ+38.82 / +10.29%) | AmtΔ:+₹931.65
+  P# 95 19-11-2026 -> SKIL-096 | M/s Sri Brundabana Ent | AJ SSL 5130/9 BLUE 05/09 MRP699/-    | Qty P:24/S:24 | P@₹377.25 -> S@₹416.07 (Δ+38.82 / +10.29%) | AmtΔ:+₹931.65
+  P# 95 19-11-2026 -> SKIL-096 | M/s Sri Brundabana Ent | AJ SSL 5130/8 GREY 05/09 MRP699/-    | Qty P:24/S:24 | P@₹377.25 -> S@₹416.07 (Δ+38.82 / +10.29%) | AmtΔ:+₹931.65
+  P# 95 19-11-2026 -> SKIL-096 | M/s Sri Brundabana Ent | AJ SSL 5130/83 PEACH 05/08 MRP699/-  | Qty P:24/S:24 | P@₹377.25 -> S@₹416.07 (Δ+38.82 / +10.29%) | AmtΔ:+₹931.65
+  P# 95 19-11-2026 -> SKIL-096 | M/s Sri Brundabana Ent | AJ SL 320/72 TEAL 05/08 MRP659/-     | Qty P:24/S:24 | P@₹355.67 -> S@₹392.26 (Δ+36.59 / +10.29%) | AmtΔ:+₹878.22
+  P# 95 19-11-2026 -> SKIL-096 | M/s Sri Brundabana Ent | AJ SL 320/80 WINE 05/08 MRP659/-     | Qty P:24/S:24 | P@₹355.67 -> S@₹392.26 (Δ+36.59 / +10.29%) | AmtΔ:+₹878.22
+  P# 62 27-10-2026 -> SKIL-062 | SRI LAKSHMI GAYATRI CH | AJ IMP 2014 BRONZE 06/09 MRP235/-    | Qty P:48/S:48 | P@₹125.37 -> S@₹139.88 (Δ+14.51 / +11.57%) | AmtΔ:+₹696.54
+  P# 62 27-10-2026 -> SKIL-062 | SRI LAKSHMI GAYATRI CH | AJ IMP 2014 DP.S.BLUE 06/09 MRP235/- | Qty P:48/S:48 | P@₹125.37 -> S@₹139.88 (Δ+14.51 / +11.57%) | AmtΔ:+₹696.54
+  P#  1 12-08-2026 -> SKIL-001 | M/s Sri Brundabana Ent | AJ PORI 26 S.GREEN 03/06 MRP159/-    | Qty P:60/S:60 | P@₹85.02 -> S@₹94.64 (Δ+9.62 / +11.32%) | AmtΔ:+₹577.42
+  P#  2 12-08-2026 -> SKIL-002 | DELIGHT FOOT WEAR      | AJ PORI 26 P.BLUE 05/08 MRP159/-     | Qty P:60/S:60 | P@₹85.02 -> S@₹94.64 (Δ+9.62 / +11.32%) | AmtΔ:+₹577.42
+  P#  2 12-08-2026 -> SKIL-002 | DELIGHT FOOT WEAR      | AJ PORI 28 LAV 05/08 MRP159/-        | Qty P:60/S:60 | P@₹85.02 -> S@₹94.64 (Δ+9.62 / +11.32%) | AmtΔ:+₹577.42
+  P#  2 12-08-2026 -> SKIL-002 | DELIGHT FOOT WEAR      | AJ PORI 32 LAV 05/08 MRP159/-        | Qty P:60/S:60 | P@₹85.02 -> S@₹94.64 (Δ+9.62 / +11.32%) | AmtΔ:+₹577.42
+  P#  2 12-08-2026 -> SKIL-002 | DELIGHT FOOT WEAR      | AJ PORI 33 MAGENTA 05/07 MRP159/-    | Qty P:60/S:60 | P@₹85.02 -> S@₹94.64 (Δ+9.62 / +11.32%) | AmtΔ:+₹577.42
+  P#  2 12-08-2026 -> SKIL-002 | DELIGHT FOOT WEAR      | AJ PORI 33 P.BLUE 05/08 MRP159/-     | Qty P:60/S:60 | P@₹85.02 -> S@₹94.64 (Δ+9.62 / +11.32%) | AmtΔ:+₹577.42
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ ECO 14 DK.MEHENDI 07/10 MRP159/-  | Qty P:96/S:96 | P@₹88.70 -> S@₹94.64 (Δ+5.94 / +6.70%) | AmtΔ:+₹570.60
+  P# 21 31-08-2026 -> SKIL-021 | M/s Sri Brundabana Ent | AJ LOOK 09 BRONZE 06/09 MRP189/-     | Qty P:96/S:96 | P@₹106.56 -> S@₹112.50 (Δ+5.94 / +5.57%) | AmtΔ:+₹570.24
+  P#  1 12-08-2026 -> SKIL-001 | M/s Sri Brundabana Ent | AJ NANO 09 DP.CYAN 09/01 MRP129/-    | Qty P:60/S:60 | P@₹68.98 -> S@₹76.79 (Δ+7.81 / +11.32%) | AmtΔ:+₹468.45
+  P#  3 12-08-2026 -> SKIL-003 | M/s Sri Brundabana Ent | AJ NANO 09 DP.CYAN 09/01 MRP129/-    | Qty P:60/S:60 | P@₹68.98 -> S@₹76.79 (Δ+7.81 / +11.32%) | AmtΔ:+₹468.45
+  P# 20 11-08-2026 -> SKIL-020 | M/S.SHREE FOOTWEAR     | AJ NANO 08 DP.BLUE 09/01 MRP129/-    | Qty P:60/S:60 | P@₹68.99 -> S@₹76.79 (Δ+7.80 / +11.30%) | AmtΔ:+₹467.85
+  P# 31 16-09-2026 -> SKIL-031 | M/S.SHREE FOOTWEAR     | AJ NANO 08 DP.BLUE 09/01 MRP129/-    | Qty P:60/S:60 | P@₹68.99 -> S@₹76.79 (Δ+7.80 / +11.30%) | AmtΔ:+₹467.85
+  P#102 25-11-2026 -> SKIL-106 | M/S.SHREE FOOTWEAR     | AJ NANO 07 P.BLUE 09/01 MRP129/-     | Qty P:60/S:60 | P@₹68.99 -> S@₹76.79 (Δ+7.80 / +11.30%) | AmtΔ:+₹467.85
+  P# 38 27-09-2026 -> SKIL-038 | M/s Sri Brundabana Ent | AJ CG 39 TAN 06/10 MRP359/-          | Qty P:48/S:48 | P@₹207.49 -> S@₹213.69 (Δ+6.20 / +2.99%) | AmtΔ:+₹297.48
+  P# 44 29-09-2026 -> SKIL-044 | M/s Sri Brundabana Ent | AJ CG 39 TAN 06/10 MRP359/-          | Qty P:48/S:48 | P@₹207.49 -> S@₹213.69 (Δ+6.20 / +2.99%) | AmtΔ:+₹297.48
+  P# 62 27-10-2026 -> SKIL-062 | SRI LAKSHMI GAYATRI CH | AJ CG 47 N.BL/RED 07/10 MRP329/-     | Qty P:48/S:48 | P@₹190.15 -> S@₹195.83 (Δ+5.68 / +2.99%) | AmtΔ:+₹272.70
+  P#110 30-11-2026 -> SKIL-111 | M/S.SHREE FOOTWEAR     | AJ CG 40 SKY 06/10 MRP319/-          | Qty P:48/S:48 | P@₹184.37 -> S@₹189.88 (Δ+5.51 / +2.99%) | AmtΔ:+₹264.54
+  P#111 30-11-2026 -> SKIL-112 | M/S.SHREE FOOTWEAR     | AJ CG 37 N.BLUE 07/10 MRP319/-       | Qty P:48/S:48 | P@₹184.37 -> S@₹189.88 (Δ+5.51 / +2.99%) | AmtΔ:+₹264.54
+  P#111 30-11-2026 -> SKIL-112 | M/S.SHREE FOOTWEAR     | AJ CG 40 OLIVE 06/10 MRP319/-        | Qty P:48/S:48 | P@₹184.37 -> S@₹189.88 (Δ+5.51 / +2.99%) | AmtΔ:+₹264.54
+  P#126 12-12-2026 -> SKIL-127 | M/S.SHREE FOOTWEAR     | AJ CG 37 BLACK 06/10 MRP319/-        | Qty P:48/S:48 | P@₹184.37 -> S@₹189.88 (Δ+5.51 / +2.99%) | AmtΔ:+₹264.54
+  P# 61 26-10-2026 -> SKIL-061 | M/s Sri Brundabana Ent | AJ SG 449/6 WHITE-TEAL 06/10 MRP599/- | Qty P:24/S:24 | P@₹346.19 -> S@₹356.55 (Δ+10.36 / +2.99%) | AmtΔ:+₹248.64
+  P#116 07-12-2026 -> SKIL-117 | M/s Sri Brundabana Ent | AJ SG 449/6 WHITE-TEAL 06/10 MRP599/- | Qty P:24/S:24 | P@₹346.19 -> S@₹356.55 (Δ+10.36 / +2.99%) | AmtΔ:+₹248.64
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ BETA 07 B.BLUE 07/10 MRP143/-     | Qty P:96/S:96 | P@₹82.75 -> S@₹85.12 (Δ+2.37 / +2.86%) | AmtΔ:+₹227.40
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ BETA 10 RED 06/10 MRP143/-        | Qty P:96/S:96 | P@₹82.75 -> S@₹85.12 (Δ+2.37 / +2.86%) | AmtΔ:+₹227.40
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ DODO 04 WINE 09/01 MRP135/-       | Qty P:60/S:60 | P@₹76.80 -> S@₹80.36 (Δ+3.56 / +4.63%) | AmtΔ:+₹213.37
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ DODO 05 LT.GRN 09/01 MRP135/-     | Qty P:60/S:60 | P@₹76.80 -> S@₹80.36 (Δ+3.56 / +4.63%) | AmtΔ:+₹213.37
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ DODO 14 LT.GRN 09/01 MRP135/-     | Qty P:60/S:60 | P@₹76.80 -> S@₹80.36 (Δ+3.56 / +4.63%) | AmtΔ:+₹213.37
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ DODO 15 SKY 09/01 MRP135/-        | Qty P:60/S:60 | P@₹76.80 -> S@₹80.36 (Δ+3.56 / +4.63%) | AmtΔ:+₹213.37
+  P# 62 27-10-2026 -> SKIL-062 | SRI LAKSHMI GAYATRI CH | AJ CG 34 5-FINGER BLK 06/10 MRP469/- | Qty P:24/S:24 | P@₹271.06 -> S@₹279.17 (Δ+8.11 / +2.99%) | AmtΔ:+₹194.61
+  P# 62 27-10-2026 -> SKIL-062 | SRI LAKSHMI GAYATRI CH | AJ CG 34 5-FINGER BRN 06/10 MRP469/- | Qty P:24/S:24 | P@₹271.06 -> S@₹279.17 (Δ+8.11 / +2.99%) | AmtΔ:+₹194.61
+  P# 62 27-10-2026 -> SKIL-062 | SRI LAKSHMI GAYATRI CH | AJ CG 34 5-FINGER OLV 06/10 MRP469/- | Qty P:24/S:24 | P@₹271.06 -> S@₹279.17 (Δ+8.11 / +2.99%) | AmtΔ:+₹194.61
+  P#  3 12-08-2026 -> SKIL-003 | M/s Sri Brundabana Ent | AJ CG 39 TAN 06/10 MRP359/-          | Qty P:24/S:24 | P@₹207.49 -> S@₹213.69 (Δ+6.20 / +2.99%) | AmtΔ:+₹148.74
+  P# 48 30-09-2026 -> SKIL-048 | M/S SRI BRUNDABAN ENTE | AJ CG 55 SKY 06/10 MRP349/-          | Qty P:24/S:24 | P@₹201.71 -> S@₹207.74 (Δ+6.03 / +2.99%) | AmtΔ:+₹144.66
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ CG 55 DK.GREY 06/10 MRP349/-      | Qty P:24/S:24 | P@₹201.71 -> S@₹207.74 (Δ+6.03 / +2.99%) | AmtΔ:+₹144.66
+  P# 89 19-11-2026 -> SKIL-090 | M/s Sri Brundabana Ent | AJ CG 70 BLACK 06/10 MRP349/-        | Qty P:24/S:24 | P@₹201.72 -> S@₹207.74 (Δ+6.02 / +2.98%) | AmtΔ:+₹144.42
+  P# 43 29-09-2026 -> SKIL-043 | SRI SHARVANI TRADERS   | AJ DIVA 105 DK.CYAN 05/07 MRP127/-   | Qty P:60/S:60 | P@₹73.25 -> S@₹75.59 (Δ+2.34 / +3.20%) | AmtΔ:+₹140.62
+  P# 42 28-09-2026 -> SKIL-042 | SRI SHARVANI TRADERS   | AJ CG 47 N.BL/SKY 06/10 MRP329/-     | Qty P:24/S:24 | P@₹190.15 -> S@₹195.83 (Δ+5.68 / +2.99%) | AmtΔ:+₹136.35
+  P# 62 27-10-2026 -> SKIL-062 | SRI LAKSHMI GAYATRI CH | AJ CG 47 DK.GRY/LT.GRY 07/10 MRP329/- | Qty P:24/S:24 | P@₹190.15 -> S@₹195.83 (Δ+5.68 / +2.99%) | AmtΔ:+₹136.35
+  P# 62 27-10-2026 -> SKIL-062 | SRI LAKSHMI GAYATRI CH | AJ CG 47 N.BL/SKY 06/10 MRP329/-     | Qty P:24/S:24 | P@₹190.15 -> S@₹195.83 (Δ+5.68 / +2.99%) | AmtΔ:+₹136.35
+  P#132 18-12-2026 -> SKIL-133 | DELIGHT FOOT WEAR      | AJ CG 59 N.BLUE 06/10 MRP323/-       | Qty P:24/S:24 | P@₹186.69 -> S@₹192.26 (Δ+5.57 / +2.98%) | AmtΔ:+₹133.74
+  P# 48 30-09-2026 -> SKIL-048 | M/S SRI BRUNDABAN ENTE | AJ CG 3040 N.BLUE 06/10 MRP321/-     | Qty P:24/S:24 | P@₹185.53 -> S@₹191.07 (Δ+5.54 / +2.99%) | AmtΔ:+₹132.93
+  P#126 12-12-2026 -> SKIL-127 | M/S.SHREE FOOTWEAR     | AJ CG 37 AQUA 06/10 MRP321/-         | Qty P:24/S:24 | P@₹185.53 -> S@₹191.07 (Δ+5.54 / +2.99%) | AmtΔ:+₹132.93
+  P#132 18-12-2026 -> SKIL-133 | DELIGHT FOOT WEAR      | AJ CG 37 BLK-BGE-MHD 06/09 MRP321/-  | Qty P:24/S:24 | P@₹185.53 -> S@₹191.07 (Δ+5.54 / +2.99%) | AmtΔ:+₹132.93
+  P#132 18-12-2026 -> SKIL-133 | DELIGHT FOOT WEAR      | AJ CG 37 BLK-YLW-MHD 06/10 MRP321/-  | Qty P:24/S:24 | P@₹185.53 -> S@₹191.07 (Δ+5.54 / +2.99%) | AmtΔ:+₹132.93
+  P#  2 12-08-2026 -> SKIL-002 | DELIGHT FOOT WEAR      | AJ CG 40 N.BLUE 07/10 MRP319/-       | Qty P:24/S:24 | P@₹184.37 -> S@₹189.88 (Δ+5.51 / +2.99%) | AmtΔ:+₹132.27
+  P#  2 12-08-2026 -> SKIL-002 | DELIGHT FOOT WEAR      | AJ CG 44 N.BLUE 07/10 MRP319/-       | Qty P:24/S:24 | P@₹184.37 -> S@₹189.88 (Δ+5.51 / +2.99%) | AmtΔ:+₹132.27
+  P#  3 12-08-2026 -> SKIL-003 | M/s Sri Brundabana Ent | AJ CG 37 AQUA 06/10 MRP319/-         | Qty P:24/S:24 | P@₹184.37 -> S@₹189.88 (Δ+5.51 / +2.99%) | AmtΔ:+₹132.27
+  P#  3 12-08-2026 -> SKIL-003 | M/s Sri Brundabana Ent | AJ CG 37 OLIVE 07/10 MRP319/-        | Qty P:24/S:24 | P@₹184.37 -> S@₹189.88 (Δ+5.51 / +2.99%) | AmtΔ:+₹132.27
+  P#  3 12-08-2026 -> SKIL-003 | M/s Sri Brundabana Ent | AJ CG 37 P.BLUE 06/10 MRP319/-       | Qty P:24/S:24 | P@₹184.37 -> S@₹189.88 (Δ+5.51 / +2.99%) | AmtΔ:+₹132.27
+  ... and 84 more positive lines
+
+=== LINE-LEVEL QTY MISMATCHES (on matched item names) ===
+Count: 4
+  P#71 31-10-2026 -> SKIL-078,SKIL-071 | SRI SHARVANI TRADERS/DELIGHT FOOT WEAR | AJ CUSHION 024 BLUE 04/05 MRP137/- | PQty:240 (₹19,576.80) vs SQty:480 (₹39,144.00)
+  P#71 31-10-2026 -> SKIL-078,SKIL-071 | SRI SHARVANI TRADERS/DELIGHT FOOT WEAR | AJ CUSHION 024 BLUE 06/10 MRP146/- | PQty:240 (₹20,860.80) vs SQty:480 (₹41,715.00)
+  P#71 31-10-2026 -> SKIL-078,SKIL-071 | SRI SHARVANI TRADERS/DELIGHT FOOT WEAR | AJ CUSHION 024 BLUE 06/09 MRP146/- | PQty:96 (₹8,344.32) vs SQty:192 (₹16,686.00)
+  P#71 31-10-2026 -> SKIL-078,SKIL-071 | SRI SHARVANI TRADERS/DELIGHT FOOT WEAR | AJ CUSHION 024 07/10 MRP146/- | PQty:96 (₹8,344.32) vs SQty:192 (₹16,686.00)
+
+=== MONTHLY BREAKDOWN (AJANTA PURCH vs SALES TAXABLE) ===
+  2026-08 | 22 bills | P:₹11,92,130.34 | S:₹11,97,529.28 | Diff:+₹  5,398.94 (0.45%)
+  2026-09 | 29 bills | P:₹ 9,97,322.76 | S:₹10,01,065.68 | Diff:+₹  3,742.92 (0.38%)
+  2026-10 | 19 bills | P:₹14,89,885.92 | S:₹15,53,364.09 | Diff:+₹ 63,478.17 (4.26%)
+  2026-11 | 33 bills | P:₹17,32,233.66 | S:₹17,42,583.57 | Diff:+₹ 10,349.91 (0.60%)
+  2026-12 | 19 bills | P:₹13,11,992.58 | S:₹13,13,822.84 | Diff:+₹  1,830.26 (0.14%)
+
+=== CUSTOMER BREAKDOWN (AJANTA PURCH vs SALES TAXABLE) ===
+  SRI VENKATESWARA FOOTWEAR AND GENERAL      |  4 bills | P:₹ 1,00,756.20 | S:₹   99,794.33 | Diff:₹   -961.87 (-0.95%)
+  K G N FOOTWARE                             | 10 bills | P:₹ 4,88,364.36 | S:₹ 4,88,162.03 | Diff:₹   -202.33 (-0.04%)
+  SRI SHARVANI TRADERS                       | 11 bills | P:₹12,14,253.12 | S:₹12,14,091.51 | Diff:₹   -161.61 (-0.01%)
+  SRI LAXMI NARASIMHA AGENCIES               |  4 bills | P:₹ 1,56,690.84 | S:₹ 1,56,545.24 | Diff:₹   -145.60 (-0.09%)
+  JYOTHI FOOT WEAR                           |  9 bills | P:₹ 4,86,265.44 | S:₹ 4,86,167.85 | Diff:₹    -97.59 (-0.02%)
+  NANDINI FOOTWEAR                           |  1 bills | P:₹   90,153.96 | S:₹   90,137.25 | Diff:₹    -16.71 (-0.02%)
+  ALAKA SHOES                                |  3 bills | P:₹ 5,33,874.78 | S:₹ 5,35,001.17 | Diff:+₹  1,126.39 (0.21%)
+  M/S SRI BRUNDABAN ENTERPRISES, MALKANGIRI  |  3 bills | P:₹   94,310.28 | S:₹   95,621.23 | Diff:+₹  1,310.95 (1.39%)
+  SRI LAKSHMI GAYATRI CHAPPELS               |  3 bills | P:₹ 4,47,306.24 | S:₹ 4,50,562.57 | Diff:+₹  3,256.33 (0.73%)
+  M/S.SHREE FOOTWEAR                         | 42 bills | P:₹16,65,133.08 | S:₹16,68,470.10 | Diff:+₹  3,337.02 (0.20%)
+  DELIGHT FOOT WEAR                          |  9 bills | P:₹ 4,40,499.48 | S:₹ 4,44,655.57 | Diff:+₹  4,156.09 (0.94%)
+  M/s Sri Brundabana Enterprises, Rayagada   | 22 bills | P:₹ 9,48,831.24 | S:₹ 9,64,925.61 | Diff:+₹ 16,094.37 (1.70%)
+  SRI SHARVANI TRADERS / DELIGHT FOOT WEAR   |  1 bills | P:₹   57,126.24 | S:₹ 1,14,231.00 | Diff:+₹ 57,104.76 (99.96%)
+
+=== TOP 25 NEGATIVE LINE AMOUNT DIFFS (EVEN SMALL ₹/PAIR) ===
+  P# 19 21-08-2026 -> SKIL-019 | M/S.SHREE FOOTWEAR     | AJ CG 21028/4 06/10 MRP259/-         | Qty:  36 | P@₹189.89 -> S@₹154.17 (Δ-35.72) | AmtΔ:₹-1,285.97
+  P# 97 23-11-2026 -> SKIL-098 | SRI VENKATESWARA FOOTW | AJ PUG 8482/1 06/09 MRP309.75/-      | Qty:  90 | P@₹194.94 -> S@₹184.38 (Δ-10.56) | AmtΔ:₹-950.85
+  P# 11 13-08-2026 -> SKIL-011 | M/S.SHREE FOOTWEAR     | AJ PUG 8482E/9 06/10 MRP309.75/-     | Qty:  30 | P@₹194.94 -> S@₹184.38 (Δ-10.56) | AmtΔ:₹-316.95
+  P#  2 12-08-2026 -> SKIL-002 | DELIGHT FOOT WEAR      | AJ CG 40 SKY 07/10 MRP319/-          | Qty:  24 | P@₹184.37 -> S@₹172.62 (Δ-11.75) | AmtΔ:₹-282.03
+  P#  5 12-08-2026 -> SKIL-005 | K G N FOOTWARE         | AJ PUL 979E/CH+MR 04/07 MRP229.75/-  | Qty:  30 | P@₹144.60 -> S@₹136.76 (Δ-7.84) | AmtΔ:₹-235.31
+  P#  7 12-08-2026 -> SKIL-007 | M/s Sri Brundabana Ent | AJ PGA 1907E/4 05/09 MRP199.75/-     | Qty:  30 | P@₹125.72 -> S@₹118.90 (Δ-6.82) | AmtΔ:₹-204.60
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ CARINA/2 03/07 MRP128/-           | Qty: 300 | P@₹76.85 -> S@₹76.19 (Δ-0.66) | AmtΔ:₹-198.75
+  P# 88 19-11-2026 -> SKIL-089 | M/S.SHREE FOOTWEAR     | AJ CPL 1001 ONION 05/08 MRP133/-     | Qty: 180 | P@₹79.85 -> S@₹79.17 (Δ-0.68) | AmtΔ:₹-122.63
+  P# 88 19-11-2026 -> SKIL-089 | M/S.SHREE FOOTWEAR     | AJ CPL 1001 S.GRN 05/08 MRP133/-     | Qty: 180 | P@₹79.85 -> S@₹79.17 (Δ-0.68) | AmtΔ:₹-122.63
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ CEL 105 MAGENTA 04/07 MRP127/-    | Qty: 180 | P@₹76.25 -> S@₹75.59 (Δ-0.66) | AmtΔ:₹-118.13
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ CEL 110 ONION 05/07 MRP127/-      | Qty: 180 | P@₹76.25 -> S@₹75.59 (Δ-0.66) | AmtΔ:₹-118.13
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ CEL 1023 DP.S.BLUE 03/06 MRP120/- | Qty: 180 | P@₹72.05 -> S@₹71.43 (Δ-0.62) | AmtΔ:₹-111.38
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ CEL 1023 S.GRN 04/07 MRP120/-     | Qty: 180 | P@₹72.05 -> S@₹71.43 (Δ-0.62) | AmtΔ:₹-111.38
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ FEMINA NP 76 F.GREEN 05/07 MRP140/- | Qty: 120 | P@₹84.06 -> S@₹83.33 (Δ-0.73) | AmtΔ:₹-87.45
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ FEMINA NP 86 WINE 05/07 MRP140/-  | Qty: 120 | P@₹84.06 -> S@₹83.33 (Δ-0.73) | AmtΔ:₹-87.45
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ FEMINA NP 77 D.PINK 04/07 MRP140/- | Qty: 120 | P@₹84.06 -> S@₹83.33 (Δ-0.73) | AmtΔ:₹-87.45
+  P# 87 19-11-2026 -> SKIL-088 | K G N FOOTWARE         | AJ CPL 1001 S.GRN 05/08 MRP133/-     | Qty: 120 | P@₹79.85 -> S@₹79.17 (Δ-0.68) | AmtΔ:₹-81.75
+  P# 87 19-11-2026 -> SKIL-088 | K G N FOOTWARE         | AJ CPL 1001 ONION 05/08 MRP133/-     | Qty: 120 | P@₹79.85 -> S@₹79.17 (Δ-0.68) | AmtΔ:₹-81.75
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ CARINA/2 03/06 MRP128/-           | Qty: 120 | P@₹76.85 -> S@₹76.19 (Δ-0.66) | AmtΔ:₹-79.50
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ CARINA/2 04/07 MRP128/-           | Qty: 120 | P@₹76.85 -> S@₹76.19 (Δ-0.66) | AmtΔ:₹-79.50
+  P# 66 28-10-2026 -> SKIL-066 | ALAKA SHOES            | AJ CARINA/2 05/08 MRP128/-           | Qty: 120 | P@₹76.85 -> S@₹76.19 (Δ-0.66) | AmtΔ:₹-79.50
+  P#127 15-12-2026 -> SKIL-128 | SRI SHARVANI TRADERS   | AJ CARINA/2 04 MRP128/-              | Qty: 120 | P@₹76.85 -> S@₹76.19 (Δ-0.66) | AmtΔ:₹-79.50
+  P#127 15-12-2026 -> SKIL-128 | SRI SHARVANI TRADERS   | AJ CARINA/2 05 MRP128/-              | Qty: 120 | P@₹76.85 -> S@₹76.19 (Δ-0.66) | AmtΔ:₹-79.50
+  P#127 15-12-2026 -> SKIL-128 | SRI SHARVANI TRADERS   | AJ CARINA/2 06 MRP128/-              | Qty: 120 | P@₹76.85 -> S@₹76.19 (Δ-0.66) | AmtΔ:₹-79.50
+  P#127 15-12-2026 -> SKIL-128 | SRI SHARVANI TRADERS   | AJ CARINA/2 07 MRP128/-              | Qty: 120 | P@₹76.85 -> S@₹76.19 (Δ-0.66) | AmtΔ:₹-79.50
